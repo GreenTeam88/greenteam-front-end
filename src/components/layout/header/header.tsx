@@ -452,7 +452,7 @@ const HeaderColumns: React.FC<{ hoveredLink: string; setHoveredLink: Dispatch<Se
 export const HeaderTopSection = () => {
   return (
     <div className="flex items-center justify-between w-full px-8 bg-white">
-      <Link href="/" className="shrink-0 w-[150px] h-[50px] relative">
+      <Link href="/" className="shrink-0 w-[180px] h-[60px] relative">
         <Image src={appConfig.logoSrcImg} alt="GreenTeam Logo" className="object-contain" fill />
       </Link>
       <div className="flex items-center justify-center shrink-0">
@@ -1010,7 +1010,7 @@ const MobileHeader = () => {
   return (
     <div className="sticky top-0 z-50 flex justify-between w-full px-3 py-3 bg-white lg:hidden">
       <Link href="/">
-        <Image src={appConfig.logoSrcImg} alt="GreenTeam Logo" width={120} height={40} />
+        <Image src={appConfig.logoSrcImg} alt="GreenTeam Logo" width={150} height={50} />
       </Link>
       <i className="text-5xl font-bold bi bi-list" onClick={() => setIsMenuOpened((val) => !val)}></i>
       {isMenuOpened && <MobileMenu setIsMenuOpened={setIsMenuOpened} />}
