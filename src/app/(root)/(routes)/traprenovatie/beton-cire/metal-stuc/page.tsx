@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Beton ciré Metal stuc voor uw trap',
+  'Beton ciré Metal stuc geeft uw trap een moderne metallic uitstraling. Naadloos en slijtvast, aangebracht door GreenTeam.',
+  '/traprenovatie/beton-cire/metal-stuc'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

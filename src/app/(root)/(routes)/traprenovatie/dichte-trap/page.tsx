@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Dichte trap renoveren',
+  'Uw dichte trap renoveren met hout, PVC, laminaat, tapijt of beton ciré. GreenTeam bekleedt treden en stootborden strak op maat.',
+  '/traprenovatie/dichte-trap'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

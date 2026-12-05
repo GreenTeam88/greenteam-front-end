@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Beton ciré Brut voor uw trap',
+  'Beton ciré Brut geeft uw trap een stoere, industriële betonlook. Naadloos en slijtvast, vakkundig aangebracht door GreenTeam.',
+  '/traprenovatie/beton-cire/brut'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

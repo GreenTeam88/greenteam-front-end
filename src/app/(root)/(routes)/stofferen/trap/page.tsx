@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Trap stofferen',
+  'Laat uw trap stofferen met tapijt of een traploper door GreenTeam. Warm, veilig en geluiddempend, strak op maat afgewerkt.',
+  '/stofferen/trap'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

@@ -3,12 +3,19 @@ import { FAQSection, FAQType } from '@/components/FAQSection';
 import { Hero } from '@/components/hero';
 import { RatingSection } from '@/components/ratingSection';
 import { BodyText } from '@/components/theme/typography';
+import { pageMetadata } from '@/lib/seo';
 import { SecondSection } from '../_components/secondSection';
 import { ParketrenovatieStoreSection } from '../_components/store';
 import { WhatWaitingForCard } from '../_components/whatWaitingForSection';
 import { ParketrenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'V-groef frezen in parket',
+  'Geef uw houten vloer karakter met V-groeven. GreenTeam freest strakke groeven tussen de planken voor een authentieke uitstraling.',
+  '/parketrenovatie/v-groef-frezen'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

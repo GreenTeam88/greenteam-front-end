@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Deurmat op maat',
+  'Een deurmat op maat, geleverd en geplaatst door GreenTeam. Houdt vuil en vocht buiten en past perfect in uw entree.',
+  '/stofferen/deurmat'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Trap schuren en behandelen',
+  'Laat uw houten trap schuren en lakken of oliën door GreenTeam. Slijtage verdwijnt en het hout krijgt weer een frisse uitstraling.',
+  '/traprenovatie/schuren-en-behandelen'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Droogloopmat op maat',
+  'Een droogloopmat op maat voor woning of bedrijf. Vangt vuil en vocht op bij de ingang. Geleverd en geplaatst door GreenTeam.',
+  '/stofferen/droogloopmat'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

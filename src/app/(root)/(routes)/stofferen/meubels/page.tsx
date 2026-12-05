@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Meubels stofferen',
+  'Laat uw stoelen, banken en andere meubels opnieuw stofferen door GreenTeam. Uw vertrouwde meubel weer als nieuw.',
+  '/stofferen/meubels'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

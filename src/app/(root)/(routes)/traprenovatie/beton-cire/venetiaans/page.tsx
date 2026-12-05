@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Beton ciré Venetiaans voor uw trap',
+  'Beton ciré Venetiaans geeft uw trap een klassieke marmerlook. Naadloos, glad en tijdloos, vakkundig aangebracht door GreenTeam.',
+  '/traprenovatie/beton-cire/venetiaans'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

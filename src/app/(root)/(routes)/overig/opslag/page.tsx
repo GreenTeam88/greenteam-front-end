@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Opslag van meubels',
+  'Tijdelijke, veilige opslag van uw meubels tijdens een renovatie. GreenTeam pakt in, haalt op, slaat op en brengt alles weer terug.',
+  '/overig/opslag'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

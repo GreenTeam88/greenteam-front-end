@@ -6,9 +6,16 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { VloerenleggenWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Walvisgraatvloer laten leggen',
+  'Laat een walvisgraatvloer leggen door GreenTeam. Een speels, golvend visgraatpatroon voor een unieke uitstraling.',
+  '/vloeren-leggen/walvisgraat'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

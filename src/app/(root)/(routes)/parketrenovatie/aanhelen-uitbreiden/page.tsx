@@ -3,12 +3,19 @@ import { FAQSection, FAQType } from '@/components/FAQSection';
 import { Hero } from '@/components/hero';
 import { RatingSection } from '@/components/ratingSection';
 import { BodyText } from '@/components/theme/typography';
+import { pageMetadata } from '@/lib/seo';
 import { SecondSection } from '../_components/secondSection';
 import { ParketrenovatieStoreSection } from '../_components/store';
 import { WhatWaitingForCard } from '../_components/whatWaitingForSection';
 import { ParketrenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Parket aanhelen en uitbreiden',
+  'Uw parketvloer naadloos aanhelen of uitbreiden met passend hout. GreenTeam zorgt dat oud en nieuw weer één geheel vormen.',
+  '/parketrenovatie/aanhelen-uitbreiden'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

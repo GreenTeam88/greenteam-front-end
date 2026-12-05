@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Tapijt verwijderen',
+  'Laat uw oude tapijt verwijderen door GreenTeam, inclusief lijmresten en afvoer. Een schone ondergrond voor uw nieuwe vloer.',
+  '/stofferen/tapijt-verwijderen'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

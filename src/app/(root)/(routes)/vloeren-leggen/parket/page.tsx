@@ -6,9 +6,16 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { VloerenleggenWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Parket laten leggen',
+  'Laat een houten parketvloer leggen door GreenTeam. Rechte plank, visgraat of tapis, zwevend of verlijmd, vakkundig gelegd.',
+  '/vloeren-leggen/parket'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

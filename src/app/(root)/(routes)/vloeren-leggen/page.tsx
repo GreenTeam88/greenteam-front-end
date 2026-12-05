@@ -2,6 +2,7 @@ import React from 'react';
 
 import { Hero } from '@/components/hero';
 import { RatingSection } from '@/components/ratingSection';
+import { pageMetadata } from '@/lib/seo';
 import { QuestionSection } from '../../../../components/question';
 import { Bourgogne } from './_components/mainPage/Bourgogne';
 import { Hexagon3D } from './_components/mainPage/Hexagon-&-3D';
@@ -17,6 +18,12 @@ import { Tapis } from './_components/mainPage/Tapis';
 import { Visgraat } from './_components/mainPage/Visgraat';
 import { Walvisgraat } from './_components/mainPage/Walvisgraat';
 import { WeensePunt } from './_components/mainPage/Weense-punt';
+
+export const metadata = pageMetadata(
+  'Vloeren leggen',
+  'Parket, PVC, laminaat, tapijt, linoleum of een visgraatvloer laten leggen? De vloerenleggers van GreenTeam leggen elke vloer vakkundig.',
+  '/vloeren-leggen'
+);
 
 function Page() {
   return (

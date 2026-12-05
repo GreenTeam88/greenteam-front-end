@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Trap schuren en schilderen',
+  'Laat uw trap schuren en schilderen door GreenTeam. Een frisse kleur en een slijtvaste afwerking voor treden, stootborden en leuning.',
+  '/traprenovatie/schuren-en-schilderen'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

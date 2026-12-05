@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { MultiStoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { OverigWhyGreenTeam } from '../overig/_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Tegelen',
+  'Vloer- en wandtegels vakkundig gelegd door GreenTeam. Voor badkamer, keuken, toilet, hal en terras, met een strak eindresultaat.',
+  '/tegelen'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {
@@ -154,15 +161,15 @@ export default function OverigTegelenPage() {
             fourthImg: '/overig/tegelen/tegelen-12.webp',
             fifthImg: '/overig/tegelen/tegelen-13.png',
             firstImgTopText: 'Tegelen',
-            firstImgBottomText: 'Jarusalemlaan, Eindhoven',
+            firstImgBottomText: 'Jeruzalemlaan, Eindhoven',
             secondImgTopText: 'Tegelen',
-            secondImgBottomText: 'Jarusalemlaan, Eindhoven',
+            secondImgBottomText: 'Jeruzalemlaan, Eindhoven',
             thirdImgTopText: 'Tegelen',
-            thirdImgBottomText: 'Jarusalemlaan, Eindhoven',
+            thirdImgBottomText: 'Jeruzalemlaan, Eindhoven',
             fourthImgTopText: 'Tegelen',
-            fourthImgBottomText: 'Jarusalemlaan, Eindhoven',
+            fourthImgBottomText: 'Jeruzalemlaan, Eindhoven',
             fifthImgTopText: 'Tegelen',
-            fifthImgBottomText: 'Jarusalemlaan, Eindhoven',
+            fifthImgBottomText: 'Jeruzalemlaan, Eindhoven',
           },
         ]}
       />

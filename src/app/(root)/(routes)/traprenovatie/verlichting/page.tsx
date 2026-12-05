@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Trapverlichting',
+  'Laat LED-verlichting in uw trap inbouwen door GreenTeam. Veilig, sfeervol en energiezuinig, netjes weggewerkt in de treden.',
+  '/traprenovatie/verlichting'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

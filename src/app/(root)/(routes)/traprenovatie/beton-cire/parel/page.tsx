@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Beton ciré Parel voor uw trap',
+  'Beton ciré Parel geeft uw trap een subtiele, parelmoerachtige glans. Naadloos en elegant, vakkundig aangebracht door GreenTeam.',
+  '/traprenovatie/beton-cire/parel'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

@@ -8,7 +8,15 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Vloerverwarming laten aanleggen',
+  'Laat vloerverwarming infrezen of aanleggen door GreenTeam. Comfortabele warmte in elke ruimte, geschikt onder tegels, PVC en meer.',
+  '/overig/vloerverwarming',
+  { canonical: '/vloerverwarming' }
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

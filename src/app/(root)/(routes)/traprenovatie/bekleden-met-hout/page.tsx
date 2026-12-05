@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Trap bekleden met hout',
+  'Geef uw trap een warme, natuurlijke uitstraling met houten traptreden. Vakkundig op maat bekleed door GreenTeam.',
+  '/traprenovatie/bekleden-met-hout'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

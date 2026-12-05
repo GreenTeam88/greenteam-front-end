@@ -3,12 +3,19 @@ import { FAQSection, FAQType } from '@/components/FAQSection';
 import { Hero } from '@/components/hero';
 import { RatingSection } from '@/components/ratingSection';
 import { BodyText } from '@/components/theme/typography';
+import { pageMetadata } from '@/lib/seo';
 import { SecondSection } from '../_components/secondSection';
 import { ParketrenovatieStoreSection } from '../_components/store';
 import { WhatWaitingForCard } from '../_components/whatWaitingForSection';
 import { ParketrenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Parket schuren en oliën',
+  'Laat uw houten vloer schuren en oliën, naturel of in kleur. Een warme, natuurlijke uitstraling die het hout voedt en beschermt.',
+  '/parketrenovatie/schuren-en-olien'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

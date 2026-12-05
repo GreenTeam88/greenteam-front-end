@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Trap bekleden met PVC',
+  'Laat uw trap bekleden met PVC: slijtvast, stil en onderhoudsvriendelijk, in hout- of steenlook. Op maat afgewerkt door GreenTeam.',
+  '/traprenovatie/bekleden-met-pvc'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

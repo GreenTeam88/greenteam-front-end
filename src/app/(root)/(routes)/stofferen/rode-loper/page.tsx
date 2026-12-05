@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Rode loper huren of op maat',
+  'Een rode loper voor uw evenement of entree, geleverd en gelegd door GreenTeam. Voor een luxe en feestelijke uitstraling.',
+  '/stofferen/rode-loper'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

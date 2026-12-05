@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Vloer verwijderen',
+  'Laat uw oude vloer snel en stofarm verwijderen door GreenTeam, inclusief lijmresten. Een schone start voor uw nieuwe vloer.',
+  '/overig/vloer-verwijderen'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

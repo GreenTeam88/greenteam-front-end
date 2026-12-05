@@ -6,9 +6,16 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { VloerenleggenWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Hongaarse punt laten leggen',
+  'Laat een Hongaarse punt vloer leggen door GreenTeam. Een elegant visgraatpatroon met schuine kopse kanten, strak gelegd.',
+  '/vloeren-leggen/hongaarse-punt'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

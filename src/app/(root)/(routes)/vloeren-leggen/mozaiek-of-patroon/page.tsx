@@ -6,9 +6,16 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { VloerenleggenWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Mozaïek- of patroonvloer laten leggen',
+  'Een mozaïek- of patroonvloer maakt van uw vloer een blikvanger. Met de hand gelegd door de vakmensen van GreenTeam.',
+  '/vloeren-leggen/mozaiek-of-patroon'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

@@ -6,9 +6,16 @@ import { TestimonialCarousel } from '@/components/ratingSection';
 import { StoreShowcase } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { VloerenleggenWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Vinyl vloer laten leggen',
+  'Laat een vinyl vloer leggen door GreenTeam. Betaalbaar, waterbestendig en makkelijk te onderhouden, in veel designs.',
+  '/vloeren-leggen/vinyl'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

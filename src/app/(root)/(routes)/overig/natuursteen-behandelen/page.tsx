@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Natuursteen behandelen',
+  'Laat uw natuurstenen vloer reinigen, herstellen en beschermen door GreenTeam. Voor een luxe en frisse uitstraling die lang mooi blijft.',
+  '/overig/natuursteen-behandelen'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

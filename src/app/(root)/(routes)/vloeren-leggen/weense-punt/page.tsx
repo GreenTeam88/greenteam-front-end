@@ -6,9 +6,16 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { VloerenleggenWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Weense punt laten leggen',
+  'Laat een Weense punt vloer leggen door GreenTeam. Een verfijnd, klassiek legpatroon in parket, vakkundig gelegd.',
+  '/vloeren-leggen/weense-punt'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

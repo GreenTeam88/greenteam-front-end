@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Beton ciré Acoustic voor uw trap',
+  'Beton ciré Acoustic voor uw trap: een naadloze afwerking met geluiddempende eigenschappen. Vakkundig aangebracht door GreenTeam.',
+  '/traprenovatie/beton-cire/acoustic'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

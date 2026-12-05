@@ -3,12 +3,19 @@ import { FAQSection, FAQType } from '@/components/FAQSection';
 import { Hero } from '@/components/hero';
 import { RatingSection } from '@/components/ratingSection';
 import { BodyText } from '@/components/theme/typography';
+import { pageMetadata } from '@/lib/seo';
 import { SecondSection } from '../_components/secondSection';
 import { ParketrenovatieStoreSection } from '../_components/store';
 import { WhatWaitingForCard } from '../_components/whatWaitingForSection';
 import { ParketrenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Plinten en deklijsten',
+  'Plinten en deklijsten geleverd en geplaatst door GreenTeam. Een nette afwerking tussen vloer en muur, passend bij uw vloer.',
+  '/parketrenovatie/plinten-en-deklijsten'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

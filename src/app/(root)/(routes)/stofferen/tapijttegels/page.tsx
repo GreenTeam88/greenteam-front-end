@@ -8,7 +8,14 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
+
+export const metadata = pageMetadata(
+  'Tapijttegels leggen',
+  'Tapijttegels vakkundig gelegd door GreenTeam. Praktisch, geluiddempend en makkelijk te vervangen. Ideaal voor kantoor en woning.',
+  '/stofferen/tapijttegels'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

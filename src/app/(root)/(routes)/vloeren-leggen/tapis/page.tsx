@@ -6,9 +6,16 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { VloerenleggenWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Tapis vloer laten leggen',
+  'Laat een tapis parketvloer leggen door GreenTeam. Een massief houten vloer met een tijdloos, elegant legpatroon.',
+  '/vloeren-leggen/tapis'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

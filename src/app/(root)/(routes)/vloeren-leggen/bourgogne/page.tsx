@@ -6,9 +6,16 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { VloerenleggenWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Bourgogne vloer laten leggen',
+  'Laat een Bourgogne parketvloer leggen door GreenTeam. Een klassiek legpatroon met een rijke, tijdloze uitstraling.',
+  '/vloeren-leggen/bourgogne'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

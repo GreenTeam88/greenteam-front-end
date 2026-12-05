@@ -6,9 +6,16 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { VloerenleggenWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'Linoleum laten leggen',
+  'Laat een linoleumvloer leggen door GreenTeam. Natuurlijk, duurzaam en verkrijgbaar in veel kleuren en designs.',
+  '/vloeren-leggen/linoleum'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

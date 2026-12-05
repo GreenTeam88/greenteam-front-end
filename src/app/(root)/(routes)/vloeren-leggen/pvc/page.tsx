@@ -6,9 +6,16 @@ import { RatingSection } from '@/components/ratingSection';
 import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
+import { pageMetadata } from '@/lib/seo';
 import { VloerenleggenWhyGreenTeam } from '../_components/whyGreenTeam';
 import { QuestionSection } from '../../../../../components/question';
 import { InfoCardProps } from '../../diensten/_components/cards';
+
+export const metadata = pageMetadata(
+  'PVC-vloer laten leggen',
+  'Laat een PVC-vloer leggen door GreenTeam. Stil, waterbestendig en onderhoudsvriendelijk, geschikt voor vloerverwarming.',
+  '/vloeren-leggen/pvc'
+);
 
 const thirdSectionCards: InfoCardProps[] = [
   {

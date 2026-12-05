@@ -3,14 +3,20 @@ import { Metadata } from 'next';
 import { Header } from '@/components/layout/header/header';
 
 export const metadata: Metadata = {
-  title: 'GreenTeam - Duurzame Vloeren en Trappen',
+  title: {
+    default: 'GreenTeam - Duurzame Vloeren en Trappen',
+    template: '%s | GreenTeam',
+  },
   description:
-    'GreenTeam is gepassioneerd over vloeren en trappen, met een sterke focus op duurzaamheid. Oorspronkelijk houtbewerkers, hebben we ons gespecialiseerd in het renoveren van vloeren en trappen, waarbij kwaliteit en klanttevredenheid altijd centraal staan. Wij combineren vakmanschap met milieuvriendelijke innovaties, en leveren elke keer weer een resultaat dat onze beloftes overtreft. Bij GreenTeam draait alles om betrouwbaarheid, duurzaamheid, en het respect voor zowel mensen als het milieu.',
+    'GreenTeam renoveert en legt vloeren en trappen: parketrenovatie, traprenovatie, vloeren leggen en stofferen. Duurzaam vakmanschap met een scherpe prijs.',
   openGraph: {
     title: 'GreenTeam - Duurzame Vloeren en Trappen',
     description:
-      'GreenTeam is gepassioneerd over vloeren en trappen, met een sterke focus op duurzaamheid. Oorspronkelijk houtbewerkers, hebben we ons gespecialiseerd in het renoveren van vloeren en trappen, waarbij kwaliteit en klanttevredenheid altijd centraal staan. Wij combineren vakmanschap met milieuvriendelijke innovaties, en leveren elke keer weer een resultaat dat onze beloftes overtreft. Bij GreenTeam draait alles om betrouwbaarheid, duurzaamheid, en het respect voor zowel mensen als het milieu.',
+      'GreenTeam renoveert en legt vloeren en trappen: parketrenovatie, traprenovatie, vloeren leggen en stofferen. Duurzaam vakmanschap met een scherpe prijs.',
     url: 'https://www.greenteam.nl',
+    siteName: 'GreenTeam',
+    locale: 'nl_NL',
+    type: 'website',
     images: 'https://www.greenteam.nl/og-image.jpg',
   },
 };
