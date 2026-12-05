@@ -82,7 +82,7 @@ export const basicRoutes: HeaderRoute[] = [
           ],
         },
         {
-          link: '/type-vloeren',
+          link: '/vloeren-leggen',
           title: 'Type vloeren',
           subPages: [
             { name: 'Visgraat', path: '/vloeren-leggen/visgraat' },
@@ -120,7 +120,7 @@ export const basicRoutes: HeaderRoute[] = [
           ],
         },
         {
-          link: '/type-trappen',
+          link: '/traprenovatie',
           title: 'Type trappen',
           subPages: [
             { name: 'Open trap', path: '/traprenovatie/open-trap' },
@@ -222,7 +222,7 @@ const headerRoutes: HeaderRoute[] = [
           ],
         },
         {
-          link: '/type-vloeren',
+          link: '/vloeren-leggen',
           title: 'Type vloeren',
           subPages: [
             { name: 'Visgraat', path: '/vloeren-leggen/visgraat' },
@@ -266,7 +266,7 @@ const headerRoutes: HeaderRoute[] = [
           ],
         },
         {
-          link: '/type-trappen',
+          link: '/traprenovatie',
           title: 'Type trappen',
           subPages: [
             { name: 'Open trap', path: '/traprenovatie/open-trap' },
