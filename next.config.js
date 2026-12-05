@@ -4,7 +4,14 @@ const nextConfig = {
   async redirects() {
     return [
       { source: '/overig', destination: '/overige-diensten', permanent: true },
-      { source: '/overig/:path*', destination: '/:path*', permanent: true },
+      // only the old page URLs; images in /public/overig must keep working
+      { source: '/overig/vloerverwarming', destination: '/vloerverwarming', permanent: true },
+      { source: '/overig/tegelen', destination: '/tegelen', permanent: true },
+      { source: '/overig/egaliseren', destination: '/egaliseren', permanent: true },
+      { source: '/overig/gietvloeren', destination: '/gietvloeren', permanent: true },
+      { source: '/overig/natuursteen-behandelen', destination: '/natuursteen-behandelen', permanent: true },
+      { source: '/overig/opslag', destination: '/opslag', permanent: true },
+      { source: '/overig/vloer-verwijderen', destination: '/vloer-verwijderen', permanent: true },
     ];
   },
   eslint: {
