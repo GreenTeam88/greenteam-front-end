@@ -9,12 +9,12 @@ import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
 import { pageMetadata } from '@/lib/seo';
-import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
+import { OverigWhyGreenTeam } from '../overige-diensten/_components/whyGreenTeam';
 
 export const metadata = pageMetadata(
   'Opslag van meubels',
   'Tijdelijke, veilige opslag van uw meubels tijdens een renovatie. GreenTeam pakt in, haalt op, slaat op en brengt alles weer terug.',
-  '/overig/opslag'
+  '/opslag'
 );
 
 const thirdSectionCards: InfoCardProps[] = [
@@ -113,7 +113,7 @@ export default function OverigOpslagPage() {
         pageName="Opslag"
         listTitle="Herkenbaar?"
         listItems={['Geen ruimte in huis', 'Te kleine tuin', 'Geen schuur of garage', 'Geen oprit of voortuin']}
-        btnLink="/Offerte aanvragen"
+        btnLink="/offerte"
         btnText="Offerte aanvragen"
         imgSrc="/overig/opslag/opslag-1.webp"
         orangeText="Geen zorgen, wij hebben de oplossing!"

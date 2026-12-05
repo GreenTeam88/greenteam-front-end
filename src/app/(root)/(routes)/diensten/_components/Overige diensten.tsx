@@ -5,7 +5,7 @@ const config: InfoCardProps = {
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
   secondBtnText: 'Meer informatie',
-  secondBtnLink: '/overig',
+  secondBtnLink: '/overige-diensten',
   imgSrc: [
     '/diensten/OverigeDiensten.webp',
     '/diensten/crausel/crausel-1.png',

@@ -9,12 +9,12 @@ import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
 import { pageMetadata } from '@/lib/seo';
-import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
+import { OverigWhyGreenTeam } from '../overige-diensten/_components/whyGreenTeam';
 
 export const metadata = pageMetadata(
   'Vloer egaliseren',
   'Laat uw vloer egaliseren door GreenTeam voor een strakke, vlakke ondergrond. De ideale basis voor parket, PVC, laminaat of tegels.',
-  '/overig/egaliseren'
+  '/egaliseren'
 );
 
 const thirdSectionCards: InfoCardProps[] = [

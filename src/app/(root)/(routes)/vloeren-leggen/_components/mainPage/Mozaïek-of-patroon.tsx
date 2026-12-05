@@ -3,7 +3,7 @@ import { InfoCardProps, WhiteInfoCard } from '../../../diensten/_components/card
 
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
-  buttonLink: '/vloeren-leggen/mozaiek-en-patroon',
+  buttonLink: '/vloeren-leggen/mozaiek-of-patroon',
 
   imgSrc: '/vloeren-leggen/vloeren-leggen-11.webp',
   paragraphs: [

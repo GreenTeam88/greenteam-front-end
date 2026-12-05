@@ -3,12 +3,12 @@ import ContactPage from '@/app/(root)/(routes)/contact/page';
 import DienstenPage from '@/app/(root)/(routes)/diensten/page';
 import OffertePage from '@/app/(root)/(routes)/offerte/page';
 import OverOnsPage from '@/app/(root)/(routes)/over-ons/page';
-import OverigEgaliserenPage from '@/app/(root)/(routes)/overig/egaliseren/page';
-import OverigGietvloerenPage from '@/app/(root)/(routes)/overig/gietvloeren/page';
-import OverigNatuursteenbehandelenPage from '@/app/(root)/(routes)/overig/natuursteen-behandelen/page';
-import OverigOpslagPage from '@/app/(root)/(routes)/overig/opslag/page';
-import OverigPage from '@/app/(root)/(routes)/overig/page';
-import OverigVloerverwijderenPage from '@/app/(root)/(routes)/overig/vloer-verwijderen/page';
+import OverigEgaliserenPage from '@/app/(root)/(routes)/egaliseren/page';
+import OverigGietvloerenPage from '@/app/(root)/(routes)/gietvloeren/page';
+import OverigNatuursteenbehandelenPage from '@/app/(root)/(routes)/natuursteen-behandelen/page';
+import OverigOpslagPage from '@/app/(root)/(routes)/opslag/page';
+import OverigPage from '@/app/(root)/(routes)/overige-diensten/page';
+import OverigVloerverwijderenPage from '@/app/(root)/(routes)/vloer-verwijderen/page';
 import Home from '@/app/(root)/(routes)/page';
 import ParketrenovatieAanhelenUitbreidenPage from '@/app/(root)/(routes)/parketrenovatie/aanhelen-uitbreiden/page';
 import ParketrenovatieDrevelenPage from '@/app/(root)/(routes)/parketrenovatie/drevelen/page';
@@ -75,12 +75,12 @@ export const pagesMap: PagesMapType = {
   'over-ons': <OverOnsPage />,
   overig: <OverigPage />,
   '/vloerverwarming': <VloerverwarmingPage />,
-  '/overig/egaliseren': <OverigEgaliserenPage />,
-  '/overig/gietvloeren': <OverigGietvloerenPage />,
+  '/egaliseren': <OverigEgaliserenPage />,
+  '/gietvloeren': <OverigGietvloerenPage />,
   '/tegelen': <TegelenPage />,
-  '/overig/vloer-verwijderen': <OverigVloerverwijderenPage />,
-  '/overig/natuursteen-behandelen': <OverigNatuursteenbehandelenPage />,
-  '/overig/opslag': <OverigOpslagPage />,
+  '/vloer-verwijderen': <OverigVloerverwijderenPage />,
+  '/natuursteen-behandelen': <OverigNatuursteenbehandelenPage />,
+  '/opslag': <OverigOpslagPage />,
   '/stofferen/trap': <TrapPage />,
   '/stofferen/vloer': <StofferenVloerPage />,
   '/stofferen/tapijttegels': <StofferenTapijttegelsPage />,

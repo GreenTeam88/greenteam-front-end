@@ -15,7 +15,7 @@ import { VloerVerwijderen } from './_components/vloer-verwijderen';
 export const metadata = pageMetadata(
   'Overige diensten',
   'Naast vloeren en trappen helpt GreenTeam met egaliseren, gietvloeren, tegelen, vloerverwarming, natuursteen behandelen, vloer verwijderen en opslag.',
-  '/overig'
+  '/overige-diensten'
 );
 
 function OverigPage() {

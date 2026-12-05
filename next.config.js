@@ -3,8 +3,8 @@ const nextConfig = {
   reactStrictMode: true,
   async redirects() {
     return [
-      { source: '/overig/vloerverwarming', destination: '/vloerverwarming', permanent: true },
-      { source: '/overig/tegelen', destination: '/tegelen', permanent: true },
+      { source: '/overig', destination: '/overige-diensten', permanent: true },
+      { source: '/overig/:path*', destination: '/:path*', permanent: true },
     ];
   },
   eslint: {

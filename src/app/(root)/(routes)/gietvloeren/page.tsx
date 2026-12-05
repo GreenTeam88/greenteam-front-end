@@ -9,12 +9,12 @@ import { StoreSection } from '@/components/storeSection';
 import { BodyText } from '@/components/theme/typography';
 import { WhatWaitingForCard } from '@/components/whatWaitingForCard';
 import { pageMetadata } from '@/lib/seo';
-import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
+import { OverigWhyGreenTeam } from '../overige-diensten/_components/whyGreenTeam';
 
 export const metadata = pageMetadata(
   'Gietvloer laten leggen',
   'Een naadloze gietvloer met een strakke, moderne uitstraling. Duurzaam, waterdicht en onderhoudsvriendelijk. Vakkundig gelegd door GreenTeam.',
-  '/overig/gietvloeren'
+  '/gietvloeren'
 );
 
 const thirdSectionCards: InfoCardProps[] = [

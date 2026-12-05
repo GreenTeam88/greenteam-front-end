@@ -3,7 +3,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
-  buttonLink: '/overig/egaliseren',
+  buttonLink: '/egaliseren',
   imgSrc: '/overig/overig-2.webp',
   paragraphs: [
     <BodyText key="1">
