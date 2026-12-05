@@ -31,7 +31,7 @@ export const ProductOverview = ({ product }: { product: Product }) => {
       {boxOpened && (
         <div className="p-5">
           <div className="bg-[#F7F7F7] flex  py-2">
-            <img src={selectedVariantInfo.image?.url} />
+            <img alt={product.title} src={selectedVariantInfo.image?.url} />
             <div className="flex gap-3 px-2 flex-col">
               <div className="flex flex-col ">
                 <p className="font-bold leading-[24px] ">{product.title}</p>

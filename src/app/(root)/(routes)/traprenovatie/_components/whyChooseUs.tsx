@@ -70,7 +70,7 @@ const IconCard: React.FC<TabInfo & { setCurrTab?: Dispatch<SetStateAction<string
             }
           )}
         >
-          <img src={src} />
+          <img alt="" src={src} />
         </div>
         <HeadlineSemibold>{name}</HeadlineSemibold>
       </div>

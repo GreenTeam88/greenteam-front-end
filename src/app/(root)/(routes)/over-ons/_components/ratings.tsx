@@ -48,15 +48,15 @@ const RatingCard: React.FC<RatingInfo> = ({ stars, birthDate, description, image
       <div className="flex w-full  justify-between">
         <div className="flex ">
           {Array.from({ length: stars }).map((item, index) => (
-            <img src="/icons/star.svg" key={index} />
+            <img alt="" src="/icons/star.svg" key={index} />
           ))}
         </div>
-        <img src="/icons/google.svg" />
+        <img alt="Google-review" src="/icons/google.svg" />
       </div>
       <p>{description}</p>
       <div className="flex gap-[11px]">
         {images.map((imgSrc) => (
-          <img src={imgSrc} key={imgSrc} className="w-[43px] hover:scale-[4] h-[43px] rounded-[4px]" />
+          <img alt={`Foto bij de review van ${name}`} src={imgSrc} key={imgSrc} className="w-[43px] hover:scale-[4] h-[43px] rounded-[4px]" />
         ))}
       </div>
       <div className="flex flex-col">
@@ -71,7 +71,7 @@ const RatingTopSection = () => {
   return (
     <div className="flex flex-col gap-7 items-center relative justify-center  w-[90%] ">
       <H2 className="text-primaryDefault text-center lg:text-start">Wat vinden onze klanten?</H2>
-      <img src="/home/googleRating.png" className="lg:absolute  lg:top-1/2 lg:-translate-y-1/2 lg:right-0" />
+      <img alt="Google-beoordeling: 4,5 van 5 sterren" src="/home/googleRating.png" className="lg:absolute  lg:top-1/2 lg:-translate-y-1/2 lg:right-0" />
     </div>
   );
 };
@@ -108,7 +108,7 @@ const Ratings = () => {
   }, []);
   return (
     <div className="flex  gap-[36px]">
-      <img className="hidden lg:block" src="/icons/arrowLeft.svg" />
+      <img className="hidden lg:block" alt="" src="/icons/arrowLeft.svg" />
       {/* ratings for mobile */}
       <div className="hidden lg:flex w-[1200px]  gap-[20px] relative h-[400px]   overflow-hidden">
         <motion.div animate={firstRowAnimation} className="flex absolute top-0 left-0 gap-[20px]  flex-col lg:flex-row">
@@ -132,7 +132,7 @@ const Ratings = () => {
         ))}
       </div>
 
-      <img src="/icons/arrowLeft.svg" className="rotate-180 hidden lg:block" />
+      <img alt="" src="/icons/arrowLeft.svg" className="rotate-180 hidden lg:block" />
     </div>
   );
 };

@@ -15,7 +15,7 @@ export const TopSection = () => {
   return (
     <div className="w-full px-2 flex flex-col ">
       <div className="w-full  flex justify-between">
-        <img src={appConfig.logoSrcImg} width={100} />
+        <img alt="GreenTeam logo" src={appConfig.logoSrcImg} width={100} />
         <div className="flex gap-4">
           <InstagramLogo width={25} height={25} />
 

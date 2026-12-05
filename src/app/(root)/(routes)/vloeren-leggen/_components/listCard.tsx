@@ -45,7 +45,7 @@ export const VloerenleggenListCar: React.FC<ListCardProps> = ({
             <PrimaryBtnLink href={btnLink}>{btnText}</PrimaryBtnLink>
           </div>
         </div>
-        <img className="rounded-[10px]" src={imgSrc} />
+        <img className="rounded-[10px]" alt={listTitle} src={imgSrc} />
       </div>
     </div>
   );

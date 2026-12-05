@@ -33,7 +33,7 @@ const ProductCard = ({ productId }: { productId: string }) => {
         <div className="skeleton w-[281px] h-[400px] rounded-t-lg"></div>
       ) : (
         <div className="flex flex-col ">
-          <img src={productImage?.url} className="w-[281px] h-[281px] rounded-t-lg" />
+          <img alt={data?.title || ''} src={productImage?.url} className="w-[281px] h-[281px] rounded-t-lg" />
           <div className="flex flex-col gap-3  py-2">
             <div className="flex flex-col gap-1">
               <p className="text-[15px] capitalize text-black">{data?.vendor}</p>

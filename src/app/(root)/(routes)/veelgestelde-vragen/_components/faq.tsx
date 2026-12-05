@@ -69,7 +69,7 @@ const FAQCard: React.FC<FAQType> = ({ answer, question }) => {
     >
       <div className="w-full flex justify-between">
         <BodyTextSemibold className={cn({ 'text-primaryDefault': isOpened })}>{question}</BodyTextSemibold>
-        <img src={isOpened ? '/icons/greenDropDownArrow.svg' : '/icons/blackDropDownArrow.svg'} />
+        <img alt="" src={isOpened ? '/icons/greenDropDownArrow.svg' : '/icons/blackDropDownArrow.svg'} />
       </div>
       {isOpened && <BodyText>{answer}</BodyText>}
     </div>

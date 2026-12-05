@@ -20,7 +20,7 @@ export default async function ProductPage({ params: { id } }: { params: { id: st
     <div className="flex pt-5 px-2 lg:px-0 max-w-[1440px] flex-col">
       <CategorySection />
       <div className="flex flex-col  lg:flex-row gap-3">
-        <ImagesSection images={productImages || []} />
+        <ImagesSection images={productImages || []} title={product.title} />
         <div className="flex flex-col gap-3">
           <ProductBasicInfo product={product} />
           <ColorsVariants product={product} />

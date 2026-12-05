@@ -41,7 +41,7 @@ const TabsSection = () => {
             key={tab.title}
             className="flex flex-col  lg:h-[180px] max-w-[200px] lg:max-w-full w-fit lg:w-full items-center gap-[11px] "
           >
-            <img src={tab.iconSrc} />
+            <img alt="" src={tab.iconSrc} />
             <HeadlineSemibold className="text-center">{tab.title}</HeadlineSemibold>
             <DetailsTypography className="text-center">{tab.description}</DetailsTypography>
           </div>
@@ -53,7 +53,7 @@ const TabsSection = () => {
             key={tab.title}
             className="flex max-w-[200px]  lg:h-[180px] lg:max-w-full flex-col gap-[11px] items-center "
           >
-            <img src={tab.iconSrc} />
+            <img alt="" src={tab.iconSrc} />
             <HeadlineSemibold className="text-center">{tab.title}</HeadlineSemibold>
             <DetailsTypography className="text-center">{tab.description}</DetailsTypography>
           </div>
@@ -96,7 +96,7 @@ const ParagraphSection = () => {
 export const WhyGreenTeam = () => {
   return (
     <div className=" h-fit overflow-hidden py-9 lg:py-0 px-4 lg:px-0 lg:h-[600px] relative w-full  flex items-center lg:overflow-hidden justify-center">
-      <img src="/home/leaf.svg" className="absolute top-4 max-w-[200px] lg:max-w-full -right-5 rotate-[95.81px] " />
+      <img alt="" src="/home/leaf.svg" className="absolute top-4 max-w-[200px] lg:max-w-full -right-5 rotate-[95.81px] " />
       <div className="flex gap-[91px] flex-col lg:flex-row relative z-10">
         {/* the section contains the foor tabs */}
         <TabsSection />

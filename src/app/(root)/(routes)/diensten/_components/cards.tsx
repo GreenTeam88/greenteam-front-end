@@ -42,7 +42,7 @@ export const OrangeInfoCard: React.FC<InfoCardProps> = ({
       {...props}
     >
       {typeof imgSrc === 'string' ? (
-        <img className={clsx('lg:w-fit w-full rounded-lg', imgClassName)} src={imgSrc} />
+        <img className={clsx('lg:w-fit w-full rounded-lg', imgClassName)} alt={title} src={imgSrc} />
       ) : (
         <ImageCarousel images={imgSrc} />
       )}
@@ -134,7 +134,7 @@ export const WhiteInfoCard: React.FC<InfoCardProps> = ({
         </div>
       </div>
       {typeof imgSrc === 'string' ? (
-        <img className="w-full lg:w-fit rounded-lg" src={imgSrc} />
+        <img className="w-full lg:w-fit rounded-lg" alt={title} src={imgSrc} />
       ) : (
         <ImageCarousel images={imgSrc} />
       )}

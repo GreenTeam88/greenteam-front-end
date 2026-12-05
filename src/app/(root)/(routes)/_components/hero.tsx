@@ -26,7 +26,7 @@ const ParagraphSection = () => {
 export const Hero = () => {
   return (
     <div className="relative w-full h-fit flex items-center justify-center ">
-      <img src="/home/heroImg.png" className="absolute hidden lg:block w-full h-full top-0 left-0 z-0" />
+      <img alt="" src="/home/heroImg.png" className="absolute hidden lg:block w-full h-full top-0 left-0 z-0" />
 
       <div className=" relative flex-col lg:flex-row z-4 max-w-full lg:h-[620px] py-16 lg:py-0 gap-[86px] px-2 lg:px-[120px] w-[1440px] flex items-center ">
         <ParagraphSection />

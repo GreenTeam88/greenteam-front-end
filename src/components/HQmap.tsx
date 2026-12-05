@@ -102,10 +102,12 @@ const HQUI: React.FC<HQLocation & { index: number }> = ({ left, top, type, index
           }}
         >
           <img
+            alt=""
             src={type === 'bold' ? '/contact/mapHQBoldGreen.png' : '/contact/mapHQLightGreen.png'}
             className="min-w-[29px] z-10 -translate-x-1/2"
           />
           <img
+            alt=""
             src={type === 'bold' ? '/contact/mapHQBoldGreenCenterIcon.png' : '/contact/mapHQLightGreenCenterIcon.png'}
             className="absolute min-w-[16px] left-1/2 z-20  -translate-x-1/2 top-[10px]"
           />
@@ -118,7 +120,7 @@ export const HQMap = () => {
   return (
     <div className=" flex  items-center max-w-[95vw] justify-center  overflow-hidden">
       <div className="relative scale-75  lg:scale-100 min-w-[407.73px]  w-[407.73px] h-[483.56px]">
-        <img src="/contact/netherlandsMap.webp" className="absolute top-0 left-0" />
+        <img alt="Kaart van Nederland met de vestigingen van GreenTeam" src="/contact/netherlandsMap.webp" className="absolute top-0 left-0" />
         {boldGreenLocations.map((location, index) => (
           <HQUI key={index} {...location} index={index} />
         ))}

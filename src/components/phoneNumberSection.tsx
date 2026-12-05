@@ -65,7 +65,7 @@ export const PhoneNumberSection = () => {
       <div className="flex w-full flex-col lg:flex-row  lg:items-center justify-center gap-[34px]">
         <div className="flex gap-6 lg:gap-12 flex-col lg:flex-row   lg:items-center">
           <div className="flex items-center gap-3">
-            <img src="/icons/email.png" />
+            <img alt="" src="/icons/email.png" />
             <LinkTypography
               href={`mailto:${appConfig.email}`}
               className="pr-3 border-r border-r-black20 border-opacity-20 text-[13px]"
@@ -80,7 +80,7 @@ export const PhoneNumberSection = () => {
             </LinkTypography>
           </div>
           <div className="flex items-center gap-3">
-            <img src="/icons/phone.svg" />
+            <img alt="" src="/icons/phone.svg" />
             <LinkTypography
               href={`tel:${appConfig.phoneNumber.replace(/\s/g, '')}`}
               className="pr-3 border-r border-r-black20 border-opacity-20 text-[13px]"

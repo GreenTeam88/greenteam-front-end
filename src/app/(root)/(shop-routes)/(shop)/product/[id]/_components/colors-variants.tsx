@@ -25,6 +25,7 @@ export const ColorVariant: React.FC<{ color: string; variant: ProductVariant; im
         <img
           className={cn('w-[62px] h-[62px] ', { 'border-[#9A7DB9] border-[4px]': color === selectedColor })}
           src={img}
+          alt={`Kleur ${color}`}
         ></img>
       ) : (
         <div

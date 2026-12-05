@@ -66,7 +66,7 @@ const ImagesGallery: React.FC<StoreImagesInfo> = ({
         {/* first image  */}
         <div className="relative w-full lg:w-full h-fit">
           <div className="storeImageShadow"></div>
-          <img src={firstImg} className="w-full rounded-[10px] object-cover lg:min-h-[213px] lg:max-h-[213px]" />
+          <img alt={[firstImgTopText, firstImgBottomText].filter(Boolean).join(' – ') || 'Project van GreenTeam'} src={firstImg} className="w-full rounded-[10px] object-cover lg:min-h-[213px] lg:max-h-[213px]" />
           <p className=" text-center w-full font-medium leading-[20px] text-white absolute top-5 right-1/2 translate-x-1/2">
             {firstImgTopText}
           </p>
@@ -77,7 +77,7 @@ const ImagesGallery: React.FC<StoreImagesInfo> = ({
         {/* second image  */}
         <div className="relative w-full lg:w-full h-fit">
           <div className="storeImageShadow"></div>
-          <img src={secondImg} className="w-full rounded-[10px] object-cover lg:min-h-[326px] lg:max-h-[326px]" />
+          <img alt={[secondImgTopText, secondImgBottomText].filter(Boolean).join(' – ') || 'Project van GreenTeam'} src={secondImg} className="w-full rounded-[10px] object-cover lg:min-h-[326px] lg:max-h-[326px]" />
           <p className="  text-center w-full font-medium leading-[20px] text-white absolute top-5 right-1/2 translate-x-1/2">
             {secondImgTopText}
           </p>
@@ -89,7 +89,7 @@ const ImagesGallery: React.FC<StoreImagesInfo> = ({
       {/* third image  */}
       <div className="relative w-fit h-fit">
         <div className="storeImageShadow"></div>
-        <img src={thirdImg} className="rounded-[10px] object-cover lg:min-h-[564px] lg:max-h-[564px]" />
+        <img alt={[thirdImgTopText, thirdImgBottomText].filter(Boolean).join(' – ') || 'Project van GreenTeam'} src={thirdImg} className="rounded-[10px] object-cover lg:min-h-[564px] lg:max-h-[564px]" />
         {thirdImgTopText && (
           <p className=" text-center w-full font-medium leading-[20px] text-white absolute top-5 right-1/2 translate-x-1/2">
             {thirdImgTopText}
@@ -103,7 +103,7 @@ const ImagesGallery: React.FC<StoreImagesInfo> = ({
         {/* fourth image  */}
         <div className="relative w-full h-fit">
           <div className="storeImageShadow"></div>
-          <img src={fourthImg} className="w-full object-cover rounded-[10px] lg:h-[333px] " />
+          <img alt={[fourthImgTopText, fourthImgBottomText].filter(Boolean).join(' – ') || 'Project van GreenTeam'} src={fourthImg} className="w-full object-cover rounded-[10px] lg:h-[333px] " />
           <p className=" text-center w-full font-medium leading-[20px] text-white absolute top-5 right-1/2 translate-x-1/2">
             {fourthImgTopText}
           </p>
@@ -115,7 +115,7 @@ const ImagesGallery: React.FC<StoreImagesInfo> = ({
         {/* fifth image  */}
         <div className="relative w-full h-fit">
           <div className="storeImageShadow"></div>
-          <img src={fifthImg} className="w-full rounded-[10px] object-cover lg:h-[208px]" />
+          <img alt={[fifthImgTopText, fifthImgBottomText].filter(Boolean).join(' – ') || 'Project van GreenTeam'} src={fifthImg} className="w-full rounded-[10px] object-cover lg:h-[208px]" />
           <p className=" text-center w-full font-medium leading-[20px] text-white absolute top-5 right-1/2 translate-x-1/2">
             {fifthImgTopText}
           </p>
@@ -224,7 +224,7 @@ export const MultiImagesGallery: React.FC<{ images: StoreImageInfo[] }> = ({ ima
           <div className="flex w-full lg:w-fit   flex-col gap-[24px]">
             <div className="relative w-full lg:w-fit h-fit">
               <div className="storeImageShadow"></div>
-              <img src={images[index].firstImg} className="w-full rounded-[10px] lg:min-h-[213px] lg:max-h-[213px]" />
+              <img alt={[images[index].firstImgTopText, images[index].firstImgBottomText].filter(Boolean).join(' – ') || 'Project van GreenTeam'} src={images[index].firstImg} className="w-full rounded-[10px] lg:min-h-[213px] lg:max-h-[213px]" />
               {images[index].firstImgTopText && (
                 <p className="text-center w-full font-bold leading-[20px] text-white absolute top-5 right-1/2 translate-x-1/2">
                   {images[index].firstImgTopText}
@@ -240,7 +240,7 @@ export const MultiImagesGallery: React.FC<{ images: StoreImageInfo[] }> = ({ ima
             {/* Second Image */}
             <div className="relative w-full lg:w-fit h-fit">
               <div className="storeImageShadow"></div>
-              <img src={images[index].secondImg} className="w-full rounded-[10px] lg:min-h-[326px] lg:max-h-[326px]" />
+              <img alt={[images[index].secondImgTopText, images[index].secondImgBottomText].filter(Boolean).join(' – ') || 'Project van GreenTeam'} src={images[index].secondImg} className="w-full rounded-[10px] lg:min-h-[326px] lg:max-h-[326px]" />
               {images[index].secondImgTopText && (
                 <p className="text-center w-full font-bold leading-[20px] text-white absolute top-5 right-1/2 translate-x-1/2">
                   {images[index].secondImgTopText}
@@ -256,7 +256,7 @@ export const MultiImagesGallery: React.FC<{ images: StoreImageInfo[] }> = ({ ima
           {/* third image  */}
           <div className="relative w-fit h-fit">
             <div className="storeImageShadow"></div>
-            <img src={images[index].thirdImg} className=" rounded-[10px]  lg:min-h-[564px] lg:max-h-[564px]" />
+            <img alt={[images[index].thirdImgTopText, images[index].thirdImgBottomText].filter(Boolean).join(' – ') || 'Project van GreenTeam'} src={images[index].thirdImg} className=" rounded-[10px]  lg:min-h-[564px] lg:max-h-[564px]" />
             {images[index].thirdImgTopText && (
               <p className=" text-center w-full font-bold leading-[20px] text-white absolute top-5 right-1/2 translate-x-1/2">
                 {images[index].thirdImgTopText}
@@ -270,7 +270,7 @@ export const MultiImagesGallery: React.FC<{ images: StoreImageInfo[] }> = ({ ima
           <div className="flex w-full lg:w-fit   flex-col gap-[24px]">
             <div className="relative w-fit h-fit">
               <div className="storeImageShadow"></div>
-              <img src={images[index].fourthImg} className="w-full  rounded-[10px]  lg:h-[333px] " />
+              <img alt={[images[index].fourthImgTopText, images[index].fourthImgBottomText].filter(Boolean).join(' – ') || 'Project van GreenTeam'} src={images[index].fourthImg} className="w-full  rounded-[10px]  lg:h-[333px] " />
               <p className=" text-center w-full font-bold leading-[20px] text-white absolute top-5 right-1/2 translate-x-1/2">
                 {images[index].fourthImgTopText}
               </p>
@@ -282,7 +282,7 @@ export const MultiImagesGallery: React.FC<{ images: StoreImageInfo[] }> = ({ ima
             {/* fourth image  */}
             <div className="relative w-fit h-fit">
               <div className="storeImageShadow"></div>
-              <img src={images[index].fifthImg} className="w-full rounded-[10px]  lg:h-[208px]" />
+              <img alt={[images[index].fifthImgTopText, images[index].fifthImgBottomText].filter(Boolean).join(' – ') || 'Project van GreenTeam'} src={images[index].fifthImg} className="w-full rounded-[10px]  lg:h-[208px]" />
               <p className=" text-center w-full font-bold leading-[20px] text-white absolute top-5 right-1/2 translate-x-1/2">
                 {images[index].fifthImgTopText}
               </p>

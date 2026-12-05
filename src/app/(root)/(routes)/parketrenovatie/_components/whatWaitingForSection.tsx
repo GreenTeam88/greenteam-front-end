@@ -39,7 +39,7 @@ export const WhatWaitingForCard: React.FC<InfoCardProps> = ({
         </div>
       </div>
       {typeof imgSrc === 'string' ? (
-        <img className="w-full lg:w-fit rounded-lg" src={imgSrc} />
+        <img className="w-full lg:w-fit rounded-lg" alt={title} src={imgSrc} />
       ) : (
         <ImageCarousel images={imgSrc} />
       )}

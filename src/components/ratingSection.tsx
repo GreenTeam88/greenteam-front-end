@@ -167,15 +167,16 @@ const RatingCard: React.FC<RatingInfo> = ({ stars, date: birthDate, description,
       <div className="flex justify-between w-full">
         <div className="flex ">
           {Array.from({ length: stars }).map((item, index) => (
-            <img src="/icons/star.svg" key={index} />
+            <img alt="" src="/icons/star.svg" key={index} />
           ))}
         </div>
-        <img src="/icons/google.svg" />
+        <img alt="Google-review" src="/icons/google.svg" />
       </div>
       <div className="mb-auto">{React.isValidElement(description) ? description : <p>{description}</p>}</div>
       <div className="flex gap-[11px]">
         {images.map((imgSrc) => (
           <img
+            alt={`Foto bij de review van ${name}`}
             src={imgSrc}
             key={imgSrc}
             className="w-[43px] hover:scale-[4] transition-transform duration-300 origin-left h-[43px] rounded-[4px] ease-in-out"
@@ -194,7 +195,7 @@ const RatingTopSection = () => {
   return (
     <div className="flex flex-col gap-7 items-center relative justify-center  w-[90%] ">
       <H2 className="text-center text-primaryDefault lg:text-start">1.000+ mensen gingen u voor!</H2>
-      <img src="/home/googleRating.png" className="lg:absolute lg:top-1/2 lg:-translate-y-1/2 lg:right-0" />
+      <img alt="Google-beoordeling: 4,5 van 5 sterren" src="/home/googleRating.png" className="lg:absolute lg:top-1/2 lg:-translate-y-1/2 lg:right-0" />
     </div>
   );
 };

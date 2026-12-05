@@ -37,7 +37,7 @@ export const FooterTopSection = () => {
   return (
     <div className="flex items-center justify-between">
       <Link href="/">
-        <img src={appConfig.logoSrcImg} />
+        <img alt="GreenTeam logo" src={appConfig.logoSrcImg} />
       </Link>
       <div className="flex gap-4 px-6">
         {topFooterLinks.map((link) =>

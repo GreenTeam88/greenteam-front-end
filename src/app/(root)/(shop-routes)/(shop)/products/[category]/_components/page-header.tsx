@@ -40,7 +40,7 @@ export const PageHeader = ({ category }: { category: string }) => {
             <p className="font-semibold text-[8px]">Nu extra korting met code &quot;VLOER&quot;</p>
           </button>
         </div>
-        <img className="w-[446px] rounded-[20px] h-[188px] " src={selectedCategoryData.img} />
+        <img className="w-[446px] rounded-[20px] h-[188px] " alt={selectedCategoryData.title} src={selectedCategoryData.img} />
       </div>
       <div className="w-full h-fit">{selectedCategoryData.description}</div>
     </div>

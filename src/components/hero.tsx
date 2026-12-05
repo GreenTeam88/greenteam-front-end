@@ -43,6 +43,7 @@ export const Hero: React.FC<HeroProps> = ({ imgSrc, imgClassName, calculatorSlug
   return (
     <div className="relative flex items-center justify-center w-full px-2 py-6 h-fit ">
       <img
+        alt=""
         src={imgSrc || '/hero.webp'}
         className={cn('absolute  hidden lg:block w-full h-full object-cover top-0 left-0 z-0', imgClassName)}
       />

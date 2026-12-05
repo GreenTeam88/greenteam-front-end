@@ -63,7 +63,7 @@ const cardsConfig: CardConfig[] = [
 const ZakelijkCard: React.FC<CardConfig> = ({ img: imgSrc, name }) => {
   return (
     <div className="flex flex-col border-2 border-black10 border-opacity-10">
-      <img src={imgSrc} />
+      <img alt={name} src={imgSrc} />
       <div className="flex items-center justify-center py-2">
         <h3 className="text-xl font-bold text-blackDark">{name}</h3>
       </div>

@@ -57,7 +57,7 @@ export const ImageCarousel = ({ images }: ImageCarouselProps) => {
               opacity: { duration: 0.2 },
             }}
             className="absolute   object-cover"
-            alt={`Slide ${currentIndex + 1}`}
+            alt={`Foto ${currentIndex + 1}`}
           />
         </AnimatePresence>
       </div>

@@ -5,7 +5,7 @@ export const GreenSection = () => {
   return (
     <div className="flex relative lg:justify-end bg-primaryDefault items-center lg:items-start lg:bg-white   h-fit  py-5 lg:px-0 lg:py-0 px-4 flex-col  lg:flex-row w-full">
       <div className=" lg:absolute lg:w-[80vw] top-0 left-0 justify-center lg:justify-start flex     overflow-visible  h-full lg:-ml-[7%]">
-        <img className=" hidden w-full h-full  lg:block object-cover" src="/aboutUs/greenBg.png" />
+        <img className=" hidden w-full h-full  lg:block object-cover" alt="" src="/aboutUs/greenBg.png" />
         <div className="lg:absolute gap-5 py-4 lg:max-w-[70%] relative  lg:py-0 lg:top-1/2 items-center lg:items-start lg:-translate-y-1/2 lg:left-[20%] flex flex-col xl:gap-[33px] lg:gap-[8px]">
           <h3 className="text-xl  max-w-full text-center lg:text-start   lg:text-[1.5vw] text-white lg:leading-[1.5vw]  tracking-[-2%] ">
             20 jaar ervaring in trap en vloerrenovatie.
@@ -28,7 +28,7 @@ export const GreenSection = () => {
       </div>
 
       <div className="items-center hidden lg:flex justify-center w-[25vw] bg-white h-[383px]">
-        <img src="/aboutUs/greenImg.png" className="   " />
+        <img alt="Logo GreenTeam vloeren en trappen" src="/aboutUs/greenImg.png" className="   " />
       </div>
     </div>
   );

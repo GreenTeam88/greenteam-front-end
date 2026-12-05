@@ -48,7 +48,7 @@ export const ListCard: React.FC<ListCardProps> = ({
             <PrimaryBtnLink href={btnLink}>{btnText}</PrimaryBtnLink>
           </div>
         </div>
-        <img src={imgSrc} className={cn('rounded-lg h-auto lg:w-2/5 w-full', imgClassName)} />
+        <img alt={listTitle} src={imgSrc} className={cn('rounded-lg h-auto lg:w-2/5 w-full', imgClassName)} />
       </div>
     </div>
   );

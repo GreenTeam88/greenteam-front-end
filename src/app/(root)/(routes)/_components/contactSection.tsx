@@ -17,7 +17,7 @@ export const ContactInfo = () => {
       </div>
       <div className="flex flex-col gap-[40px]">
         <div className="flex gap-[22px]  items-center">
-          <img src="/icons/envelope.svg" />
+          <img alt="" src="/icons/envelope.svg" />
           <div className="flex gap-[11px]">
             <a href={`mailto:${appConfig.email}`}>
               <BodyTextSemibold>{appConfig.email}</BodyTextSemibold>
@@ -32,7 +32,7 @@ export const ContactInfo = () => {
           </div>
         </div>
         <div className="flex gap-[22px]  items-center">
-          <img src="/icons/phone.svg" />
+          <img alt="" src="/icons/phone.svg" />
           <div className="flex gap-[11px]">
             <BodyTextSemibold>{appConfig.phoneNumber}</BodyTextSemibold>
             <div className="bg-black20 bg-opacity-20 h-[22.56px] w-[1px] "></div>
@@ -45,7 +45,7 @@ export const ContactInfo = () => {
           </div>
         </div>
         <div className="flex items-center  gap-[22px]">
-          <img src="/icons/locationIcon.svg" />
+          <img alt="" src="/icons/locationIcon.svg" />
           <div className="flex items-center gap-[11px]">
             <BodyTextSemibold>
               Rivium Boulevard 2 (HQ)
@@ -62,7 +62,7 @@ export const ContactInfo = () => {
           </div>
         </div>
         <div className="flex gap-[22px] ">
-          <img src="/icons/clock.svg" className="h-fit" />
+          <img alt="" src="/icons/clock.svg" className="h-fit" />
           <div className="flex flex-col">
             {appConfig.openingTimes.map((openingTime) => (
               <div className="flex" key={openingTime.day}>
