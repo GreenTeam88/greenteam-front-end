@@ -38,14 +38,14 @@ export const services: ServiceInfo[] = [
     thumbnailSrc: '/home/overigeDiensten.webp',
     description:
       'Breng uw woning naar een hoger comfortniveau met professionele vloerverwarming. Ongelijkmatige warmte en koude plekken worden verholpen voor een aangename en constante temperatuur in huis. Geniet van een energiezuinige en stijlvolle oplossing die zorgt voor optimaal wooncomfort, jarenlang.',
-    link: '/overig/vloerverwarming',
+    link: '/vloerverwarming',
   },
   {
     title: 'Tegelen',
     thumbnailSrc: '/home/telegen.webp',
     description:
       'Voor tegelwerk bieden wij maatwerkoplossingen van hoge kwaliteit. Van het betegelen van badkamers en keukens tot het leggen van hoogwaardige vloertegels, alles wordt vakkundig uitgevoerd. Kies voor een strakke en stijlvolle afwerking die perfect aansluit bij uw interieur.',
-    link: '/overig/tegelen',
+    link: '/tegelen',
   },
 ];
 

@@ -8,9 +8,7 @@ import OverigGietvloerenPage from '@/app/(root)/(routes)/overig/gietvloeren/page
 import OverigNatuursteenbehandelenPage from '@/app/(root)/(routes)/overig/natuursteen-behandelen/page';
 import OverigOpslagPage from '@/app/(root)/(routes)/overig/opslag/page';
 import OverigPage from '@/app/(root)/(routes)/overig/page';
-import OverigTegelenPage from '@/app/(root)/(routes)/overig/tegelen/page';
 import OverigVloerverwijderenPage from '@/app/(root)/(routes)/overig/vloer-verwijderen/page';
-import OverigVloerverwarmingPage from '@/app/(root)/(routes)/overig/vloerverwarming/page';
 import Home from '@/app/(root)/(routes)/page';
 import ParketrenovatieAanhelenUitbreidenPage from '@/app/(root)/(routes)/parketrenovatie/aanhelen-uitbreiden/page';
 import ParketrenovatieDrevelenPage from '@/app/(root)/(routes)/parketrenovatie/drevelen/page';
@@ -30,6 +28,7 @@ import StofferenTapijtVerwijderenPage from '@/app/(root)/(routes)/stofferen/tapi
 import StofferenTapijttegelsPage from '@/app/(root)/(routes)/stofferen/tapijttegels/page';
 import TrapPage from '@/app/(root)/(routes)/stofferen/trap/page';
 import StofferenVloerPage from '@/app/(root)/(routes)/stofferen/vloer/page';
+import TegelenPage from '@/app/(root)/(routes)/tegelen/page';
 import TraprenovatieBekledenMetHout from '@/app/(root)/(routes)/traprenovatie/bekleden-met-hout/page';
 import TraprenovatieBekledenMetLaminaat from '@/app/(root)/(routes)/traprenovatie/bekleden-met-laminaat/page';
 import TraprenovatieBekledenMetLinoleum from '@/app/(root)/(routes)/traprenovatie/bekleden-met-linoleum/page';
@@ -61,6 +60,7 @@ import VloerenLeggenVinylPage from '@/app/(root)/(routes)/vloeren-leggen/vinyl/p
 import VloerenLeggenVisgraatPage from '@/app/(root)/(routes)/vloeren-leggen/visgraat/page';
 import VloerenLeggenWalvisgraatPage from '@/app/(root)/(routes)/vloeren-leggen/walvisgraat/page';
 import VloerenLeggenWeensePuntPage from '@/app/(root)/(routes)/vloeren-leggen/weense-punt/page';
+import VloerverwarmingPage from '@/app/(root)/(routes)/vloerverwarming/page';
 
 type PagesMapType = {
   [key: string]: React.ReactNode;
@@ -74,10 +74,10 @@ export const pagesMap: PagesMapType = {
   offerte: <OffertePage />,
   'over-ons': <OverOnsPage />,
   overig: <OverigPage />,
-  '/overig/vloerverwarming': <OverigVloerverwarmingPage />,
+  '/vloerverwarming': <VloerverwarmingPage />,
   '/overig/egaliseren': <OverigEgaliserenPage />,
   '/overig/gietvloeren': <OverigGietvloerenPage />,
-  '/overig/tegelen': <OverigTegelenPage />,
+  '/tegelen': <TegelenPage />,
   '/overig/vloer-verwijderen': <OverigVloerverwijderenPage />,
   '/overig/natuursteen-behandelen': <OverigNatuursteenbehandelenPage />,
   '/overig/opslag': <OverigOpslagPage />,

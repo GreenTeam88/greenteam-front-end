@@ -1,6 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  async redirects() {
+    return [
+      { source: '/overig/vloerverwarming', destination: '/vloerverwarming', permanent: true },
+      { source: '/overig/tegelen', destination: '/tegelen', permanent: true },
+    ];
+  },
   eslint: {
     ignoreDuringBuilds: true,
   },
