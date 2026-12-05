@@ -1,7 +1,7 @@
 'use client';
 
 import clsx from 'clsx';
-import { AnimatePresence, motion, useAnimation, useMotionValueEvent, useScroll } from 'framer-motion';
+import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -763,51 +763,21 @@ export const HeaderLinksSection = () => {
   );
 };
 
-export const HeaderDropDowns = () => {
-  const subHeaderHidingAnimation = useAnimation();
-  const [clientSide, setClientSide] = useState(false);
-  const lastScrollTop = useRef<number>(clientSide ? window.pageYOffset || document.documentElement.scrollTop : 0);
-  const hideSubHeader = async () => {
-    await subHeaderHidingAnimation.start({ y: -200 });
-  };
-
-  const displaySubHeader = () => {
-    subHeaderHidingAnimation.start({ y: 0, transition: { bounce: false } });
-  };
-
-  // setting the client side to true so we can use the window object (to avoid the error : window is not defiened)
-  useEffect(() => {
-    setClientSide(true);
-  }, []);
-
-  // writing the logic of the dropdowns hiding and displaying
-  useEffect(() => {
-    const handleScroll = async () => {
-      const currentScrollTop = clientSide ? window.pageYOffset || document.documentElement.scrollTop : 0;
-      //if the user scroll down we want to hide the dropdowns
-      if (currentScrollTop >= lastScrollTop.current) {
-        await hideSubHeader();
-      } else {
-        // if the user scroll up we want to display the dropdowns
-        displaySubHeader();
-      }
-      lastScrollTop.current = currentScrollTop;
-    };
-    // adding and removing events only on browser (client side)
-    if (clientSide) window.addEventListener('scroll', handleScroll);
-
-    return () => {
-      if (clientSide) window.removeEventListener('scroll', handleScroll);
-    };
-  }, [lastScrollTop, clientSide]);
+export const HeaderDropDowns: React.FC<{ collapsed?: boolean }> = ({ collapsed = false }) => {
   return (
+    // the second menu row folds away under the top row while scrolling down
     <motion.div
-      animate={subHeaderHidingAnimation}
-      className="flex  bg-white  w-full z-0 pb-5  gap-[50px] justify-center items-center"
+      initial={false}
+      animate={{ height: collapsed ? 0 : 'auto', opacity: collapsed ? 0 : 1 }}
+      transition={{ duration: 0.25, ease: 'easeInOut' }}
+      style={{ overflow: collapsed ? 'hidden' : 'visible' }}
+      className="w-full bg-white"
     >
-      {headerRoutes.slice(6).map((route, index) => (
-        <HeaderLink route={route} key={route.name} index={index} />
-      ))}
+      <div className="flex w-full z-0 pb-5 gap-[50px] justify-center items-center">
+        {headerRoutes.slice(6).map((route, index) => (
+          <HeaderLink route={route} key={route.name} index={index} />
+        ))}
+      </div>
     </motion.div>
   );
 };
@@ -816,10 +786,17 @@ const DesktopHeader = () => {
   const { scrollY } = useScroll();
   const [isVisible, setIsVisible] = useState(true);
 
+  const [isCollapsed, setIsCollapsed] = useState(false);
+
   const SCROLL_THRESHOLD = 50;
 
   useMotionValueEvent(scrollY, 'change', (latest: number) => {
     setIsVisible(latest < SCROLL_THRESHOLD);
+    // scrolling down: fold the second menu row away; scrolling up or at the top: show it again
+    const previous = scrollY.getPrevious() ?? 0;
+    if (latest < SCROLL_THRESHOLD) setIsCollapsed(false);
+    else if (latest > previous) setIsCollapsed(true);
+    else if (latest < previous) setIsCollapsed(false);
   });
 
   return (
@@ -838,14 +815,14 @@ const DesktopHeader = () => {
         )}
       </AnimatePresence>
       <div className="relative w-full bg-white">
-        {/* logo vertically centered over both white rows */}
+        {/* logo vertically centered in the white bar (both rows, or the top row when collapsed) */}
         <HeaderLogo className="absolute z-[60] left-8 top-1/2 -translate-y-1/2" />
         <div className="z-50 items-center hidden w-full py-6 bg-white lg:flex">
           {/* the top section that includes the links and the social links */}
           <HeaderTopSection hideLogo />
         </div>
         {/* a section for the dropdowns (last row) */}
-        <HeaderDropDowns />
+        <HeaderDropDowns collapsed={isCollapsed} />
       </div>
     </div>
   );
