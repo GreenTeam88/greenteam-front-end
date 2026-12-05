@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie/bekleden-met-linoleum',
-  imgSrc: '/traprenovatie/traprenovatie-5.png',
+  imgSrc: '/traprenovatie/traprenovatie-5.webp',
   paragraphs: [
     <BodyText key="1">
       Linoleum is de perfecte keuze voor een trap die duurzaamheid, veiligheid en stijl combineert. Het is ecologisch

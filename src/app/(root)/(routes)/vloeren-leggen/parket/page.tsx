@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Parket leggen',
-    imgSrc: '/vloeren-leggen/parket-leggen/parket-leggen-2.png',
+    imgSrc: '/vloeren-leggen/parket-leggen/parket-leggen-2.webp',
     paragraphs: [
       <div key="1">
         Een parketvloer komt pas echt tot zijn recht als deze vakkundig wordt gelegd. Bij Green Team zorgen we ervoor
@@ -106,7 +106,7 @@ export default function VloerenLeggenParketPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/parket-leggen/parket-leggen-1.png"
+        imgSrc="/vloeren-leggen/parket-leggen/parket-leggen-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -124,9 +124,9 @@ export default function VloerenLeggenParketPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/vloeren-leggen/parket-leggen/parket-leggen-3.png'}
-        secondImg="/vloeren-leggen/parket-leggen/parket-leggen-4.png"
-        thirdImg="/vloeren-leggen/parket-leggen/parket-leggen-5.png"
-        fourthImg="/vloeren-leggen/parket-leggen/parket-leggen-6.png"
+        secondImg="/vloeren-leggen/parket-leggen/parket-leggen-4.webp"
+        thirdImg="/vloeren-leggen/parket-leggen/parket-leggen-5.webp"
+        fourthImg="/vloeren-leggen/parket-leggen/parket-leggen-6.webp"
         fifthImg="/vloeren-leggen/parket-leggen/parket-leggen-7.png"
         firstImgTopText="Parket"
         firstImgBottomText="Herbergstraat, Alkmaar"

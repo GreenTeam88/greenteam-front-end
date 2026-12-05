@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/laminaat',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-2.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-2.webp',
   paragraphs: [
     <BodyText key="1">
       Laminaat is de ideale keuze voor wie een stijlvolle vloer wil zonder in te leveren op gebruiksgemak. Het biedt de

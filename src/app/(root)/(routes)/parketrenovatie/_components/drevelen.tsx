@@ -4,7 +4,7 @@ import { InfoCardProps, WhiteInfoCard } from '../../diensten/_components/cards';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/parketrenovatie/drevelen',
-  imgSrc: '/Parketrenovatie/seventhFloor.png',
+  imgSrc: '/Parketrenovatie/seventhFloor.webp',
   paragraphs: [
     <BodyText key="1">
       Bij drevelen slaan we spijkers met precisie dieper in de vloer, zodat ze stevig in de ondervloer verankerd zijn en

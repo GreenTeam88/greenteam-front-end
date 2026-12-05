@@ -3,7 +3,7 @@ import { InfoCardProps, OrangeInfoCard } from './cards';
 
 const config: InfoCardProps = {
   title: 'Vloeren leggen ',
-  imgSrc: '/diensten/Vloerenleggen.png',
+  imgSrc: '/diensten/Vloerenleggen.webp',
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie',
   secondBtnText: 'Offerte aanvragen',

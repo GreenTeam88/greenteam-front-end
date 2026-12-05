@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Schuren en behandelen - voor een perfecte afwerking',
-    imgSrc: '/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-2.png',
+    imgSrc: '/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-2.webp',
     paragraphs: [
       <div key="1">
         Onze schuur - en behandeling service brengt uw trap terug in topconditie. Wat kunt u verwachten? {' '}
@@ -40,7 +40,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Lakken',
-    imgSrc: '/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-3.png',
+    imgSrc: '/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-3.webp',
     paragraphs: [
       <div key="1">
         Voor een slijtvaste, beschermende trap is lakken een uitstekende keuze. Deze behandeling is ideaal voor
@@ -106,7 +106,7 @@ const whatWaitingForConfig: InfoCardProps = {
       uitbesteed. In heel veel gevallen is deze afspraak niet nodig, en is advies via mail contact met foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-9.png',
+  imgSrc: '/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -114,7 +114,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieSchurenEnBehandelen() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/schuren-en-behandelen/hero.png" />
+      <Hero imgSrc="/traprenovatie/schuren-en-behandelen/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Schuren en behandelen"
@@ -127,7 +127,7 @@ export default function TraprenovatieSchurenEnBehandelen() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-1.png"
+        imgSrc="/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-1.webp"
         orangeText="Geen zorgen, wij zorgen voor een complete transformatie!"
       />
       <CardsSection
@@ -147,10 +147,10 @@ export default function TraprenovatieSchurenEnBehandelen() {
         firstImg={'/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-4.png'}
         firstImgTopText="Schuren"
         firstImgBottomText="Vechtstraat, Zwolle"
-        secondImg="/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-5.png"
+        secondImg="/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-5.webp"
         secondImgTopText="Schuren"
         secondImgBottomText="Kleiweg, Rotterdam"
-        thirdImg="/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-6.png"
+        thirdImg="/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-6.webp"
         thirdImgTopText="Schuren"
         thirdImgBottomText="Schansstraat, Emmen"
         fourthImg="/traprenovatie/schuren-en-behandelen/schuren-en-behandelen-7.png"

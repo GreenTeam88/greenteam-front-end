@@ -13,7 +13,7 @@ import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Tapijttegels - stijlvol, comfortabel en duurzaam',
-    imgSrc: '/stofferen/tapijttegels/tapijttegels-2.png',
+    imgSrc: '/stofferen/tapijttegels/tapijttegels-2.webp',
     paragraphs: [
       <div key="1">
         Met onze tapijttegel service geven we uw woning een nieuwe, frisse uitstraling. Dit is hoe wij te werk gaan:{' '}
@@ -91,7 +91,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function StofferenTapijttegelsPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/stofferen/hero.png" />
+      <Hero imgSrc="/stofferen/hero.webp" />
       <ListCard
         sectionName="Stofferen"
         pageName="Tapijttegels"
@@ -104,7 +104,7 @@ export default function StofferenTapijttegelsPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/stofferen/tapijttegels/tapijttegels-1.png"
+        imgSrc="/stofferen/tapijttegels/tapijttegels-1.webp"
         orangeText="Geen zorgen, wij hebben dé oplossing!"
       />
       <CardsSection
@@ -122,10 +122,10 @@ export default function StofferenTapijttegelsPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/stofferen/tapijttegels/tapijttegels-3.png'}
-        secondImg="/stofferen/tapijttegels/tapijttegels-4.png"
-        thirdImg="/stofferen/tapijttegels/tapijttegels-5.png"
-        fourthImg="/stofferen/tapijttegels/tapijttegels-6.png"
-        fifthImg="/stofferen/tapijttegels/tapijttegels-7.png"
+        secondImg="/stofferen/tapijttegels/tapijttegels-4.webp"
+        thirdImg="/stofferen/tapijttegels/tapijttegels-5.webp"
+        fourthImg="/stofferen/tapijttegels/tapijttegels-6.webp"
+        fifthImg="/stofferen/tapijttegels/tapijttegels-7.webp"
         firstImgTopText="Tapijttegel"
         firstImgBottomText="Genooierhof, Venlo"
         secondImgTopText="Tapijttegel"

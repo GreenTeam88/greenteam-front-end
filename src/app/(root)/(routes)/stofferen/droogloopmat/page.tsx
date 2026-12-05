@@ -13,7 +13,7 @@ import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Droogloopmat',
-    imgSrc: '/stofferen/droogloopmat/droogloopmat-2.png',
+    imgSrc: '/stofferen/droogloopmat/droogloopmat-2.webp',
     paragraphs: [
       <div key="1">Met een droogloopmat geeft u uw entree een nieuwe look én verbetert u de functionaliteit: </div>,
       <ul key="3" className="flex flex-col py-3 list-disc gap-4 list-inside">
@@ -84,7 +84,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function StofferenDroogloopmatPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/stofferen/hero.png" />
+      <Hero imgSrc="/stofferen/hero.webp" />
       <ListCard
         sectionName="Stofferen"
         pageName="Droogloopmat"
@@ -97,7 +97,7 @@ export default function StofferenDroogloopmatPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/stofferen/droogloopmat/droogloopmat-1.png"
+        imgSrc="/stofferen/droogloopmat/droogloopmat-1.webp"
         orangeText=" Geen zorgen, wij hebben dé oplossing! "
       />
       <CardsSection
@@ -113,10 +113,10 @@ export default function StofferenDroogloopmatPage() {
         description="Help, mijn droogloopmat is aan vervanging toe!"
         btnText="Help, mijn droogloopmat is aan vervanging toe!"
         firstImg={'/stofferen/droogloopmat/droogloopmat-3.png'}
-        secondImg="/stofferen/droogloopmat/droogloopmat-4.png"
-        thirdImg="/stofferen/droogloopmat/droogloopmat-5.png"
-        fourthImg="/stofferen/droogloopmat/droogloopmat-6.png"
-        fifthImg="/stofferen/droogloopmat/droogloopmat-7.png"
+        secondImg="/stofferen/droogloopmat/droogloopmat-4.webp"
+        thirdImg="/stofferen/droogloopmat/droogloopmat-5.webp"
+        fourthImg="/stofferen/droogloopmat/droogloopmat-6.webp"
+        fifthImg="/stofferen/droogloopmat/droogloopmat-7.webp"
         firstImgTopText="Droogloopmat"
         firstImgBottomText="Ruigoord, Rotterdam"
         secondImgTopText="Droogloopmat"

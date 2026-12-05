@@ -13,7 +13,7 @@ import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Deurmat - functionaliteit en stijl in één',
-    imgSrc: '/stofferen/deurmat/deurmat-2.png',
+    imgSrc: '/stofferen/deurmat/deurmat-2.webp',
     paragraphs: [
       <div key="1">
          Een deurmat is meer dan alleen een praktisch item; het is de eerste indruk van uw woning. Met een kwalitatieve
@@ -78,7 +78,7 @@ const whatWaitingForConfig: InfoCardProps = {
       jarenlange kennis en ervaring met zich meebrengen om zo uw entree weer de perfecte uitstraling te geven!{' '}
     </BodyText>,
   ],
-  imgSrc: '/stofferen/deurmat/deurmat-8.png',
+  imgSrc: '/stofferen/deurmat/deurmat-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -86,7 +86,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function StofferenDeurmatPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/stofferen/hero.png" />
+      <Hero imgSrc="/stofferen/hero.webp" />
       <ListCard
         sectionName="Stofferen"
         pageName="Deurmat"
@@ -99,7 +99,7 @@ export default function StofferenDeurmatPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/stofferen/deurmat/deurmat-1.png"
+        imgSrc="/stofferen/deurmat/deurmat-1.webp"
         orangeText="Geen zorgen, wij hebben de perfecte oplossing voor u! "
       />
       <CardsSection
@@ -115,10 +115,10 @@ export default function StofferenDeurmatPage() {
         description="Bekijk de resultaten van onze deurmatten en ontdek hoe we verouderde en versleten matten transformeren tot stijlvolle en functionele toegangspunten. Veel tevreden klanten zijn enthousiast over de kwaliteit en uitstraling van onze deurmatten, en uw entree kan de volgende zijn!"
         btnText="Bereken uw deurmat"
         firstImg={'/stofferen/deurmat/deurmat-3.png'}
-        secondImg="/stofferen/deurmat/deurmat-4.png"
-        thirdImg="/stofferen/deurmat/deurmat-5.png"
-        fourthImg="/stofferen/deurmat/deurmat-6.png"
-        fifthImg="/stofferen/deurmat/deurmat-7.png"
+        secondImg="/stofferen/deurmat/deurmat-4.webp"
+        thirdImg="/stofferen/deurmat/deurmat-5.webp"
+        fourthImg="/stofferen/deurmat/deurmat-6.webp"
+        fifthImg="/stofferen/deurmat/deurmat-7.webp"
         firstImgTopText="Deurmat"
         firstImgBottomText="Emerparklaan, Breda"
         secondImgTopText="Deurmat"

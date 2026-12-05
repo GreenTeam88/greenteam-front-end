@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/stofferen/tapijttegels',
-  imgSrc: '/stofferen/stofferen-3.png',
+  imgSrc: '/stofferen/stofferen-3.webp',
   paragraphs: [
     <BodyText key="1">
       Met onze tapijttegelservice geeft u uw woning een frisse en moderne uitstraling. We starten met nauwkeurige

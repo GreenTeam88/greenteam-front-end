@@ -20,7 +20,7 @@ export const ProductCard = ({ product }: { product: Product }) => {
         {productImage ? (
           <img alt={product.title} src={productImage} className="w-full h-full absolute  rounded-t-lg " />
         ) : (
-          <img alt={product.title} src="/shop/products/product-default-image.png" className="w-full h-full z-0 absolute  rounded-t-lg " />
+          <img alt={product.title} src="/shop/products/product-default-image.webp" className="w-full h-full z-0 absolute  rounded-t-lg " />
         )}
         <div className="bg-[#D3E0D9] w-fit flex rounded-lg gap-1 z-10 relative top-2 left-[6px] h-[28px] items-center px-1 pr-3">
           <GiftIcon />

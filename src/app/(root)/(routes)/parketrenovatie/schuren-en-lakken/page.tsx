@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Schuren',
-    imgSrc: '/Parketrenovatie/schuren-en-lakken-2.png',
+    imgSrc: '/Parketrenovatie/schuren-en-lakken-2.webp',
     paragraphs: [
       <>
         Dagelijks wordt er gelopen op een houten vloer. Het is dan ook logisch dat op een gegeven moment gebruikssporen
@@ -103,11 +103,11 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function ParketrenovatieSchurenEnLakkenPage() {
   return (
     <div className="flex flex-col  relative z-0 items-center w-full">
-      <Hero imgSrc="/Parketrenovatie/schuren-en-lakken-hero.png" />{' '}
+      <Hero imgSrc="/Parketrenovatie/schuren-en-lakken-hero.webp" />{' '}
       <SecondSection
         sectionName="Parket Renovatie"
         pageName="Schuren en lakken"
-        image="/Parketrenovatie/schuren-en-lakken-1.png"
+        image="/Parketrenovatie/schuren-en-lakken-1.webp"
       />
       <CardsSection
         description="Stapsgewijs naar een perfect resultaat"
@@ -120,10 +120,10 @@ export default function ParketrenovatieSchurenEnLakkenPage() {
       <ParketrenovatieWhyGreenTeam />
       <ParketrenovatieStoreSection
         firstImg={'/Parketrenovatie/schuren-en-lakken-4.png'}
-        secondImg="/Parketrenovatie/schuren-en-lakken-5.png"
+        secondImg="/Parketrenovatie/schuren-en-lakken-5.webp"
         thirdImgTopText="Lakken"
-        thirdImg="/Parketrenovatie/schuren-en-lakken-6.png"
-        fourthImg="/Parketrenovatie/schuren-en-lakken-7.png"
+        thirdImg="/Parketrenovatie/schuren-en-lakken-6.webp"
+        fourthImg="/Parketrenovatie/schuren-en-lakken-7.webp"
         fifthImg="/Parketrenovatie/schuren-en-lakken-8.png"
         firstImgTopText="Schuren"
         secondImgTopText="Schuren"

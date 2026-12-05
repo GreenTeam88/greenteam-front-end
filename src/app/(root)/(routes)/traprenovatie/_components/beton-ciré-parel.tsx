@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie/beton-cire/parel',
-  imgSrc: '/traprenovatie/traprenovatie-11.png',
+  imgSrc: '/traprenovatie/traprenovatie-11.webp',
   paragraphs: [
     <BodyText key="1">
       Wilt u uw interieur een stabiele en luxueuze uitstraling geven? BetonCiré Parel biedt een naadloze, glanzende

@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/parketrenovatie/schuren-en-polijsten',
 
-  imgSrc: '/Parketrenovatie/firstFloor.png',
+  imgSrc: '/Parketrenovatie/firstFloor.webp',
   paragraphs: [
     <BodyText key="1">
       Dagelijks gebruik van een houten vloer leidt onvermijdelijk tot slijtage zoals krasjes, oneffenheden en vlekjes.

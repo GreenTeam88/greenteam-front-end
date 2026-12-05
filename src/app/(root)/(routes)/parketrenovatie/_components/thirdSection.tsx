@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/parketrenovatie/schuren-en-lakken',
 
-  imgSrc: '/Parketrenovatie/secondFloor.png',
+  imgSrc: '/Parketrenovatie/secondFloor.webp',
   paragraphs: [
     <BodyText key="1">
       Dagelijks gebruik van een houten vloer leidt onvermijdelijk tot gebruikssporen zoals krasjes, oneffenheden en

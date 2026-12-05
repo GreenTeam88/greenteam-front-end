@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/overig/egaliseren',
-  imgSrc: '/overig/overig-2.png',
+  imgSrc: '/overig/overig-2.webp',
   paragraphs: [
     <BodyText key="1">
       Een geëgaliseerde vloer is essentieel voor een strak en duurzaam eindresultaat. Wij reinigen en inspecteren de

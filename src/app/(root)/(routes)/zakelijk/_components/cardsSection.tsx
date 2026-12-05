@@ -28,7 +28,7 @@ const cardsConfig: CardConfig[] = [
   },
   {
     name: 'Winkels',
-    img: '/zakelijk/cards/cards-6.png',
+    img: '/zakelijk/cards/cards-6.webp',
   },
   {
     name: 'Musea',

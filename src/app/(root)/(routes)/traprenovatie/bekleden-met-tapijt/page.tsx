@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Dichte trap - Trapstoffering - de perfecte mix van functionaliteit en stijl  ',
-    imgSrc: '/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-2.png',
+    imgSrc: '/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-2.webp',
     paragraphs: [
       <div key="1">
         Met onze professionele trapstoffering geeft u uw oude trap niet alleen een frisse uitstraling, maar verbetert u
@@ -39,7 +39,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Open trap - ruimtelijk, licht en stijlvol',
-    imgSrc: '/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-3.png',
+    imgSrc: '/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-3.webp',
     paragraphs: [
       <div key="1">
         Een open trap brengt charme en licht in uw woning, maar soms is het tijd voor een update. Wat kunt u van ons
@@ -104,7 +104,7 @@ const whatWaitingForConfig: InfoCardProps = {
       contact met ons op voor een afspraak. 
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-9.png',
+  imgSrc: '/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -112,7 +112,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBekledenMetTapijt() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/bekleden-met-tapijt/hero.png" />
+      <Hero imgSrc="/traprenovatie/bekleden-met-tapijt/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Bekleden met tapijt"
@@ -125,7 +125,7 @@ export default function TraprenovatieBekledenMetTapijt() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-1.png"
+        imgSrc="/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-1.webp"
         orangeText="Geen zorgen, wij zorgen voor een traptransformatie!"
       />
       <CardsSection
@@ -145,13 +145,13 @@ export default function TraprenovatieBekledenMetTapijt() {
         firstImg={'/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-4.png'}
         firstImgTopText="Hazenweg, Almere"
         firstImgBottomText="Dalweg, Arnhem"
-        secondImg="/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-5.png"
+        secondImg="/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-5.webp"
         secondImgBottomText="Smitshoekse Baan, Barendrecht"
         secondImgTopText="Bekleden met tapijt"
-        thirdImg="/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-6.png"
+        thirdImg="/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-6.webp"
         thirdImgBottomText="Vrouwesteeg, Gouda"
         thirdImgTopText="Bekleden met tapijt"
-        fourthImg="/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-7.png"
+        fourthImg="/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-7.webp"
         fourthImgTopText="Bekleden met tapijt"
         fourthImgBottomText="Vechtstraat, Zwolle"
         fifthImg="/traprenovatie/bekleden-met-tapijt/bekleden-met-tapijt-8.png"

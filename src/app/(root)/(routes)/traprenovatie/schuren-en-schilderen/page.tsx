@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Schuren en schilderen - vakmanschap voor een frisse look',
-    imgSrc: '/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-2.png',
+    imgSrc: '/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-2.webp',
     paragraphs: [
       <div key="1">
         Laat uw trap weer stralen met onze professionele aanpak. Wij combineren precisie en hoogwaardige materialen voor
@@ -80,7 +80,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet noodzakelijk en is advies via mail contact met foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-8.png',
+  imgSrc: '/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -88,7 +88,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieSchurenEnSchilderen() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/schuren-en-schilderen/hero.png" />
+      <Hero imgSrc="/traprenovatie/schuren-en-schilderen/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Schuren en schilderen"
@@ -101,7 +101,7 @@ export default function TraprenovatieSchurenEnSchilderen() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-1.png"
+        imgSrc="/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-1.webp"
         orangeText="Geen zorgen, wij zorgen voor een strakke, moderne trap!"
       />
       <CardsSection
@@ -124,7 +124,7 @@ export default function TraprenovatieSchurenEnSchilderen() {
         secondImg="/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-4.png"
         secondImgBottomText="Grote Beer, Veendaal"
         secondImgTopText="Schilderen"
-        thirdImg="/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-5.png"
+        thirdImg="/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-5.webp"
         thirdImgTopText="Schilderen"
         thirdImgBottomText="Gevers Deynootweg, Den Haag"
         fourthImg="/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-6.png"

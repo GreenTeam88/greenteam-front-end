@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Wat is frezen?',
-    imgSrc: '/Parketrenovatie/v-groef-frezen-2.png',
+    imgSrc: '/Parketrenovatie/v-groef-frezen-2.webp',
     paragraphs: [
       <>
         Frezen is een techniek waarbij een roterend gereedschap - de frees - wordt gebruikt om materiaal tussen de
@@ -29,7 +29,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Wat zijn V-groeven?',
-    imgSrc: '/Parketrenovatie/v-groef-frezen-3.png',
+    imgSrc: '/Parketrenovatie/v-groef-frezen-3.webp',
     paragraphs: [
       <>
         <BodyText>
@@ -91,7 +91,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/Parketrenovatie/v-groef-frezen-9.png',
+  imgSrc: '/Parketrenovatie/v-groef-frezen-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -99,10 +99,10 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function Home() {
   return (
     <div className="flex flex-col  relative z-0 items-center w-full">
-      <Hero imgSrc="/Parketrenovatie/v-groef-frezen-hero.png" />{' '}
+      <Hero imgSrc="/Parketrenovatie/v-groef-frezen-hero.webp" />{' '}
       <SecondSection
         sectionName="Parket Renovatie"
-        image="/Parketrenovatie/v-groef-frezen-1.png"
+        image="/Parketrenovatie/v-groef-frezen-1.webp"
         pageName="V-groef-frezen"
       />
       <CardsSection
@@ -117,9 +117,9 @@ export default function Home() {
       <ParketrenovatieStoreSection
         firstImg={'/Parketrenovatie/v-groef-frezen-4.png'}
         secondImg="/Parketrenovatie/v-groef-frezen-5.png"
-        thirdImg="/Parketrenovatie/v-groef-frezen-6.png"
-        fourthImg="/Parketrenovatie/v-groef-frezen-7.png"
-        fifthImg="/Parketrenovatie/v-groef-frezen-8.png"
+        thirdImg="/Parketrenovatie/v-groef-frezen-6.webp"
+        fourthImg="/Parketrenovatie/v-groef-frezen-7.webp"
+        fifthImg="/Parketrenovatie/v-groef-frezen-8.webp"
         firstImgTopText="V-groef frezen"
         secondImgTopText="V-groef frezen"
         thirdImgTopText="V-groef frezen"

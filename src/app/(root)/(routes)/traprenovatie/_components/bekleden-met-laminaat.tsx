@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie/bekleden-met-laminaat',
-  imgSrc: '/traprenovatie/traprenovatie-2.png',
+  imgSrc: '/traprenovatie/traprenovatie-2.webp',
   paragraphs: [
     <BodyText key="1">
       Geef uw trap een nieuwe look met laminaat, de ideale keuze voor wie stijl, functionaliteit en betaalbaarheid

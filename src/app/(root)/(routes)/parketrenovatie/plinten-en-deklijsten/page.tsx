@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Wat zijn plinten?',
-    imgSrc: '/Parketrenovatie/schuren-en-lakken-2.png',
+    imgSrc: '/Parketrenovatie/schuren-en-lakken-2.webp',
     paragraphs: [
       <>
         Plinten zorgen voor een nette overgang tussen vloer en muur en verbergen eventuele onregelmatigheden. Ze zijn
@@ -31,7 +31,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Wat zijn deklijsten?',
-    imgSrc: '/Parketrenovatie/plinten-en-deklijsten-3.png',
+    imgSrc: '/Parketrenovatie/plinten-en-deklijsten-3.webp',
     paragraphs: [
       <>
         <BodyText>
@@ -96,7 +96,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/Parketrenovatie/plinten-en-deklijsten-9.png',
+  imgSrc: '/Parketrenovatie/plinten-en-deklijsten-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -104,10 +104,10 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function ParketrenovatiePlintenEnDeklijstenPage() {
   return (
     <div className="flex flex-col  relative z-0 items-center w-full">
-      <Hero imgSrc="/Parketrenovatie/plinten-en-deklijsten-hero.png" />{' '}
+      <Hero imgSrc="/Parketrenovatie/plinten-en-deklijsten-hero.webp" />{' '}
       <SecondSection
         sectionName="Parket Renovatie"
-        image="/Parketrenovatie/plinten-en-deklijsten-1.png"
+        image="/Parketrenovatie/plinten-en-deklijsten-1.webp"
         pageName="Plinten en deklijsten"
       />
       <CardsSection
@@ -122,8 +122,8 @@ export default function ParketrenovatiePlintenEnDeklijstenPage() {
       <ParketrenovatieStoreSection
         firstImg={'/Parketrenovatie/plinten-en-deklijsten-4.png'}
         secondImg="/Parketrenovatie/plinten-en-deklijsten-5.png"
-        thirdImg="/Parketrenovatie/plinten-en-deklijsten-6.png"
-        fourthImg="/Parketrenovatie/plinten-en-deklijsten-7.png"
+        thirdImg="/Parketrenovatie/plinten-en-deklijsten-6.webp"
+        fourthImg="/Parketrenovatie/plinten-en-deklijsten-7.webp"
         fifthImg="/Parketrenovatie/plinten-en-deklijsten-8.png"
         firstImgTopText="Plinten"
         secondImgTopText="Deklijsten"

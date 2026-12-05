@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie/bekleden-met-tapijt',
-  imgSrc: '/traprenovatie/traprenovatie-4.png',
+  imgSrc: '/traprenovatie/traprenovatie-4.webp',
   paragraphs: [
     <BodyText key="1">
       Met onze professionele trapstoffering geeft u uw oude trap niet alleen een frisse uitstraling, maar verbetert u

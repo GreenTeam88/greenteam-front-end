@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Schuren',
-    imgSrc: '/Parketrenovatie/schuren-en-lakken-2.png',
+    imgSrc: '/Parketrenovatie/schuren-en-lakken-2.webp',
     paragraphs: [
       <>
         Dagelijks wordt er gelopen op een houten vloer. Het is dan ook logisch dat op een gegeven moment gebruikssporen
@@ -31,7 +31,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Hardwaxen',
-    imgSrc: '/Parketrenovatie/schuren-en-hardwaxen-3.png',
+    imgSrc: '/Parketrenovatie/schuren-en-hardwaxen-3.webp',
     paragraphs: [
       <>
         <BodyText>
@@ -93,7 +93,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/Parketrenovatie/schuren-en-hardwaxen-9.png',
+  imgSrc: '/Parketrenovatie/schuren-en-hardwaxen-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -101,11 +101,11 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function ParketrenovatieSchurenEnHardwaxenPage() {
   return (
     <div className="flex flex-col  relative z-0 items-center w-full">
-      <Hero imgSrc="/Parketrenovatie/schuren-en-hardwaxen-hero.png" />
+      <Hero imgSrc="/Parketrenovatie/schuren-en-hardwaxen-hero.webp" />
 
       <SecondSection
         sectionName="Parket Renovatie"
-        image="/Parketrenovatie/schuren-en-hardwaxen-1.png"
+        image="/Parketrenovatie/schuren-en-hardwaxen-1.webp"
         pageName="Schuren en hardwaxen"
       />
       <CardsSection
@@ -121,13 +121,13 @@ export default function ParketrenovatieSchurenEnHardwaxenPage() {
         firstImg={'/Parketrenovatie/schuren-en-hardwaxen-4.png'}
         firstImgTopText="Schuren"
         firstImgBottomText="Stadshart, Zoetermeer"
-        secondImg="/Parketrenovatie/schuren-en-hardwaxen-5.png"
+        secondImg="/Parketrenovatie/schuren-en-hardwaxen-5.webp"
         secondImgTopText="Hardwaxen"
         secondImgBottomText="Oostersingel, Assen"
-        thirdImg="/Parketrenovatie/schuren-en-hardwaxen-6.png"
+        thirdImg="/Parketrenovatie/schuren-en-hardwaxen-6.webp"
         thirdImgTopText="Hardwaxen"
         thirdImgBottomText="Limbrichterstraat, Sittard"
-        fourthImg="/Parketrenovatie/schuren-en-hardwaxen-7.png"
+        fourthImg="/Parketrenovatie/schuren-en-hardwaxen-7.webp"
         fourthImgTopText="Hardwaxen"
         fourthImgBottomText="Breestraat, Leiden"
         fifthImg="/Parketrenovatie/schuren-en-hardwaxen-8.png"

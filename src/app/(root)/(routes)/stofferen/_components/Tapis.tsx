@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-13.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-13.webp',
   paragraphs: [
     <BodyText key="1">
       Dagelijks wordt er gelopen op een houten vloer. Het is dan ook logisch dat op een gegeven moment gebruikssporen

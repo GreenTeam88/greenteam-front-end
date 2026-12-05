@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/visgraat',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-6.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-6.webp',
   paragraphs: [
     <BodyText key="1">
       Een visgraatvloer brengt direct elegantie en stijl in uw woning met zijn karakteristieke, tijdloze patroon. Of u

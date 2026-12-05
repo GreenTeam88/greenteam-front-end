@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold, H2 } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/stofferen/trap',
-  imgSrc: '/stofferen/stofferen-1.png',
+  imgSrc: '/stofferen/stofferen-1.webp',
   paragraphs: [
     <BodyText key="1">
       Met onze trapstoffering maken we van uw trap een stijlvolle blikvanger. We starten met een nauwkeurige meting en

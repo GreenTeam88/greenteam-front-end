@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Walvisgraat',
-    imgSrc: '/vloeren-leggen/walvisgraat/walvisgraat-2.png',
+    imgSrc: '/vloeren-leggen/walvisgraat/walvisgraat-2.webp',
     paragraphs: [
       <div key="1">
         Walvisgraat is de elegante grote broer van de traditionele visgraatvloer. Dit patroon bestaat uit bredere en
@@ -82,7 +82,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/vloeren-leggen/walvisgraat/walvisgraat-8.png',
+  imgSrc: '/vloeren-leggen/walvisgraat/walvisgraat-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -102,7 +102,7 @@ export default function VloerenLeggenWalvisgraatPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/walvisgraat/walvisgraat-1.png"
+        imgSrc="/vloeren-leggen/walvisgraat/walvisgraat-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -120,10 +120,10 @@ export default function VloerenLeggenWalvisgraatPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/vloeren-leggen/walvisgraat/walvisgraat-3.png'}
-        secondImg="/vloeren-leggen/walvisgraat/walvisgraat-4.png"
-        thirdImg="/vloeren-leggen/walvisgraat/walvisgraat-5.png"
-        fourthImg="/vloeren-leggen/walvisgraat/walvisgraat-6.png"
-        fifthImg="/vloeren-leggen/walvisgraat/walvisgraat-7.png"
+        secondImg="/vloeren-leggen/walvisgraat/walvisgraat-4.webp"
+        thirdImg="/vloeren-leggen/walvisgraat/walvisgraat-5.webp"
+        fourthImg="/vloeren-leggen/walvisgraat/walvisgraat-6.webp"
+        fifthImg="/vloeren-leggen/walvisgraat/walvisgraat-7.webp"
         firstImgTopText="Walvisgraat"
         firstImgBottomText="Lindenlaan, Zeist"
         secondImgTopText="Walvisgraat"

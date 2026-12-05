@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/bourgogne',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-14.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-14.webp',
   paragraphs: [
     <BodyText key="1">
       Een Bourgogne vloer is meer dan alleen een vloer; het is een kunstwerk uit de Franse regio Bourgondië. Deze

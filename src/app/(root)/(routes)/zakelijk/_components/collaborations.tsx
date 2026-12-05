@@ -3,7 +3,7 @@ import { InfoCardProps, OrangeInfoCard } from '../../diensten/_components/cards'
 const config: InfoCardProps = {
   mainTitle: 'Samenwerkingen',
   title: 'De vakmensen van GreenTeam denken graag mee met al uw vragen.',
-  imgSrc: '/zakelijk/construction-team-working-blueprint-new-project.png',
+  imgSrc: '/zakelijk/construction-team-working-blueprint-new-project.webp',
   buttonText: 'Offerte aanvragen',
   imgClassName: 'max-w-[598px]',
   buttonLink: '/offerte',

@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Mozaïek',
-    imgSrc: '/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-2.png',
+    imgSrc: '/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-2.webp',
     paragraphs: [
       <div key="1">
         Mozaïektegels zijn de ultieme keuze voor wie op zoek is naar iets bijzonders. Met kleine door de hand geplaatste
@@ -37,7 +37,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Patroon',
-    imgSrc: '/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-3.png',
+    imgSrc: '/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-3.webp',
     paragraphs: [
       <div key="1">
          Een patroonvloer tilt uw interieur naar een hoger niveau. Denk aan designs zoals visgraat, chevron of
@@ -107,7 +107,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-9.png',
+  imgSrc: '/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -123,7 +123,7 @@ export default function VloerenLeggenMozaiekOfPatroonPage() {
         listItems={['Kunstzinnige mozaïekpatronen', 'Tijdloze charme', 'Duurzaam', 'Een opvallend interieur']}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-1.png"
+        imgSrc="/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -142,9 +142,9 @@ export default function VloerenLeggenMozaiekOfPatroonPage() {
         btnLink="/offerte"
         firstImg={'/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-4.png'}
         secondImg="/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-5.png"
-        thirdImg="/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-6.png"
-        fourthImg="/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-7.png"
-        fifthImg="/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-8.png"
+        thirdImg="/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-6.webp"
+        fourthImg="/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-7.webp"
+        fifthImg="/vloeren-leggen/mozaïek-en-patroon/mozaïek-en-patroon-8.webp"
         firstImgTopText="Mozaïek"
         firstImgBottomText="Kooltuin, Alkmaar"
         secondImgTopText="Mozaïek"

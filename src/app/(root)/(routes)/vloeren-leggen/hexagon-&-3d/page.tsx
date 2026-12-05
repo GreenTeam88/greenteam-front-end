@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Hexagon',
-    imgSrc: '/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-2.png',
+    imgSrc: '/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-2.webp',
     paragraphs: [
       <div key="1">
         Hexagonale tegels zijn dé keuze voor wie een interieur met karakter wil. Deze zeshoekige tegels creëren een
@@ -37,7 +37,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: '3D',
-    imgSrc: '/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-3.png',
+    imgSrc: '/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-3.webp',
     paragraphs: [
       <div key="1">
         Ga voor een vloer die niet alleen praktisch is, maar ook een visueel statement maakt. Een 3D-vloer brengt diepte
@@ -107,7 +107,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-9.png',
+  imgSrc: '/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -123,7 +123,7 @@ export default function VloerenLeggenHexagonEn3DPage() {
         listItems={['Verouderde uitstraling', 'Hardnekkige vlekken', 'Achterstallig onderhoud', 'Doffe plekken']}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-1.png"
+        imgSrc="/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -142,9 +142,9 @@ export default function VloerenLeggenHexagonEn3DPage() {
         btnLink="/offerte"
         firstImg={'/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-4.png'}
         secondImg="/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-5.png"
-        thirdImg="/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-6.png"
-        fourthImg="/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-7.png"
-        fifthImg="/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-8.png"
+        thirdImg="/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-6.webp"
+        fourthImg="/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-7.webp"
+        fifthImg="/vloeren-leggen/hexagon-&-3d/hexagon-&-3d-8.webp"
         firstImgTopText="Hexagon"
         firstImgBottomText="Eemnesserweg, Hilversum"
         secondImgTopText="Hexagon"

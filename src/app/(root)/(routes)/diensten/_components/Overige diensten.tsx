@@ -7,14 +7,14 @@ const config: InfoCardProps = {
   secondBtnText: 'Meer informatie',
   secondBtnLink: '/overig',
   imgSrc: [
-    '/diensten/OverigeDiensten.png',
+    '/diensten/OverigeDiensten.webp',
     '/diensten/crausel/crausel-1.png',
-    '/diensten/crausel/crausel-2.png',
-    '/diensten/crausel/crausel-3.png',
-    '/diensten/crausel/crausel-4.png',
+    '/diensten/crausel/crausel-2.webp',
+    '/diensten/crausel/crausel-3.webp',
+    '/diensten/crausel/crausel-4.webp',
     '/diensten/crausel/crausel-5.png',
-    '/diensten/crausel/crausel-6.png',
-    '/diensten/crausel/crausel-7.png',
+    '/diensten/crausel/crausel-6.webp',
+    '/diensten/crausel/crausel-7.webp',
   ],
   paragraphs: [
     <>

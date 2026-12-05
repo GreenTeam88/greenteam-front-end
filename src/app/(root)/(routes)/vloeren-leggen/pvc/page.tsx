@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'PVC Leggen',
-    imgSrc: '/vloeren-leggen/pvc-leggen/pvc-leggen-2.png',
+    imgSrc: '/vloeren-leggen/pvc-leggen/pvc-leggen-2.webp',
     paragraphs: [
       <div key="1">
         Een PVC-vloer is niet zomaar een keuze; het is een investering in een vloer die jarenlang meegaat zonder gedoe.
@@ -88,7 +88,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/vloeren-leggen/pvc-leggen/pvc-leggen-8.png',
+  imgSrc: '/vloeren-leggen/pvc-leggen/pvc-leggen-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -109,7 +109,7 @@ export default function VloerenLeggenPVCPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/pvc-leggen/pvc-leggen-1.png"
+        imgSrc="/vloeren-leggen/pvc-leggen/pvc-leggen-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -125,9 +125,9 @@ export default function VloerenLeggenPVCPage() {
         btnLink="/offerte"
         firstImg={'/vloeren-leggen/pvc-leggen/pvc-leggen-3.png'}
         secondImg="/vloeren-leggen/pvc-leggen/pvc-leggen-4.png"
-        thirdImg="/vloeren-leggen/pvc-leggen/pvc-leggen-5.png"
-        fourthImg="/vloeren-leggen/pvc-leggen/pvc-leggen-6.png"
-        fifthImg="/vloeren-leggen/pvc-leggen/pvc-leggen-7.png"
+        thirdImg="/vloeren-leggen/pvc-leggen/pvc-leggen-5.webp"
+        fourthImg="/vloeren-leggen/pvc-leggen/pvc-leggen-6.webp"
+        fifthImg="/vloeren-leggen/pvc-leggen/pvc-leggen-7.webp"
         firstImgTopText="PVC"
         firstImgBottomText="Koninginneweg, Hilversum"
         secondImgTopText="PVC"

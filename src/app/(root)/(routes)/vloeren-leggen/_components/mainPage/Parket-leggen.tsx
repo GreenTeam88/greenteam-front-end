@@ -4,7 +4,7 @@ import { InfoCardProps, WhiteInfoCard } from '../../../diensten/_components/card
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/parket',
-  imgSrc: '/vloeren-leggen/vloeren-leggen-1.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-1.webp',
   paragraphs: [
     <BodyText key="1">
       Bij GreenTeam komt uw parketvloer pas echt tot zijn recht door vakmanschap en aandacht voor detail. Onze ervaren

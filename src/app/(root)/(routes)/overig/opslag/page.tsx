@@ -13,7 +13,7 @@ import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Opslag',
-    imgSrc: '/overig/opslag/opslag-2.png',
+    imgSrc: '/overig/opslag/opslag-2.webp',
     paragraphs: [
       <div key="1">
         Met onze opslagservice zorgen we ervoor dat uw meubels tijdelijk veilig en overzichtelijk worden opgeslagen,
@@ -92,7 +92,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/overig/opslag/opslag-8.png',
+  imgSrc: '/overig/opslag/opslag-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -100,7 +100,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function OverigOpslagPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/overig/hero.png" />
+      <Hero imgSrc="/overig/hero.webp" />
       <ListCard
         sectionName="Overig"
         pageName="Opslag"
@@ -108,7 +108,7 @@ export default function OverigOpslagPage() {
         listItems={['Geen ruimte in huis', 'Te kleine tuin', 'Geen schuur of garage', 'Geen oprit of voortuin']}
         btnLink="/Offerte aanvragen"
         btnText="Offerte aanvragen"
-        imgSrc="/overig/opslag/opslag-1.png"
+        imgSrc="/overig/opslag/opslag-1.webp"
         orangeText="Geen zorgen, wij hebben de oplossing!"
       />
       <CardsSection
@@ -126,10 +126,10 @@ export default function OverigOpslagPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/overig/opslag/opslag-3.png'}
-        secondImg="/overig/opslag/opslag-4.png"
-        thirdImg="/overig/opslag/opslag-5.png"
-        fourthImg="/overig/opslag/opslag-6.png"
-        fifthImg="/overig/opslag/opslag-7.png"
+        secondImg="/overig/opslag/opslag-4.webp"
+        thirdImg="/overig/opslag/opslag-5.webp"
+        fourthImg="/overig/opslag/opslag-6.webp"
+        fifthImg="/overig/opslag/opslag-7.webp"
         firstImgTopText="Opslag"
         firstImgBottomText="Schaapsweg, Delft"
         secondImgTopText="Opslag"

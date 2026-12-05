@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Schuren',
-    imgSrc: '/Parketrenovatie/schuren-en-oliën-2.png',
+    imgSrc: '/Parketrenovatie/schuren-en-oliën-2.webp',
     paragraphs: [
       <>
         Dagelijks wordt er gelopen op een houten vloer. Het is dan ook logisch dat op een gegeven moment gebruikssporen
@@ -31,7 +31,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Oliën',
-    imgSrc: '/Parketrenovatie/schuren-en-oliën-3.png',
+    imgSrc: '/Parketrenovatie/schuren-en-oliën-3.webp',
     paragraphs: [
       <>
         <BodyText>
@@ -95,17 +95,17 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/Parketrenovatie/schuren-en-oliën-9.png',
+  imgSrc: '/Parketrenovatie/schuren-en-oliën-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
 export default function ParketrenovatieSchurenEnOlienPage() {
   return (
     <div className="flex flex-col  relative z-0 items-center w-full bg-bgColor">
-      <Hero imgSrc="/Parketrenovatie/schuren-en-olien-hero.png" />{' '}
+      <Hero imgSrc="/Parketrenovatie/schuren-en-olien-hero.webp" />{' '}
       <SecondSection
         sectionName="Parket Renovatie"
-        image="/Parketrenovatie/schuren-en-oliën-1.png"
+        image="/Parketrenovatie/schuren-en-oliën-1.webp"
         pageName="Schuren en oliën"
       />
       <CardsSection
@@ -120,16 +120,16 @@ export default function ParketrenovatieSchurenEnOlienPage() {
         firstImg={'/Parketrenovatie/schuren-en-oliën-4.png'}
         firstImgTopText="Oliën"
         firstImgBottomText="Heuvelstraat, Tilburg"
-        secondImg="/Parketrenovatie/schuren-en-oliën-5.png"
+        secondImg="/Parketrenovatie/schuren-en-oliën-5.webp"
         secondImgBottomText="Dreef, Zeist"
         secondImgTopText="Oliën"
-        thirdImg="/Parketrenovatie/schuren-en-oliën-6.png"
+        thirdImg="/Parketrenovatie/schuren-en-oliën-6.webp"
         thirdImgBottomText="Punterweg, Lelystad"
         thirdImgTopText="Schuren"
-        fourthImg="/Parketrenovatie/schuren-en-oliën-7.png"
+        fourthImg="/Parketrenovatie/schuren-en-oliën-7.webp"
         fourthImgBottomText="Uitstraat, Spijkenisse"
         fourthImgTopText="Oliën"
-        fifthImg="/Parketrenovatie/schuren-en-oliën-8.png"
+        fifthImg="/Parketrenovatie/schuren-en-oliën-8.webp"
         fifthImgBottomText="Boslaan, Emmen"
         fifthImgTopText="Schuren"
       />

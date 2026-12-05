@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Trapverlichting - stijlvol, veilig en sfeervol',
-    imgSrc: '/traprenovatie/verlichting/verlichting-2.png',
+    imgSrc: '/traprenovatie/verlichting/verlichting-2.webp',
     paragraphs: [
       <BodyText key="1">
         Onze trapverlichting combineert functionaliteit en stijl, waardoor uw trap niet alleen veiliger wordt, maar ook
@@ -88,7 +88,7 @@ const whatWaitingForConfig: InfoCardProps = {
       ons uitbesteed.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/verlichting/verlichting-8.png',
+  imgSrc: '/traprenovatie/verlichting/verlichting-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -96,7 +96,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieVerlichting() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/hero.png" />
+      <Hero imgSrc="/traprenovatie/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Verlichting"
@@ -109,7 +109,7 @@ export default function TraprenovatieVerlichting() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/verlichting/verlichting-1.png"
+        imgSrc="/traprenovatie/verlichting/verlichting-1.webp"
         orangeText="Geen zorgen, wij hebben de perfecte oplossing!"
       />
       <CardsSection
@@ -128,9 +128,9 @@ export default function TraprenovatieVerlichting() {
         btnLink="/offerte"
         firstImg={'/traprenovatie/verlichting/verlichting-3.png'}
         secondImg="/traprenovatie/verlichting/verlichting-4.png"
-        thirdImg="/traprenovatie/verlichting/verlichting-5.png"
-        fourthImg="/traprenovatie/verlichting/verlichting-6.png"
-        fifthImg="/traprenovatie/verlichting/verlichting-7.png"
+        thirdImg="/traprenovatie/verlichting/verlichting-5.webp"
+        fourthImg="/traprenovatie/verlichting/verlichting-6.webp"
+        fifthImg="/traprenovatie/verlichting/verlichting-7.webp"
         firstImgTopText="Verlichting"
         firstImgBottomText="Dr. Struyckenplein, Breda"
         secondImgTopText="Verlichting"

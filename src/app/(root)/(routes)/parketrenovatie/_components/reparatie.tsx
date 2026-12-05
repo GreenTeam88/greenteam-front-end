@@ -4,7 +4,7 @@ import { InfoCardProps, OrangeInfoCard } from '../../diensten/_components/cards'
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/parketrenovatie/reparatie',
-  imgSrc: '/Parketrenovatie/sixthFloor.png',
+  imgSrc: '/Parketrenovatie/sixthFloor.webp',
   paragraphs: [
     <BodyText key="1">
       Niet de hele vloer vervangen! Wij kunnen het parket leveren dat al in uw huis ligt om zo de reparatie uit te

@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/stofferen/vloer',
-  imgSrc: '/stofferen/stofferen-2.png',
+  imgSrc: '/stofferen/stofferen-2.webp',
   paragraphs: [
     <BodyText key="1">
       Met onze vloerstoffering transformeren we uw woning met oog voor detail en perfectie. We starten met een

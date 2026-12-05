@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/stofferen/deurmat',
 
-  imgSrc: '/stofferen/stofferen-5.png',
+  imgSrc: '/stofferen/stofferen-5.webp',
   paragraphs: [
     <BodyText key="1">
       Een deurmat is meer dan alleen praktisch; het is de eerste indruk van uw woning. Met onze kwalitatieve deurmatten

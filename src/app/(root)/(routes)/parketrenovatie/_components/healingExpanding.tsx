@@ -4,7 +4,7 @@ import { InfoCardProps, WhiteInfoCard } from '../../diensten/_components/cards';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/parketrenovatie/aanhelen-uitbreiden',
-  imgSrc: '/Parketrenovatie/fifthFloor.png',
+  imgSrc: '/Parketrenovatie/fifthFloor.webp',
   paragraphs: [
     <BodyText key="1">
       Bij een verbouwing kan het gebeuren dat uw vloer onaf lijkt, bijvoorbeeld na het verwijderen van een muur of het

@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Wat is Beton Ciré?',
-    imgSrc: '/traprenovatie/glamour-stuc/glamour-stuc-2.png',
+    imgSrc: '/traprenovatie/glamour-stuc/glamour-stuc-2.webp',
     paragraphs: [
       <div key="1">
         Beton Ciré is een veelzijdige, decoratieve en waterdichte afwerking die perfect is voor vloeren, wanden,
@@ -34,7 +34,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Glamour Stuc - luxe, elegantie en duurzaamheid',
-    imgSrc: '/traprenovatie/glamour-stuc/glamour-stuc-3.png',
+    imgSrc: '/traprenovatie/glamour-stuc/glamour-stuc-3.webp',
     paragraphs: [
       <div key="1">
         Wilt u een interieur met een moderne, verfijnde uitstraling? Beton Ciré Glamour Stuc combineert de stoere look
@@ -109,7 +109,7 @@ const whatWaitingForConfig: InfoCardProps = {
       contact met foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/glamour-stuc/glamour-stuc-9.png',
+  imgSrc: '/traprenovatie/glamour-stuc/glamour-stuc-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -117,7 +117,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBetonCireGlamourStucPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/glamour-stuc/hero.png" />
+      <Hero imgSrc="/traprenovatie/glamour-stuc/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Glamour stuc"
@@ -130,7 +130,7 @@ export default function TraprenovatieBetonCireGlamourStucPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/glamour-stuc/glamour-stuc-1.png"
+        imgSrc="/traprenovatie/glamour-stuc/glamour-stuc-1.webp"
         orangeText="Geen zorgen, wij hebben een moderne oplossing!"
       />
       <CardsSection
@@ -147,9 +147,9 @@ export default function TraprenovatieBetonCireGlamourStucPage() {
         btnText="Bereken uw trap"
         firstImg={'/traprenovatie/glamour-stuc/glamour-stuc-4.png'}
         secondImg="/traprenovatie/glamour-stuc/glamour-stuc-5.png"
-        thirdImg="/traprenovatie/glamour-stuc/glamour-stuc-6.png"
-        fourthImg="/traprenovatie/glamour-stuc/glamour-stuc-7.png"
-        fifthImg="/traprenovatie/glamour-stuc/glamour-stuc-8.png"
+        thirdImg="/traprenovatie/glamour-stuc/glamour-stuc-6.webp"
+        fourthImg="/traprenovatie/glamour-stuc/glamour-stuc-7.webp"
+        fifthImg="/traprenovatie/glamour-stuc/glamour-stuc-8.webp"
         firstImgTopText="Venetiaans"
         firstImgBottomText="Brink, Deventer"
         secondImgTopText="Metal stuk"

@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/hongaarse-punt',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-8.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-8.webp',
   paragraphs: [
     <BodyText key="1">
       Het subtiele verschil tussen een visgraatvloer en een Hongaarse punt creëert een unieke uitstraling. Bij de

@@ -13,7 +13,7 @@ import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Tapijt verwijderen',
-    imgSrc: '/stofferen/tapijt-verwijderen/tapijt-verwijderen-2.png',
+    imgSrc: '/stofferen/tapijt-verwijderen/tapijt-verwijderen-2.webp',
     paragraphs: [
       <div key="1">
         Met onze tapijtverwijderingsservice bieden we een grondige aanpak voor een frisse start in uw interieur:{' '}
@@ -81,7 +81,7 @@ const whatWaitingForConfig: InfoCardProps = {
       hieronder wat het kost en neem contact met ons op voor een afspraak.{' '}
     </BodyText>,
   ],
-  imgSrc: '/stofferen/tapijt-verwijderen/tapijt-verwijderen-8.png',
+  imgSrc: '/stofferen/tapijt-verwijderen/tapijt-verwijderen-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -89,7 +89,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function StofferenTapijtVerwijderenPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/stofferen/hero.png" />
+      <Hero imgSrc="/stofferen/hero.webp" />
       <ListCard
         sectionName="Stofferen"
         pageName="Tapijt verwijderen"
@@ -102,7 +102,7 @@ export default function StofferenTapijtVerwijderenPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/stofferen/tapijt-verwijderen/tapijt-verwijderen-1.png"
+        imgSrc="/stofferen/tapijt-verwijderen/tapijt-verwijderen-1.webp"
         orangeText="Geen zorgen, wij maken uw vloer weer als nieuw!"
       />
       <CardsSection
@@ -120,10 +120,10 @@ export default function StofferenTapijtVerwijderenPage() {
         btnText="Bereken uw tapijt"
         btnLink="/offerte"
         firstImg={'/stofferen/tapijt-verwijderen/tapijt-verwijderen-3.png'}
-        secondImg="/stofferen/tapijt-verwijderen/tapijt-verwijderen-4.png"
-        thirdImg="/stofferen/tapijt-verwijderen/tapijt-verwijderen-5.png"
-        fourthImg="/stofferen/tapijt-verwijderen/tapijt-verwijderen-6.png"
-        fifthImg="/stofferen/tapijt-verwijderen/tapijt-verwijderen-7.png"
+        secondImg="/stofferen/tapijt-verwijderen/tapijt-verwijderen-4.webp"
+        thirdImg="/stofferen/tapijt-verwijderen/tapijt-verwijderen-5.webp"
+        fourthImg="/stofferen/tapijt-verwijderen/tapijt-verwijderen-6.webp"
+        fifthImg="/stofferen/tapijt-verwijderen/tapijt-verwijderen-7.webp"
         firstImgTopText="Hexagon"
         firstImgBottomText="Achtmaalseweg, Zundert"
         secondImgTopText="Hexagon"

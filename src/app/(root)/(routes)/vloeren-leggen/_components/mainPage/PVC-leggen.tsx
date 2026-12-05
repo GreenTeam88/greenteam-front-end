@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/pvc',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-3.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-3.webp',
   paragraphs: [
     <BodyText key="1">
       Een PVC-vloer is een investering in duurzaamheid en gemak, die jarenlang meegaat zonder gedoe. Dankzij de

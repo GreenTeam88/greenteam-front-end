@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Linoleum - duurzaam, hygiënisch en stijlvol',
-    imgSrc: '/vloeren-leggen/linoleum-leggen/linoleum-leggen-2.png',
+    imgSrc: '/vloeren-leggen/linoleum-leggen/linoleum-leggen-2.webp',
     paragraphs: [
       <div key="1">
         Linoleum is veel meer dan alleen een voer; het is een slimme investering in duurzaamheid, comfort en gezondheid.
@@ -132,8 +132,8 @@ export default function VloerenLeggenLinoleumPage() {
         btnLink="/offerte"
         firstImg={'/vloeren-leggen/linoleum-leggen/linoleum-leggen-3.png'}
         secondImg="/vloeren-leggen/linoleum-leggen/linoleum-leggen-4.png"
-        thirdImg="/vloeren-leggen/linoleum-leggen/linoleum-leggen-5.png"
-        fourthImg="/vloeren-leggen/linoleum-leggen/linoleum-leggen-6.png"
+        thirdImg="/vloeren-leggen/linoleum-leggen/linoleum-leggen-5.webp"
+        fourthImg="/vloeren-leggen/linoleum-leggen/linoleum-leggen-6.webp"
         fifthImg="/vloeren-leggen/linoleum-leggen/linoleum-leggen-7.png"
         firstImgTopText="Linoleum"
         firstImgBottomText="Afrikaweg, Zoetermeer"

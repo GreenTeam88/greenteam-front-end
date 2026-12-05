@@ -13,7 +13,7 @@ import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Egaliseren',
-    imgSrc: '/overig/egaliseren/egaliseren-2.png',
+    imgSrc: '/overig/egaliseren/egaliseren-2.webp',
     paragraphs: [
       <div key="1">
         Een geëgaliseerde vloer is essentieel voor een strak en professioneel eindresultaat. Onze aanpak: {' '}
@@ -49,7 +49,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Zakelijk',
-    imgSrc: '/overig/egaliseren/egaliseren-3.png',
+    imgSrc: '/overig/egaliseren/egaliseren-3.webp',
     paragraphs: [
       <div key="1">
         Op zoek naar de mogelijkheden voor het egaliseren in een bedrijfsruimte, kantoorpand, hotel, winkel, spa of
@@ -118,7 +118,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function OverigEgaliserenPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/overig/hero.png" />
+      <Hero imgSrc="/overig/hero.webp" />
       <ListCard
         sectionName="Overig"
         pageName="Egaliseren"
@@ -131,7 +131,7 @@ export default function OverigEgaliserenPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/overig/egaliseren/egaliseren-1.png"
+        imgSrc="/overig/egaliseren/egaliseren-1.webp"
         orangeText="Geen zorgen, wij hebben de oplossing!"
       />
       <CardsSection
@@ -150,9 +150,9 @@ export default function OverigEgaliserenPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/overig/egaliseren/egaliseren-4.png'}
-        secondImg="/overig/egaliseren/egaliseren-5.png"
-        thirdImg="/overig/egaliseren/egaliseren-6.png"
-        fourthImg="/overig/egaliseren/egaliseren-7.png"
+        secondImg="/overig/egaliseren/egaliseren-5.webp"
+        thirdImg="/overig/egaliseren/egaliseren-6.webp"
+        fourthImg="/overig/egaliseren/egaliseren-7.webp"
         fifthImg="/overig/egaliseren/egaliseren-8.png"
         firstImgTopText="Egaliseren"
         firstImgBottomText="Liesboslaan, Breda"

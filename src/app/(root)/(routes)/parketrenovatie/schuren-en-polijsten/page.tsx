@@ -23,7 +23,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/Parketrenovatie/beautiful-shot-modern-house-staircase.png',
+  imgSrc: '/Parketrenovatie/beautiful-shot-modern-house-staircase.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -31,7 +31,7 @@ const whatWaitingForConfig: InfoCardProps = {
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Schuren',
-    imgSrc: '/Parketrenovatie/image12.png',
+    imgSrc: '/Parketrenovatie/image12.webp',
     paragraphs: [
       <>
         Dagelijks wordt er gelopen op een houten vloer. Het is dan ook logisch dat op een gegeven moment gebruikssporen
@@ -49,7 +49,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Polijsten',
-    imgSrc: '/Parketrenovatie/image13.png',
+    imgSrc: '/Parketrenovatie/image13.webp',
     paragraphs: [
       <>
         <BodyText>
@@ -102,10 +102,10 @@ const FAQs: FAQType[] = [
 export default function ParketrenovatieSchurenEnPolijstenPage() {
   return (
     <div className="flex flex-col  relative z-0 items-center w-full">
-      <Hero imgSrc="/Parketrenovatie/schuren-en-polijsten-hero.png" />{' '}
+      <Hero imgSrc="/Parketrenovatie/schuren-en-polijsten-hero.webp" />{' '}
       <SecondSection
         sectionName="Parket Renovatie"
-        image="/Parketrenovatie/image11.png"
+        image="/Parketrenovatie/image11.webp"
         pageName="Schuren en polijsten "
       />
       <CardsSection
@@ -126,11 +126,11 @@ export default function ParketrenovatieSchurenEnPolijstenPage() {
         secondImgTopText="Polijsten"
         thirdImgTopText="Schuren"
         thirdImgBottomText="Peeloerdijk, Assen"
-        thirdImg="/Parketrenovatie/store3.png"
-        fourthImg="/Parketrenovatie/store4.png"
+        thirdImg="/Parketrenovatie/store3.webp"
+        fourthImg="/Parketrenovatie/store4.webp"
         fourthImgTopText="Polijsten"
         fourthImgBottomText="Abeelstraat, Dordrecht"
-        fifthImg="/Parketrenovatie/store5.png"
+        fifthImg="/Parketrenovatie/store5.webp"
         fifthImgTopText="Schuren"
         fifthImgBottomText="Jansstraat, Arnhem"
       />

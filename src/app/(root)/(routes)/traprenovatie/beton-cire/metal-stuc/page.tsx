@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Wat is Beton Ciré?',
-    imgSrc: '/traprenovatie/metal-stuc/metal-stuc-2.png',
+    imgSrc: '/traprenovatie/metal-stuc/metal-stuc-2.webp',
     paragraphs: [
       <div key="1">
         Beton Ciré is een veelzijdige, decoratieve en waterdichte afwerking die perfect is voor vloeren, wanden,
@@ -34,7 +34,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Beton Ciré Metal Stuc - industrieel, trendy en luxueus',
-    imgSrc: '/traprenovatie/metal-stuc/metal-stuc-3.png',
+    imgSrc: '/traprenovatie/metal-stuc/metal-stuc-3.webp',
     paragraphs: [
       <div key="1">
         Op zoek naar een interieur dat opvalt? BetonCiré Metal Stuc combineert de robuuste naadloze look van Beton Ciré
@@ -106,7 +106,7 @@ const whatWaitingForConfig: InfoCardProps = {
       contact met foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/metal-stuc/metal-stuc-9.png',
+  imgSrc: '/traprenovatie/metal-stuc/metal-stuc-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -114,7 +114,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBetonCireMetalStuc() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/metal-stuc/hero.png" />
+      <Hero imgSrc="/traprenovatie/metal-stuc/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName=" Beton Ciré Metal stuc"
@@ -127,7 +127,7 @@ export default function TraprenovatieBetonCireMetalStuc() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/metal-stuc/metal-stuc-1.png"
+        imgSrc="/traprenovatie/metal-stuc/metal-stuc-1.webp"
         orangeText="Geen zorgen, wij hebben een moderne oplossing!"
       />
       <CardsSection
@@ -144,9 +144,9 @@ export default function TraprenovatieBetonCireMetalStuc() {
         btnText="Bereken uw trap"
         firstImg={'/traprenovatie/metal-stuc/metal-stuc-4.png'}
         secondImg="/traprenovatie/metal-stuc/metal-stuc-5.png"
-        thirdImg="/traprenovatie/metal-stuc/metal-stuc-6.png"
-        fourthImg="/traprenovatie/metal-stuc/metal-stuc-7.png"
-        fifthImg="/traprenovatie/metal-stuc/metal-stuc-8.png"
+        thirdImg="/traprenovatie/metal-stuc/metal-stuc-6.webp"
+        fourthImg="/traprenovatie/metal-stuc/metal-stuc-7.webp"
+        fifthImg="/traprenovatie/metal-stuc/metal-stuc-8.webp"
         firstImgTopText="Venetiaans"
         firstImgBottomText="Coolsingel, Rotterdam"
         secondImgTopText="Metal stuk"

@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie/beton-cire/glamour-stuc',
-  imgSrc: '/traprenovatie/traprenovatie-9.png',
+  imgSrc: '/traprenovatie/traprenovatie-9.webp',
   paragraphs: [
     <BodyText key="1">
       Wilt u uw interieur een moderne en verfijnde uitstraling geven? BetonCiré Glamour Stuc combineert de stoere look

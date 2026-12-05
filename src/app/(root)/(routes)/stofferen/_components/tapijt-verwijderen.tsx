@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/stofferen/tapijt-verwijderen',
-  imgSrc: '/stofferen/stofferen-9.png',
+  imgSrc: '/stofferen/stofferen-9.webp',
   paragraphs: [
     <BodyText key="1">
       Met onze tapijtverwijderingsservice bieden we een efficiënte en grondige aanpak voor een frisse start in uw

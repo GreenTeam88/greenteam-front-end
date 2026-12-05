@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie/schuren-en-schilderen',
-  imgSrc: '/traprenovatie/traprenovatie-7.png',
+  imgSrc: '/traprenovatie/traprenovatie-7.webp',
   paragraphs: [
     <BodyText key="1">
       Onze schuur- en behandelingsservice brengt uw trap terug in topconditie. We beginnen met grondig schuren, zodat uw

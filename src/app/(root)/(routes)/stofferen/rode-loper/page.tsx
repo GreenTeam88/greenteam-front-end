@@ -13,7 +13,7 @@ import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Rode loper',
-    imgSrc: '/stofferen/rode-loper/rode-loper-2.png',
+    imgSrc: '/stofferen/rode-loper/rode-loper-2.webp',
     paragraphs: [
       <div key="1">
         Wilt u indruk maken met een stijlvolle entree? Met onze rode lopers voegt u direct een vleugje glamour en
@@ -92,7 +92,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function StofferenRodeloperPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/stofferen/hero.png" />
+      <Hero imgSrc="/stofferen/hero.webp" />
       <ListCard
         sectionName="Stofferen"
         pageName="Rode loper"
@@ -105,7 +105,7 @@ export default function StofferenRodeloperPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/stofferen/rode-loper/rode-loper-1.png"
+        imgSrc="/stofferen/rode-loper/rode-loper-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -121,10 +121,10 @@ export default function StofferenRodeloperPage() {
         description="Bekijk de resultaten van onze rode lopers en ontdek hoe we gewone ruimtes omtoveren tot stijlvolle en feestelijke entreegebieden. Veel tevreden klanten zijn enthousiast over de kwaliteit en uitstraling van onze rode lopers, en uw evenement kan de volgende zijn!"
         btnText="Bereken uw rode loper"
         firstImg={'/stofferen/rode-loper/rode-loper-3.png'}
-        secondImg="/stofferen/rode-loper/rode-loper-4.png"
-        thirdImg="/stofferen/rode-loper/rode-loper-5.png"
-        fourthImg="/stofferen/rode-loper/rode-loper-6.png"
-        fifthImg="/stofferen/rode-loper/rode-loper-7.png"
+        secondImg="/stofferen/rode-loper/rode-loper-4.webp"
+        thirdImg="/stofferen/rode-loper/rode-loper-5.webp"
+        fourthImg="/stofferen/rode-loper/rode-loper-6.webp"
+        fifthImg="/stofferen/rode-loper/rode-loper-7.webp"
         firstImgTopText="Rode loper"
         firstImgBottomText="Binnenlandse Baan, Barendrecht"
         secondImgTopText="Rode loper"

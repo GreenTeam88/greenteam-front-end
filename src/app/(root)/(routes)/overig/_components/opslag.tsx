@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/overig/opslag',
-  imgSrc: '/overig/overig-7.png',
+  imgSrc: '/overig/overig-7.webp',
   paragraphs: [
     <BodyText key="1">
       Met onze opslagservice worden uw meubels tijdelijk veilig en overzichtelijk opgeslagen, zodat u zich nergens

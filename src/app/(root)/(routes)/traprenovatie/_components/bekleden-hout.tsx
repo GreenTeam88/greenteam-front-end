@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie/bekleden-met-hout',
-  imgSrc: '/traprenovatie/traprenovatie-3.png',
+  imgSrc: '/traprenovatie/traprenovatie-3.webp',
   paragraphs: [
     <BodyText key="1">
       Onze trapbekleding van hoogwaardig hout tilt uw interieur naar een hoger niveau. Kies uit een breed scala aan

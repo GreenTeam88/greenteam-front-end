@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Visgraat',
-    imgSrc: '/vloeren-leggen/visgraat/visgraat-2.png',
+    imgSrc: '/vloeren-leggen/visgraat/visgraat-2.webp',
     paragraphs: [
       <div key="1">
         Een visgraatvloer brengt direct elegantie en stijl in uw woning. Dit klassieke patroon wordt gecreëerd door
@@ -105,7 +105,7 @@ export default function VloerenLeggenVisgraatPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/visgraat/visgraat-1.png"
+        imgSrc="/vloeren-leggen/visgraat/visgraat-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -123,9 +123,9 @@ export default function VloerenLeggenVisgraatPage() {
         description="Bekijk de resultaten van onze vloerenlegservice en ontdek hoe we verouderde of beschadigde vloeren omtoveren tot prachtige, moderne ruimtes. Vele tevreden klanten gingen u voor, dus uw vloer kan de volgende zijn!"
         btnText="Bereken uw vloer"
         firstImg={'/vloeren-leggen/visgraat/visgraat-3.png'}
-        secondImg="/vloeren-leggen/visgraat/visgraat-4.png"
-        thirdImg="/vloeren-leggen/visgraat/visgraat-5.png"
-        fourthImg="/vloeren-leggen/visgraat/visgraat-6.png"
+        secondImg="/vloeren-leggen/visgraat/visgraat-4.webp"
+        thirdImg="/vloeren-leggen/visgraat/visgraat-5.webp"
+        fourthImg="/vloeren-leggen/visgraat/visgraat-6.webp"
         fifthImg="/vloeren-leggen/visgraat/visgraat-7.png"
         firstImgTopText="Visgraat"
         firstImgBottomText="Talmaweg, Barendrecht"

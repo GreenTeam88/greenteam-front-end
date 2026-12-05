@@ -13,7 +13,7 @@ import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Gietvloeren',
-    imgSrc: '/overig/gietvloeren/gietvloeren-2.png',
+    imgSrc: '/overig/gietvloeren/gietvloeren-2.webp',
     paragraphs: [
       <div key="1">
         Een gietvloer biedt een naadloze en stijlvolle oplossing voor elke ruimte. Dit is wat u kunt verwachten: {' '}
@@ -91,7 +91,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function OverigGietvloerenPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/overig/hero.png" />
+      <Hero imgSrc="/overig/hero.webp" />
       <ListCard
         sectionName="Overig"
         pageName="Gietvloeren"
@@ -104,7 +104,7 @@ export default function OverigGietvloerenPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/overig/gietvloeren/gietvloeren-1.png"
+        imgSrc="/overig/gietvloeren/gietvloeren-1.webp"
         orangeText="Geen zorgen, wij hebben de oplossing!"
       />
       <CardsSection
@@ -125,7 +125,7 @@ export default function OverigGietvloerenPage() {
         firstImg={'/overig/gietvloeren/gietvloeren-3.png'}
         secondImg="/overig/gietvloeren/gietvloeren-4.png"
         thirdImg="/overig/gietvloeren/gietvloeren-5.png"
-        fourthImg="/overig/gietvloeren/gietvloeren-6.png"
+        fourthImg="/overig/gietvloeren/gietvloeren-6.webp"
         fifthImg="/overig/gietvloeren/gietvloeren-7.png"
         firstImgTopText="Gietvloer"
         firstImgBottomText="Koekoekstraat, Amsterdam"

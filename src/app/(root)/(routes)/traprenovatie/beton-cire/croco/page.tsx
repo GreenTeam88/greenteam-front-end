@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Wat is Beton Ciré?',
-    imgSrc: '/traprenovatie/croco/croco-2.png',
+    imgSrc: '/traprenovatie/croco/croco-2.webp',
     paragraphs: [
       <div key="1">
         Beton Ciré is een veelzijdige, decoratieve en waterdichte afwerking die perfect is voor vloeren, wanden,
@@ -34,7 +34,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Beton Ciré Croco - luxueus, uniek en opvallend',
-    imgSrc: '/traprenovatie/croco/croco-3.png',
+    imgSrc: '/traprenovatie/croco/croco-3.webp',
     paragraphs: [
       <div key="1">
         Bent u op zoek naar een interieurafwerking die echt indruk maakt? Beton Ciré Croco brengt de ruwe kracht van
@@ -104,7 +104,7 @@ const whatWaitingForConfig: InfoCardProps = {
       foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/croco/croco-9.png',
+  imgSrc: '/traprenovatie/croco/croco-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -112,7 +112,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBetonCireCroco() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/croco/hero.png" />
+      <Hero imgSrc="/traprenovatie/croco/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Beton Ciré Croco"
@@ -125,7 +125,7 @@ export default function TraprenovatieBetonCireCroco() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/croco/croco-1.png"
+        imgSrc="/traprenovatie/croco/croco-1.webp"
         orangeText="Geen zorgen, wij hebben een moderne oplossing!"
       />
       <CardsSection
@@ -142,9 +142,9 @@ export default function TraprenovatieBetonCireCroco() {
         btnText="Bereken uw trap"
         firstImg={'/traprenovatie/croco/croco-4.png'}
         secondImg="/traprenovatie/croco/croco-5.png"
-        thirdImg="/traprenovatie/croco/croco-6.png"
-        fourthImg="/traprenovatie/croco/croco-7.png"
-        fifthImg="/traprenovatie/croco/croco-8.png"
+        thirdImg="/traprenovatie/croco/croco-6.webp"
+        fourthImg="/traprenovatie/croco/croco-7.webp"
+        fifthImg="/traprenovatie/croco/croco-8.webp"
         firstImgTopText="Venetiaans"
         firstImgBottomText="Hoefijzerlaan, Bergen op Zoom"
         secondImgTopText="Metal stuk"

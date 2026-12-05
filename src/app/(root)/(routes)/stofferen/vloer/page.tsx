@@ -13,7 +13,7 @@ import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: ' Vloerstoffering - stijlvol, comfortabel en duurzaam ',
-    imgSrc: '/stofferen/vloer/Vloer-2.png',
+    imgSrc: '/stofferen/vloer/Vloer-2.webp',
     paragraphs: [
       <div key="1">
         Met onze vloerstoffering service transformeren wij uw woning met precisie en oog voor detail. Dit is hoe wij te
@@ -103,7 +103,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function StofferenVloerPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/stofferen/hero.png" />
+      <Hero imgSrc="/stofferen/hero.webp" />
       <ListCard
         sectionName="Stofferen"
         pageName="Vloer"
@@ -116,7 +116,7 @@ export default function StofferenVloerPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/stofferen/vloer/Vloer-1.png"
+        imgSrc="/stofferen/vloer/Vloer-1.webp"
         orangeText=" Geen zorgen, wij hebben de oplossing!"
       />
       <CardsSection
@@ -134,10 +134,10 @@ export default function StofferenVloerPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/stofferen/vloer/Vloer-3.png'}
-        secondImg="/stofferen/vloer/vloer-4.png"
-        thirdImg="/stofferen/vloer/vloer-5.png"
-        fourthImg="/stofferen/vloer/Vloer-6.png"
-        fifthImg="/stofferen/vloer/Vloer-7.png"
+        secondImg="/stofferen/vloer/vloer-4.webp"
+        thirdImg="/stofferen/vloer/vloer-5.webp"
+        fourthImg="/stofferen/vloer/Vloer-6.webp"
+        fifthImg="/stofferen/vloer/Vloer-7.webp"
         firstImgTopText="Vloer stofferen"
         firstImgBottomText="Boomgaardpad, Zoetermeer"
         secondImgTopText="Vloer stofferen"

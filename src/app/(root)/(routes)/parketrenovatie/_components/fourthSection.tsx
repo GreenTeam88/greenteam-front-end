@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/parketrenovatie/schuren-en-olien',
 
-  imgSrc: '/Parketrenovatie/thirdFloor.png',
+  imgSrc: '/Parketrenovatie/thirdFloor.webp',
   paragraphs: [
     <BodyText key="1">
       Dagelijks gebruik laat zijn sporen na op een houten vloer, zoals krasjes, oneffenheden en vlekjes. Na 10 tot 20

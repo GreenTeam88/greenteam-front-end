@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Aanhelen',
-    imgSrc: '/Parketrenovatie/aanhelen-uitbreiden-2.png',
+    imgSrc: '/Parketrenovatie/aanhelen-uitbreiden-2.webp',
     paragraphs: [
       <>
         Dagelijks wordt er gelopen op een houten vloer. Het is dan ook logisch dat op een gegeven moment gebruikssporen
@@ -31,7 +31,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Uitbreiden',
-    imgSrc: '/Parketrenovatie/aanhelen-uitbreiden-3.png',
+    imgSrc: '/Parketrenovatie/aanhelen-uitbreiden-3.webp',
     paragraphs: [
       <>
         <BodyText>
@@ -103,7 +103,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/Parketrenovatie/aanhelen-uitbreiden-9.png',
+  imgSrc: '/Parketrenovatie/aanhelen-uitbreiden-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -111,10 +111,10 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function ParketrenovatieAanhelenUitbreidenPage() {
   return (
     <div className="flex flex-col  relative z-0 items-center w-full">
-      <Hero imgSrc="/Parketrenovatie/aanhelen-uitbreiden-hero.png" />
+      <Hero imgSrc="/Parketrenovatie/aanhelen-uitbreiden-hero.webp" />
       <SecondSection
         sectionName="Parket Renovatie"
-        image="/Parketrenovatie/aanhelen-uitbreiden-1.png"
+        image="/Parketrenovatie/aanhelen-uitbreiden-1.webp"
         pageName="Aanhelen/uitbreiden"
       />
       <CardsSection
@@ -133,13 +133,13 @@ export default function ParketrenovatieAanhelenUitbreidenPage() {
         secondImg="/Parketrenovatie/aanhelen-uitbreiden-5.png"
         secondImgTopText="Aanhelen"
         secondImgBottomText="Vismarkt, Groningen"
-        thirdImg="/Parketrenovatie/aanhelen-uitbreiden-6.png"
+        thirdImg="/Parketrenovatie/aanhelen-uitbreiden-6.webp"
         thirdImgTopText="Uitbreiden"
         thirdImgBottomText="Rijnstraat, Arnhem"
-        fourthImg="/Parketrenovatie/aanhelen-uitbreiden-7.png"
+        fourthImg="/Parketrenovatie/aanhelen-uitbreiden-7.webp"
         fourthImgTopText="Aanhelen"
         fourthImgBottomText="Rembrandtweg, Amstelveen"
-        fifthImg="/Parketrenovatie/aanhelen-uitbreiden-8.png"
+        fifthImg="/Parketrenovatie/aanhelen-uitbreiden-8.webp"
         fifthImgTopText="Uitbreiden"
         fifthImgBottomText="Dorpsstraat, Zoetermeer"
       />

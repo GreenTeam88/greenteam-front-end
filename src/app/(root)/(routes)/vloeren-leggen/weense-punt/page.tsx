@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Weense punt',
-    imgSrc: '/vloeren-leggen/weense-punt/weense-punt-2.png',
+    imgSrc: '/vloeren-leggen/weense-punt/weense-punt-2.webp',
     paragraphs: [
       <div key="1">
         De Weense punt is een verfijnd vloerpatroon dat geïnspireerd is op de Hongaarse punt, maar met zachtere hoeken.
@@ -109,7 +109,7 @@ export default function VloerenLeggenWeensePuntPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/weense-punt/weense-punt-1.png"
+        imgSrc="/vloeren-leggen/weense-punt/weense-punt-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -128,9 +128,9 @@ export default function VloerenLeggenWeensePuntPage() {
         btnText="Bereken uw vloer"
         firstImg={'/vloeren-leggen/weense-punt/weense-punt-3.png'}
         secondImg="/vloeren-leggen/weense-punt/weense-punt-4.png"
-        thirdImg="/vloeren-leggen/weense-punt/weense-punt-5.png"
-        fourthImg="/vloeren-leggen/weense-punt/weense-punt-6.png"
-        fifthImg="/vloeren-leggen/weense-punt/weense-punt-7.png"
+        thirdImg="/vloeren-leggen/weense-punt/weense-punt-5.webp"
+        fourthImg="/vloeren-leggen/weense-punt/weense-punt-6.webp"
+        fifthImg="/vloeren-leggen/weense-punt/weense-punt-7.webp"
         firstImgTopText="Weense punt"
         firstImgBottomText="Doelenplein, Delft"
         secondImgTopText="Weense punt"

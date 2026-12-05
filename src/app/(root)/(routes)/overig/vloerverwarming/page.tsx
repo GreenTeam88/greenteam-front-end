@@ -13,7 +13,7 @@ import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Vloerverwarming',
-    imgSrc: '/overig/vloerverwarming/vloerverwarming-2.png',
+    imgSrc: '/overig/vloerverwarming/vloerverwarming-2.webp',
     paragraphs: [
       <div key="1">
         Met onze professionele vloerverwarmingssystemen transformeren wij uw woning in een comfortabele, moderne
@@ -86,7 +86,7 @@ const whatWaitingForConfig: InfoCardProps = {
       eenmalig €50,- euro en deze wordt in mindering gebracht wanneer u de klus aan ons uitbesteed.
     </BodyText>,
   ],
-  imgSrc: '/overig/vloerverwarming/vloerverwarming-8.png',
+  imgSrc: '/overig/vloerverwarming/vloerverwarming-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -94,7 +94,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function OverigVloerverwarmingPage() {
   return (
     <div className="relative z-0 flex flex-col items-center w-full">
-      <Hero imgSrc="/overig/hero.png" />
+      <Hero imgSrc="/overig/hero.webp" />
       <ListCard
         sectionName="Overig"
         pageName="Vloerverwarming"
@@ -107,7 +107,7 @@ export default function OverigVloerverwarmingPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/overig/vloerverwarming/vloerverwarming-1.png"
+        imgSrc="/overig/vloerverwarming/vloerverwarming-1.webp"
         orangeText="Geen zorgen, wij hebben de oplossing!"
       />
       <CardsSection
@@ -126,9 +126,9 @@ export default function OverigVloerverwarmingPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/overig/vloerverwarming/vloerverwarming-3.png'}
-        secondImg="/overig/vloerverwarming/vloerverwarming-4.png"
-        thirdImg="/overig/vloerverwarming/vloerverwarming-5.png"
-        fourthImg="/overig/vloerverwarming/vloerverwarming-6.png"
+        secondImg="/overig/vloerverwarming/vloerverwarming-4.webp"
+        thirdImg="/overig/vloerverwarming/vloerverwarming-5.webp"
+        fourthImg="/overig/vloerverwarming/vloerverwarming-6.webp"
         fifthImg="/overig/vloerverwarming/vloerverwarming-7.png"
         firstImgTopText="Vloerverwarming"
         firstImgBottomText="Kommel, Maastricht"

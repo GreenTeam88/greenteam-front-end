@@ -4,7 +4,7 @@ import { InfoCardProps, OrangeInfoCard } from '../../diensten/_components/cards'
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/parketrenovatie/schuren-en-hardwaxen',
-  imgSrc: '/Parketrenovatie/fourthFloor.png',
+  imgSrc: '/Parketrenovatie/fourthFloor.webp',
   paragraphs: [
     <BodyText key="1">
       Dagelijks gebruik laat zijn sporen na op een houten vloer, zoals krasjes, oneffenheden en vlekjes. Na verloop van

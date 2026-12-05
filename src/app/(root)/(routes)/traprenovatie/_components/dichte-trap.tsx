@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie/dichte-trap',
-  imgSrc: '/traprenovatie/traprenovatie-16.png',
+  imgSrc: '/traprenovatie/traprenovatie-16.webp',
   paragraphs: [
     <BodyText key="1">
       Een dichte trap biedt niet alleen praktische voordelen, maar zorgt ook voor een strakke en complete uitstraling in

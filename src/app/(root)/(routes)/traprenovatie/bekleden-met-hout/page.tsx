@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Houten trapbekleding - elegantie en vakmanschap     ',
-    imgSrc: '/traprenovatie/bekleden-met-hout/bekleden-met-hout-2.png',
+    imgSrc: '/traprenovatie/bekleden-met-hout/bekleden-met-hout-2.webp',
     paragraphs: [
       <div key="1">
         Onze trapbekleding van hoogwaardig hout tilt uw interieur naar een hoger niveau. Wat maakt onze service uniek? {' '}
@@ -87,7 +87,7 @@ const whatWaitingForConfig: InfoCardProps = {
       uitbesteed. In heel veel gevallen is deze afspraak niet nodig, en is advies via mail contact met foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/bekleden-met-hout/bekleden-met-hout-8.png',
+  imgSrc: '/traprenovatie/bekleden-met-hout/bekleden-met-hout-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -95,7 +95,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBekledenMetHout() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/bekleden-met-hout/hero.png" />
+      <Hero imgSrc="/traprenovatie/bekleden-met-hout/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Bekleden met hout"
@@ -108,7 +108,7 @@ export default function TraprenovatieBekledenMetHout() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/bekleden-met-hout/bekleden-met-hout-1.png"
+        imgSrc="/traprenovatie/bekleden-met-hout/bekleden-met-hout-1.webp"
         orangeText="Geen zorgen, wij transformeren uw trap!"
       />
       <CardsSection
@@ -128,13 +128,13 @@ export default function TraprenovatieBekledenMetHout() {
         firstImg={'/traprenovatie/bekleden-met-hout/bekleden-met-hout-3.png'}
         firstImgTopText="Bekleden met hout"
         firstImgBottomText="Kleine haag, Amersfoort"
-        secondImg="/traprenovatie/bekleden-met-hout/bekleden-met-hout-4.png"
+        secondImg="/traprenovatie/bekleden-met-hout/bekleden-met-hout-4.webp"
         secondImgBottomText="Turfsingel, Groningen"
         secondImgTopText="Bekleden met hout"
-        thirdImg="/traprenovatie/bekleden-met-hout/bekleden-met-hout-5.png"
+        thirdImg="/traprenovatie/bekleden-met-hout/bekleden-met-hout-5.webp"
         thirdImgBottomText="Postjeskade, Amsterdam"
         thirdImgTopText="Bekleden met hout"
-        fourthImg="/traprenovatie/bekleden-met-hout/bekleden-met-hout-6.png"
+        fourthImg="/traprenovatie/bekleden-met-hout/bekleden-met-hout-6.webp"
         fourthImgBottomText="Steenstraat, Venlo"
         fourthImgTopText="Bekleden met hout"
         fifthImg="/traprenovatie/bekleden-met-hout/bekleden-met-hout-7.png"

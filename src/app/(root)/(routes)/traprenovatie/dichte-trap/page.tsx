@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Dichte trap - functionaliteit en stijl gecombineerd',
-    imgSrc: '/traprenovatie/dichte-trap/dichte-trap-2.png',
+    imgSrc: '/traprenovatie/dichte-trap/dichte-trap-2.webp',
     paragraphs: [
       <BodyText key="1">
         Een dichte trap biedt meer dan alleen praktische voordelen; het zorgt voor een strakke en complete uitstraling
@@ -110,7 +110,7 @@ const whatWaitingForConfig: InfoCardProps = {
       ons uitbesteed.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/dichte-trap/dichte-trap-8.png',
+  imgSrc: '/traprenovatie/dichte-trap/dichte-trap-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -118,7 +118,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieDichteTrap() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/hero.png" />
+      <Hero imgSrc="/traprenovatie/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Dichte trap"
@@ -131,7 +131,7 @@ export default function TraprenovatieDichteTrap() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/dichte-trap/dichte-trap-1.png"
+        imgSrc="/traprenovatie/dichte-trap/dichte-trap-1.webp"
         orangeText="Geen zorgen, wij zorgen voor een complete upgrade!"
       />
       <CardsSection
@@ -149,10 +149,10 @@ export default function TraprenovatieDichteTrap() {
         btnText="Bereken uw trap"
         btnLink="/offerte"
         firstImg={'/traprenovatie/dichte-trap/dichte-trap-3.png'}
-        secondImg="/traprenovatie/dichte-trap/dichte-trap-4.png"
-        thirdImg="/traprenovatie/dichte-trap/dichte-trap-5.png"
-        fourthImg="/traprenovatie/dichte-trap/dichte-trap-6.png"
-        fifthImg="/traprenovatie/dichte-trap/dichte-trap-7.png"
+        secondImg="/traprenovatie/dichte-trap/dichte-trap-4.webp"
+        thirdImg="/traprenovatie/dichte-trap/dichte-trap-5.webp"
+        fourthImg="/traprenovatie/dichte-trap/dichte-trap-6.webp"
+        fifthImg="/traprenovatie/dichte-trap/dichte-trap-7.webp"
         firstImgTopText="Dichte trap"
         firstImgBottomText="Seissingel, Middelburg"
         secondImgTopText="Dichte trap"

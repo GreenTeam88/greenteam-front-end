@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Tapijt leggen',
-    imgSrc: '/vloeren-leggen/tapijt-leggen/tapijt-leggen-2.png',
+    imgSrc: '/vloeren-leggen/tapijt-leggen/tapijt-leggen-2.webp',
     paragraphs: [
       <div key="1">Tapijt is niet zomaar een vloer; het biedt comfort, stijl en praktische voordelen. </div>,
       <div key="10">Met tapijt kiest u voor:</div>,
@@ -82,7 +82,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/vloeren-leggen/tapijt-leggen/tapijt-leggen-8.png',
+  imgSrc: '/vloeren-leggen/tapijt-leggen/tapijt-leggen-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -103,7 +103,7 @@ export default function VloerenLeggenTapijtPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/tapijt-leggen/tapijt-leggen-1.png"
+        imgSrc="/vloeren-leggen/tapijt-leggen/tapijt-leggen-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -121,10 +121,10 @@ export default function VloerenLeggenTapijtPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/vloeren-leggen/tapijt-leggen/tapijt-leggen-3.png'}
-        secondImg="/vloeren-leggen/tapijt-leggen/tapijt-leggen-4.png"
-        thirdImg="/vloeren-leggen/tapijt-leggen/tapijt-leggen-5.png"
-        fourthImg="/vloeren-leggen/tapijt-leggen/tapijt-leggen-6.png"
-        fifthImg="/vloeren-leggen/tapijt-leggen/tapijt-leggen-7.png"
+        secondImg="/vloeren-leggen/tapijt-leggen/tapijt-leggen-4.webp"
+        thirdImg="/vloeren-leggen/tapijt-leggen/tapijt-leggen-5.webp"
+        fourthImg="/vloeren-leggen/tapijt-leggen/tapijt-leggen-6.webp"
+        fifthImg="/vloeren-leggen/tapijt-leggen/tapijt-leggen-7.webp"
         firstImgTopText="Tapijt"
         firstImgBottomText="Rielerweg, Deventer"
         secondImgTopText="Tapijt"

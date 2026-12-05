@@ -13,7 +13,7 @@ import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Meubelstoffering service',
-    imgSrc: '/stofferen/meubels/meubels-2.png',
+    imgSrc: '/stofferen/meubels/meubels-2.webp',
     paragraphs: [
       <div key="1">
         Met onze meubelstoffering service zorgen wij ervoor dat uw meubels weer een blikvanger in uw woning worden:{' '}
@@ -99,7 +99,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function StofferenMeubelsPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/stofferen/hero.png" />
+      <Hero imgSrc="/stofferen/hero.webp" />
       <ListCard
         sectionName="Stofferen"
         pageName="Meubels"
@@ -112,7 +112,7 @@ export default function StofferenMeubelsPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/stofferen/meubels/meubels-1.png"
+        imgSrc="/stofferen/meubels/meubels-1.webp"
         orangeText=" Geen zorgen, wij hebben de oplossing! "
       />
       <CardsSection
@@ -129,10 +129,10 @@ export default function StofferenMeubelsPage() {
         description="Zoals al eerder vermeld hebben wij al 20 jaar aan ervaring en hebben wij parketteurs die super veel kennis en ervaring met zich meebrengen om zo uw vloer weer zo goed als nieuw te maken!"
         btnText="Bereken uw meubel"
         firstImg={'/stofferen/meubels/meubels-3.png'}
-        secondImg="/stofferen/meubels/meubels-4.png"
-        thirdImg="/stofferen/meubels/meubels-5.png"
-        fourthImg="/stofferen/meubels/meubels-6.png"
-        fifthImg="/stofferen/meubels/meubels-7.png"
+        secondImg="/stofferen/meubels/meubels-4.webp"
+        thirdImg="/stofferen/meubels/meubels-5.webp"
+        fourthImg="/stofferen/meubels/meubels-6.webp"
+        fifthImg="/stofferen/meubels/meubels-7.webp"
         firstImgTopText="Meubels stofferen "
         firstImgBottomText="Meester Gorisweg, Heerde"
         secondImgTopText="Meubels stofferen "

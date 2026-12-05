@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Bourgogne vloer laten leggen',
-    imgSrc: '/vloeren-leggen/bourgogne/bourgogne-2.png',
+    imgSrc: '/vloeren-leggen/bourgogne/bourgogne-2.webp',
     paragraphs: [
       <div key="1">
         Een Bourgogne vloer is veel meer dan alleen een vloer; het is een kunstwerk uit de Franse regio Bourgondië. Deze
@@ -85,7 +85,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/vloeren-leggen/bourgogne/bourgogne-8.png',
+  imgSrc: '/vloeren-leggen/bourgogne/bourgogne-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -106,7 +106,7 @@ export default function VloerenLeggenBourgognePage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/bourgogne/bourgogne-1.png"
+        imgSrc="/vloeren-leggen/bourgogne/bourgogne-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -124,10 +124,10 @@ export default function VloerenLeggenBourgognePage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/vloeren-leggen/bourgogne/bourgogne-3.png'}
-        secondImg="/vloeren-leggen/bourgogne/bourgogne-4.png"
-        thirdImg="/vloeren-leggen/bourgogne/bourgogne-5.png"
-        fourthImg="/vloeren-leggen/bourgogne/bourgogne-6.png"
-        fifthImg="/vloeren-leggen/bourgogne/bourgogne-7.png"
+        secondImg="/vloeren-leggen/bourgogne/bourgogne-4.webp"
+        thirdImg="/vloeren-leggen/bourgogne/bourgogne-5.webp"
+        fourthImg="/vloeren-leggen/bourgogne/bourgogne-6.webp"
+        fifthImg="/vloeren-leggen/bourgogne/bourgogne-7.webp"
         firstImgTopText="Bourgogne"
         firstImgBottomText="Poortstraat, Utrecht"
         secondImgTopText="Bourgogne"

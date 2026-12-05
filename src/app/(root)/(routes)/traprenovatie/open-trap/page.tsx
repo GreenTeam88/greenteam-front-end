@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Open trap - ruimtelijk, licht en stijlvol',
-    imgSrc: '/traprenovatie/open-trap/open-trap-2.png',
+    imgSrc: '/traprenovatie/open-trap/open-trap-2.webp',
     paragraphs: [
       <div key="1">
         Een open trap brengt charme en licht in uw woning, maar soms is het tijd voor een update. Wat kunt u van ons
@@ -39,7 +39,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Wat zijn de mogelijkheden?',
-    imgSrc: '/traprenovatie/open-trap/open-trap-3.png',
+    imgSrc: '/traprenovatie/open-trap/open-trap-3.webp',
     paragraphs: [
       <BodyText key="1">
         Een open trap biedt talloze mogelijkheden om deze volledig naar uw smaak en stijl te personaliseren. Of u nu op
@@ -145,7 +145,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieOpenTrap() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/hero.png" />
+      <Hero imgSrc="/traprenovatie/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Open trap"
@@ -158,7 +158,7 @@ export default function TraprenovatieOpenTrap() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/open-trap/open-trap-1.png"
+        imgSrc="/traprenovatie/open-trap/open-trap-1.webp"
         orangeText="Geen zorgen, wij hebben de perfecte oplossing voor jou!"
       />
       <CardsSection
@@ -177,8 +177,8 @@ export default function TraprenovatieOpenTrap() {
         btnLink="/offerte"
         firstImg={'/traprenovatie/open-trap/open-trap-4.png'}
         secondImg="/traprenovatie/open-trap/open-trap-5.png"
-        thirdImg="/traprenovatie/open-trap/open-trap-6.png"
-        fourthImg="/traprenovatie/open-trap/open-trap-7.png"
+        thirdImg="/traprenovatie/open-trap/open-trap-6.webp"
+        fourthImg="/traprenovatie/open-trap/open-trap-7.webp"
         fifthImg="/traprenovatie/open-trap/open-trap-8.png"
         firstImgTopText="Open trap"
         firstImgBottomText="Onderlangs, Arnhem"

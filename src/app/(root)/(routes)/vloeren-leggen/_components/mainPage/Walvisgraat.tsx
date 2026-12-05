@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/walvisgraat',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-7.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-7.webp',
   paragraphs: [
     <BodyText key="1">
       Walvisgraat is de elegante grote broer van de traditionele visgraatvloer, met bredere en langere planken die een

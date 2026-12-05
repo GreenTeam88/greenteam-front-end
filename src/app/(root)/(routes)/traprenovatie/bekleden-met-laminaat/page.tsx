@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Bekleden met laminaat - stijlvol en duurzaam',
-    imgSrc: '/traprenovatie/bekleden-laminaat/bekleden-laminaat-2.png',
+    imgSrc: '/traprenovatie/bekleden-laminaat/bekleden-laminaat-2.webp',
     paragraphs: [
       <div key="1">
         Geef uw trap een nieuwe look met laminaat, de ideale keuze voor wie op zoek is naar een combinatie van stijl,
@@ -36,7 +36,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Verlichting',
-    imgSrc: '/traprenovatie/bekleden-laminaat/bekleden-laminaat-3.png',
+    imgSrc: '/traprenovatie/bekleden-laminaat/bekleden-laminaat-3.webp',
     paragraphs: [
       <div key="1">
         Onze trapverlichting combineert functionaliteit en stijl, waardoor uw trap niet alleen veiliger wordt, maar ook
@@ -63,7 +63,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Hout look',
-    imgSrc: '/traprenovatie/bekleden-laminaat/bekleden-laminaat-4.png',
+    imgSrc: '/traprenovatie/bekleden-laminaat/bekleden-laminaat-4.webp',
     paragraphs: [
       <div key="1">
         Onze houten look trapbekleding combineert de natuurlijke schoonheid van hout met het gemak van moderne
@@ -141,7 +141,7 @@ const whatWaitingForConfig: InfoCardProps = {
       uitbesteed.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/bekleden-laminaat/bekleden-laminaat-10.png',
+  imgSrc: '/traprenovatie/bekleden-laminaat/bekleden-laminaat-10.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -149,7 +149,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBekledenMetLaminaat() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/bekleden-laminaat/hero.png" />
+      <Hero imgSrc="/traprenovatie/bekleden-laminaat/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Bekleden met laminaat"
@@ -162,7 +162,7 @@ export default function TraprenovatieBekledenMetLaminaat() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/bekleden-laminaat/bekleden-laminaat-1.png"
+        imgSrc="/traprenovatie/bekleden-laminaat/bekleden-laminaat-1.webp"
         orangeText="Geen zorgen, wij transformeren uw trap!"
       />
       <CardsSection
@@ -185,13 +185,13 @@ export default function TraprenovatieBekledenMetLaminaat() {
         secondImg="/traprenovatie/bekleden-laminaat/bekleden-laminaat-6.png"
         secondImgBottomText="Westeinde, Den Haag"
         secondImgTopText="Laminaat"
-        thirdImg="/traprenovatie/bekleden-laminaat/bekleden-laminaat-7.png"
+        thirdImg="/traprenovatie/bekleden-laminaat/bekleden-laminaat-7.webp"
         thirdImgBottomText="Emmastraat, Oss"
         thirdImgTopText="Laminaat"
-        fourthImg="/traprenovatie/bekleden-laminaat/bekleden-laminaat-8.png"
+        fourthImg="/traprenovatie/bekleden-laminaat/bekleden-laminaat-8.webp"
         fourthImgBottomText="Sint Pieterstraat, Maastricht"
         fourthImgTopText="Laminaat"
-        fifthImg="/traprenovatie/bekleden-laminaat/bekleden-laminaat-9.png"
+        fifthImg="/traprenovatie/bekleden-laminaat/bekleden-laminaat-9.webp"
         fifthImgTopText="Laminaat"
         fifthImgBottomText="Zwaluwlaan, Vlaardingen"
       />

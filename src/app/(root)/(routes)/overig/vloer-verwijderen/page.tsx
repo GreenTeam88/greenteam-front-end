@@ -13,7 +13,7 @@ import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Vloer verwijderen',
-    imgSrc: '/overig/vloer-verwijderen/vloer-verwijderen-2.png',
+    imgSrc: '/overig/vloer-verwijderen/vloer-verwijderen-2.webp',
     imgClassName: 'max-w-[586px]',
     paragraphs: [
       <div key="1">
@@ -95,7 +95,7 @@ const whatWaitingForConfig: InfoCardProps = {
       €50,- euro en deze wordt in mindering gebracht wanneer u de klus aan ons uitbesteed.
     </BodyText>,
   ],
-  imgSrc: '/overig/vloer-verwijderen/vloer-verwijderen-8.png',
+  imgSrc: '/overig/vloer-verwijderen/vloer-verwijderen-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
   imgClassName: 'max-w-[387px] ',
@@ -104,7 +104,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function OverigVloerverwijderenPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/overig/hero.png" />
+      <Hero imgSrc="/overig/hero.webp" />
       <ListCard
         sectionName="Overig"
         pageName="Vloer verwijderen"
@@ -118,7 +118,7 @@ export default function OverigVloerverwijderenPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/overig/vloer-verwijderen/vloer-verwijderen-1.png"
+        imgSrc="/overig/vloer-verwijderen/vloer-verwijderen-1.webp"
         orangeText="Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -137,10 +137,10 @@ export default function OverigVloerverwijderenPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/overig/vloer-verwijderen/vloer-verwijderen-3.png'}
-        secondImg="/overig/vloer-verwijderen/vloer-verwijderen-4.png"
-        thirdImg="/overig/vloer-verwijderen/vloer-verwijderen-5.png"
-        fourthImg="/overig/vloer-verwijderen/vloer-verwijderen-6.png"
-        fifthImg="/overig/vloer-verwijderen/vloer-verwijderen-7.png"
+        secondImg="/overig/vloer-verwijderen/vloer-verwijderen-4.webp"
+        thirdImg="/overig/vloer-verwijderen/vloer-verwijderen-5.webp"
+        fourthImg="/overig/vloer-verwijderen/vloer-verwijderen-6.webp"
+        fifthImg="/overig/vloer-verwijderen/vloer-verwijderen-7.webp"
         firstImgTopText="Vloer verwijderen"
         firstImgBottomText="Roefpad, Lelystad"
         secondImgTopText="Vloer verwijderen"

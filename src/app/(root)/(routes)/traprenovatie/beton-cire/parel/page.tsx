@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Wat is Beton Ciré?',
-    imgSrc: '/traprenovatie/parel/parel-2.png',
+    imgSrc: '/traprenovatie/parel/parel-2.webp',
     paragraphs: [
       <div key="1">
         Beton Ciré is een veelzijdige, decoratieve en waterdichte afwerking die perfect is voor vloeren, wanden,
@@ -34,7 +34,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Beton Ciré Parel - verfijning en luxe in één',
-    imgSrc: '/traprenovatie/parel/parel-3.png',
+    imgSrc: '/traprenovatie/parel/parel-3.webp',
     paragraphs: [
       <div key="1">
         Wilt u een interieur met een stabiel luxe uitstraling? Beton Ciré Parel biedt een naadloze, glanzende afwerking
@@ -107,7 +107,7 @@ const whatWaitingForConfig: InfoCardProps = {
       foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/parel/parel-9.png',
+  imgSrc: '/traprenovatie/parel/parel-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -115,7 +115,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBetonCireMetalStuc() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/parel/hero.png" />
+      <Hero imgSrc="/traprenovatie/parel/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Traprenovaties - Beton Ciré Parel"
@@ -128,7 +128,7 @@ export default function TraprenovatieBetonCireMetalStuc() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/parel/parel-1.png"
+        imgSrc="/traprenovatie/parel/parel-1.webp"
         orangeText="Geen zorgen, wij hebben een moderne oplossing!"
       />
       <CardsSection
@@ -145,9 +145,9 @@ export default function TraprenovatieBetonCireMetalStuc() {
         btnText="Bereken uw trap"
         firstImg={'/traprenovatie/parel/parel-4.png'}
         secondImg="/traprenovatie/parel/parel-5.png"
-        thirdImg="/traprenovatie/parel/parel-6.png"
-        fourthImg="/traprenovatie/parel/parel-7.png"
-        fifthImg="/traprenovatie/parel/parel-8.png"
+        thirdImg="/traprenovatie/parel/parel-6.webp"
+        fourthImg="/traprenovatie/parel/parel-7.webp"
+        fifthImg="/traprenovatie/parel/parel-8.webp"
         firstImgTopText="Venetiaans"
         firstImgBottomText="Rotterdamsedijk, Schiedam"
         secondImgTopText="Metal stuk"

@@ -8,8 +8,8 @@ import { HeroProps, ParagraphSection } from './hero';
 
 const SLIDES = [
   { id: 1, src: '/home-page.webp' },
-  { id: 2, src: '/home-page-2.png' },
-  { id: 3, src: '/home-page-3.png' },
+  { id: 2, src: '/home-page-2.webp' },
+  { id: 3, src: '/home-page-3.webp' },
 ];
 
 /**

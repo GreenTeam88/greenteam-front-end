@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Wat is Beton Ciré?',
-    imgSrc: '/traprenovatie/brut/brut-2.png',
+    imgSrc: '/traprenovatie/brut/brut-2.webp',
     paragraphs: [
       <div key="1">
         Beton Ciré is een veelzijdige, decoratieve en waterdichte afwerking die perfect is voor vloeren, wanden,
@@ -34,7 +34,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Beton Ciré Brut - stoer, stijlvol en tijdloos',
-    imgSrc: '/traprenovatie/brut/brut-3.png',
+    imgSrc: '/traprenovatie/brut/brut-3.webp',
     paragraphs: [
       <div key="1">
         Wilt u uw interieur een moderne, industriële upgrade geven? Kies dan voor Beton Ciré Brut - een unieke afwerking
@@ -113,7 +113,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBetonCireBrut() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/brut/hero.png" />
+      <Hero imgSrc="/traprenovatie/brut/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Brut"
@@ -126,7 +126,7 @@ export default function TraprenovatieBetonCireBrut() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/brut/brut-1.png"
+        imgSrc="/traprenovatie/brut/brut-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -143,9 +143,9 @@ export default function TraprenovatieBetonCireBrut() {
         btnText="Bereken uw trap"
         firstImg={'/traprenovatie/brut/brut-4.png'}
         secondImg="/traprenovatie/brut/brut-5.png"
-        thirdImg="/traprenovatie/brut/brut-6.png"
-        fourthImg="/traprenovatie/brut/brut-7.png"
-        fifthImg="/traprenovatie/brut/brut-8.png"
+        thirdImg="/traprenovatie/brut/brut-6.webp"
+        fourthImg="/traprenovatie/brut/brut-7.webp"
+        fifthImg="/traprenovatie/brut/brut-8.webp"
         firstImgTopText="Venetiaans"
         firstImgBottomText="Lange Poten, Den Haag"
         secondImgTopText="Metal stuk"

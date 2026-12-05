@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Wat is Beton Ciré?',
-    imgSrc: '/traprenovatie/acoustic/acoustic-2.png',
+    imgSrc: '/traprenovatie/acoustic/acoustic-2.webp',
     paragraphs: [
       <div key="1">
         Beton Ciré is een veelzijdige, decoratieve en waterdichte afwerking die perfect is voor vloeren, wanden,
@@ -34,7 +34,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Acoustic Beton Ciré - strak design, stil comfort',
-    imgSrc: '/traprenovatie/acoustic/acoustic-3.png',
+    imgSrc: '/traprenovatie/acoustic/acoustic-3.webp',
     paragraphs: [
       <div key="1">
         Acoustic Beton Ciré is meer dan een vloer; het is een slimme investering in stijl en functionaliteit. Wat maakt
@@ -100,7 +100,7 @@ const whatWaitingForConfig: InfoCardProps = {
       foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/acoustic/acoustic-9.png',
+  imgSrc: '/traprenovatie/acoustic/acoustic-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -108,7 +108,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBetonCireAcoustic() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/hero.png" />
+      <Hero imgSrc="/traprenovatie/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Beton Ciré Acoustic"
@@ -121,7 +121,7 @@ export default function TraprenovatieBetonCireAcoustic() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/acoustic/acoustic-1.png"
+        imgSrc="/traprenovatie/acoustic/acoustic-1.webp"
         orangeText="Geen zorgen, wij hebben een moderne oplossing!"
       />
       <CardsSection
@@ -148,9 +148,9 @@ export default function TraprenovatieBetonCireAcoustic() {
         fifthImgTopText=""
         fifthImgBottomText="Stromarkt, Deventer"
         secondImg="/traprenovatie/acoustic/acoustic-5.png"
-        thirdImg="/traprenovatie/acoustic/acoustic-6.png"
-        fourthImg="/traprenovatie/acoustic/acoustic-7.png"
-        fifthImg="/traprenovatie/acoustic/acoustic-8.png"
+        thirdImg="/traprenovatie/acoustic/acoustic-6.webp"
+        fourthImg="/traprenovatie/acoustic/acoustic-7.webp"
+        fifthImg="/traprenovatie/acoustic/acoustic-8.webp"
       />
       <WhatWaitingForCard
         orangeText="Ik wil dat de trappenspecialist langskomt!"

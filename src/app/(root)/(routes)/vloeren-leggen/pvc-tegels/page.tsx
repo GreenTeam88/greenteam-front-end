@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'PVC Tegels',
-    imgSrc: '/vloeren-leggen/pvc-tegels/tegel-2.png',
+    imgSrc: '/vloeren-leggen/pvc-tegels/tegel-2.webp',
     paragraphs: [
       <div key="1">
         Met tegels geeft u uw woonkamer een stijlvolle, frisse uitstraling. Of u nu kiest voor natuursteen of keramische
@@ -88,7 +88,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/vloeren-leggen/pvc-tegels/tegel-8.png',
+  imgSrc: '/vloeren-leggen/pvc-tegels/tegel-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -108,7 +108,7 @@ export default function VloerenLeggenPVCTegelsPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/pvc-tegels/tegel-1.png"
+        imgSrc="/vloeren-leggen/pvc-tegels/tegel-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -126,10 +126,10 @@ export default function VloerenLeggenPVCTegelsPage() {
         description="Bekijk de resultaten van onze vloerenlegservice en ontdek hoe we verouderde of beschadigde vloeren omtoveren tot prachtige, moderne ruimtes. Vele tevreden klanten gingen u voor, dus uw vloer kan de volgende zijn!"
         btnText="Bereken uw vloer"
         firstImg={'/vloeren-leggen/pvc-tegels/tegel-3.png'}
-        secondImg="/vloeren-leggen/pvc-tegels/tegel-4.png"
-        thirdImg="/vloeren-leggen/pvc-tegels/tegel-5.png"
-        fourthImg="/vloeren-leggen/pvc-tegels/tegel-6.png"
-        fifthImg="/vloeren-leggen/pvc-tegels/tegel-7.png"
+        secondImg="/vloeren-leggen/pvc-tegels/tegel-4.webp"
+        thirdImg="/vloeren-leggen/pvc-tegels/tegel-5.webp"
+        fourthImg="/vloeren-leggen/pvc-tegels/tegel-6.webp"
+        fifthImg="/vloeren-leggen/pvc-tegels/tegel-7.webp"
         firstImgTopText="PVC Tegels"
         firstImgBottomText="Sint-jobskade, Rotterdam"
         secondImgTopText="PVC Tegels"

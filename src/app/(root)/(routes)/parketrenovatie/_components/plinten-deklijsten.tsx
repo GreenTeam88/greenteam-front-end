@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/parketrenovatie/plinten-en-deklijsten',
 
-  imgSrc: '/Parketrenovatie/ninethFloor.png',
+  imgSrc: '/Parketrenovatie/ninethFloor.webp',
   paragraphs: [
     <BodyText key="1">
       Plinten en deklijsten zorgen voor een nette overgang tussen vloer en muur en bieden zowel decoratieve als

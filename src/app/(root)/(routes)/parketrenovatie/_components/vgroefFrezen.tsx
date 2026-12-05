@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/parketrenovatie/v-groef-frezen',
 
-  imgSrc: '/Parketrenovatie/eigthFloor.png',
+  imgSrc: '/Parketrenovatie/eigthFloor.webp',
   paragraphs: [
     <BodyText key="1">
       Frezen is een techniek waarbij met een roterend gereedschap, de frees, materiaal tussen de vloerplanken wordt

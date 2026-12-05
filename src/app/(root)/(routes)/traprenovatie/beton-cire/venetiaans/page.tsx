@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Wat is Beton Ciré?',
-    imgSrc: '/traprenovatie/venetiaans/venetiaans-2.png',
+    imgSrc: '/traprenovatie/venetiaans/venetiaans-2.webp',
     paragraphs: [
       <div key="1">
         Beton Ciré is een veelzijdige, decoratieve en waterdichte afwerking die perfect is voor vloeren, wanden,
@@ -34,7 +34,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Beton Ciré Venetiaans - tijdloze luxe met een Italiaanse touch',
-    imgSrc: '/traprenovatie/venetiaans/venetiaans-3.png',
+    imgSrc: '/traprenovatie/venetiaans/venetiaans-3.webp',
     paragraphs: [
       <div key="1">
         Breng de klassieke elegantie van Italiaanse interieurs in uw woning met Beton Ciré Venetiaans. Met een
@@ -106,7 +106,7 @@ const whatWaitingForConfig: InfoCardProps = {
       contact met foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/venetiaans/venetiaans-9.png',
+  imgSrc: '/traprenovatie/venetiaans/venetiaans-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -114,7 +114,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBetonCireVenetiaans() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/venetiaans/hero.png" />
+      <Hero imgSrc="/traprenovatie/venetiaans/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Beton Ciré Venetiaans"
@@ -127,7 +127,7 @@ export default function TraprenovatieBetonCireVenetiaans() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/venetiaans/venetiaans-1.png"
+        imgSrc="/traprenovatie/venetiaans/venetiaans-1.webp"
         orangeText="Geen zorgen, wij hebben een moderne oplossing!"
       />
       <CardsSection
@@ -144,9 +144,9 @@ export default function TraprenovatieBetonCireVenetiaans() {
         btnText="Bereken uw trap"
         firstImg={'/traprenovatie/venetiaans/venetiaans-4.png'}
         secondImg="/traprenovatie/venetiaans/venetiaans-5.png"
-        thirdImg="/traprenovatie/venetiaans/venetiaans-6.png"
-        fourthImg="/traprenovatie/venetiaans/venetiaans-7.png"
-        fifthImg="/traprenovatie/venetiaans/venetiaans-8.png"
+        thirdImg="/traprenovatie/venetiaans/venetiaans-6.webp"
+        fourthImg="/traprenovatie/venetiaans/venetiaans-7.webp"
+        fifthImg="/traprenovatie/venetiaans/venetiaans-8.webp"
         firstImgTopText="Venetiaans"
         firstImgBottomText="A.J. Ernststraat, Amsterdam"
         secondImgTopText="Metal stuk"

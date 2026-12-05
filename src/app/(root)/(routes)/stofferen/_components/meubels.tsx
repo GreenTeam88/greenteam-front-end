@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/stofferen/meubels',
 
-  imgSrc: '/stofferen/stofferen-4.png',
+  imgSrc: '/stofferen/stofferen-4.webp',
   paragraphs: [
     <BodyText key="1">
       Met onze meubelstoffering geven we uw meubels een tweede leven en maken we ze opnieuw tot de blikvangers van uw

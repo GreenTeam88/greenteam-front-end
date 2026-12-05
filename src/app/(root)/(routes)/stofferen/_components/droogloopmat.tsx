@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/stofferen/droogloopmat',
-  imgSrc: '/stofferen/stofferen-6.png',
+  imgSrc: '/stofferen/stofferen-6.webp',
   paragraphs: [
     <BodyText key="1">
       Een droogloopmat combineert stijl met functionaliteit en is een slimme toevoeging aan uw entree. Hij houdt vuil en

@@ -1,7 +1,7 @@
 import { InfoCardProps, WhiteInfoCard } from './cards';
 
 const config: InfoCardProps = {
-  imgSrc: '/diensten/stairs.png',
+  imgSrc: '/diensten/stairs.webp',
   buttonText: 'Meer informatie',
   buttonLink: '/traprenovatie',
   secondBtnText: 'Offerte aanvragen',

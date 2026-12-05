@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/weense-punt',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-9.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-9.webp',
   paragraphs: [
     <BodyText key="1">
       De Weense punt is een verfijnd vloerpatroon dat, met zijn zachtere hoeken van 135 graden, een tijdloze en serene

@@ -19,7 +19,7 @@ export const GreenSection = () => {
       </div>
 
       <div className="items-center  z-10 hidden lg:flex relative justify-center   h-[383px]">
-        <img alt="Vakman legt een houten vloer" src="/zakelijk/wood.png" className="w-full  h-full " />
+        <img alt="Vakman legt een houten vloer" src="/zakelijk/wood.webp" className="w-full  h-full " />
       </div>
     </div>
   );

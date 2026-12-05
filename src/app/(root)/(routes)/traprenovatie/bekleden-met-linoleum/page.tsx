@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Bekleden met linoleum - duurzaam en stijlvol',
-    imgSrc: '/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-2.png',
+    imgSrc: '/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-2.webp',
     paragraphs: [
       <div key="1">
         Linoleum is de perfecte keuze voor een trap die duurzaamheid, veiligheid en stijl combineert. Wat maakt linoleum
@@ -79,7 +79,7 @@ const whatWaitingForConfig: InfoCardProps = {
       uitbesteed.
     </BodyText>,
   ],
-  imgSrc: '/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-8.png',
+  imgSrc: '/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -87,7 +87,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBekledenMetLinoleum() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/traprenovatie/bekleden-met-linoleum/hero.png" />
+      <Hero imgSrc="/traprenovatie/bekleden-met-linoleum/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Bekleden met linoleum"
@@ -100,7 +100,7 @@ export default function TraprenovatieBekledenMetLinoleum() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-1.png"
+        imgSrc="/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-1.webp"
         orangeText="Geen zorgen, wij transformeren uw trap!"
       />
       <CardsSection
@@ -120,16 +120,16 @@ export default function TraprenovatieBekledenMetLinoleum() {
         firstImg={'/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-3.png'}
         firstImgTopText="Bekleden met linoleum"
         firstImgBottomText="Oostwal, Oss"
-        secondImg="/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-4.png"
+        secondImg="/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-4.webp"
         secondImgTopText="Bekleden met linoleum"
         secondImgBottomText="Europaweg, Assen"
-        thirdImg="/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-5.png"
+        thirdImg="/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-5.webp"
         thirdImgTopText="Bekleden met linoleum"
         thirdImgBottomText="Blekerssingel, Gouda"
-        fourthImg="/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-6.png"
+        fourthImg="/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-6.webp"
         fourthImgTopText="Bekleden met linoleum"
         fourthImgBottomText="Hondsrugweg, Emmen"
-        fifthImg="/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-7.png"
+        fifthImg="/traprenovatie/bekleden-met-linoleum/bekleden-met-linoleum-7.webp"
         fifthImgTopText="Bekleden met linoleum"
         fifthImgBottomText="Schoepenweg, Lelystad"
       />

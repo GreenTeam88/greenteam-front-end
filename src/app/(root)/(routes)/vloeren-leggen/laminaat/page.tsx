@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Laminaat leggen',
-    imgSrc: '/vloeren-leggen/laminaat-leggen/laminaat-leggen-2.png',
+    imgSrc: '/vloeren-leggen/laminaat-leggen/laminaat-leggen-2.webp',
     paragraphs: [
       <div key="1">
          Laminaat is dé ideale keuze voor wie een stijlvolle vloer wil zonder in te leveren op gebruiksgemak. Het
@@ -85,7 +85,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/vloeren-leggen/laminaat-leggen/laminaat-leggen-8.png',
+  imgSrc: '/vloeren-leggen/laminaat-leggen/laminaat-leggen-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -106,7 +106,7 @@ export default function VloerenLeggenLaminaatPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte berekenen"
-        imgSrc="/vloeren-leggen/laminaat-leggen/laminaat-leggen-1.png"
+        imgSrc="/vloeren-leggen/laminaat-leggen/laminaat-leggen-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -125,9 +125,9 @@ export default function VloerenLeggenLaminaatPage() {
         btnLink="/offerte"
         firstImg={'/vloeren-leggen/laminaat-leggen/laminaat-leggen-3.png'}
         secondImg="/vloeren-leggen/laminaat-leggen/laminaat-leggen-4.png"
-        thirdImg="/vloeren-leggen/laminaat-leggen/laminaat-leggen-5.png"
-        fourthImg="/vloeren-leggen/laminaat-leggen/laminaat-leggen-6.png"
-        fifthImg="/vloeren-leggen/laminaat-leggen/laminaat-leggen-7.png"
+        thirdImg="/vloeren-leggen/laminaat-leggen/laminaat-leggen-5.webp"
+        fourthImg="/vloeren-leggen/laminaat-leggen/laminaat-leggen-6.webp"
+        fifthImg="/vloeren-leggen/laminaat-leggen/laminaat-leggen-7.webp"
         firstImgTopText="Laminaat"
         firstImgBottomText="Sluisweg, Deventer"
         secondImgTopText="Laminaat"

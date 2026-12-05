@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/tapis',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-13.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-13.webp',
   paragraphs: [
     <BodyText key="1">
       Een tapisvloer is meer dan alleen een vloer; het is een investering in tijdloze kwaliteit, comfort en schoonheid.

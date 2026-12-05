@@ -13,7 +13,7 @@ import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Natuursteen behandelen',
-    imgSrc: '/overig/natuursteen-behandelen/natuursteen-behandelen-2.png',
+    imgSrc: '/overig/natuursteen-behandelen/natuursteen-behandelen-2.webp',
     paragraphs: [
       <div key="1">
         Met onze natuursteenbehandeling geven we uw vloer een luxe en frisse uitstraling. Wat wij doen: 
@@ -95,7 +95,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function OverigNatuursteenbehandelenPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/overig/hero.png" />
+      <Hero imgSrc="/overig/hero.webp" />
       <ListCard
         sectionName="Overig"
         pageName="Natuursteen behandelen"
@@ -103,7 +103,7 @@ export default function OverigNatuursteenbehandelenPage() {
         listItems={['Doffe vloer', 'Extreem veel krasjes', 'Vieze vlekken in de vloer', 'Versleten uitstraling']}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/overig/natuursteen-behandelen/natuursteen-behandelen-1.png"
+        imgSrc="/overig/natuursteen-behandelen/natuursteen-behandelen-1.webp"
         orangeText="Geen zorgen, wij hebben de oplossing!"
       />
       <CardsSection
@@ -122,10 +122,10 @@ export default function OverigNatuursteenbehandelenPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/overig/natuursteen-behandelen/natuursteen-behandelen-3.png'}
-        secondImg="/overig/natuursteen-behandelen/natuursteen-behandelen-4.png"
-        thirdImg="/overig/natuursteen-behandelen/natuursteen-behandelen-5.png"
-        fourthImg="/overig/natuursteen-behandelen/natuursteen-behandelen-6.png"
-        fifthImg="/overig/natuursteen-behandelen/natuursteen-behandelen-7.png"
+        secondImg="/overig/natuursteen-behandelen/natuursteen-behandelen-4.webp"
+        thirdImg="/overig/natuursteen-behandelen/natuursteen-behandelen-5.webp"
+        fourthImg="/overig/natuursteen-behandelen/natuursteen-behandelen-6.webp"
+        fifthImg="/overig/natuursteen-behandelen/natuursteen-behandelen-7.webp"
         firstImgTopText="Natuursteen behandeling"
         firstImgBottomText="Spechtstraat, Rotterdam"
         secondImgTopText="Natuursteen behandeling"

@@ -13,7 +13,7 @@ import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Trapstoffering - stijlvol, duurzaam en veilig',
-    imgSrc: '/stofferen/trap/trap-2.png',
+    imgSrc: '/stofferen/trap/trap-2.webp',
     paragraphs: [
       <div key="1">
         Met onze trapstoffering service maken we van uw trap een echte blikvanger. Dit is hoe wij te werk gaan: {' '}
@@ -88,7 +88,7 @@ const whatWaitingForConfig: InfoCardProps = {
       met ons op voor een afspraak.{' '}
     </BodyText>,
   ],
-  imgSrc: '/stofferen/trap/trap-8.png',
+  imgSrc: '/stofferen/trap/trap-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -96,7 +96,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function StofferenTrapPage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/stofferen/hero.png" />
+      <Hero imgSrc="/stofferen/hero.webp" />
       <ListCard
         sectionName="Stofferen"
         pageName="Trap"
@@ -109,7 +109,7 @@ export default function StofferenTrapPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/stofferen/trap/trap-1.png"
+        imgSrc="/stofferen/trap/trap-1.webp"
         orangeText="Geen zorgen, wij hebben de oplossing!"
       />
       <CardsSection
@@ -125,10 +125,10 @@ export default function StofferenTrapPage() {
         description="Bekijk de transformaties van onze stoffeerservice voor trappen en zie hoe we oude en versleten trappen vernieuwen met prachtige en duurzame stoffen. Onze tevreden klanten zijn lovend over onze vakmanschap, en uw trap kan de volgende zijn!"
         btnText="Bereken uw trap"
         firstImg={'/stofferen/trap/trap-3.png'}
-        secondImg="/stofferen/trap/trap-4.png"
-        thirdImg="/stofferen/trap/trap-5.png"
-        fourthImg="/stofferen/trap/trap-6.png"
-        fifthImg="/stofferen/trap/trap-7.png"
+        secondImg="/stofferen/trap/trap-4.webp"
+        thirdImg="/stofferen/trap/trap-5.webp"
+        fourthImg="/stofferen/trap/trap-6.webp"
+        fifthImg="/stofferen/trap/trap-7.webp"
         firstImgTopText="Trap stofferen"
         firstImgBottomText="Klaproosweg, Lisse"
         secondImgTopText="Trap stofferen"

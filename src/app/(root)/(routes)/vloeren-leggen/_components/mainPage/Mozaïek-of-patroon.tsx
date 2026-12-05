@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/mozaiek-en-patroon',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-11.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-11.webp',
   paragraphs: [
     <BodyText key="1">
       Mozaïektegels zijn de perfecte keuze voor wie op zoek is naar iets unieks en verfijnds. Met hun met de hand

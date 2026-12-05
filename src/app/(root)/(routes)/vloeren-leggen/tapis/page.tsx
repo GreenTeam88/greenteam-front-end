@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Tapis',
-    imgSrc: '/vloeren-leggen/tapis/tapis-2.png',
+    imgSrc: '/vloeren-leggen/tapis/tapis-2.webp',
     paragraphs: [
       <div key="1">
         Een tapisvloer is niet zomaar een vloer, het is een investering in kwaliteit, comfort en tijdloze schoonheid.{' '}
@@ -86,7 +86,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.{' '}
     </BodyText>,
   ],
-  imgSrc: '/vloeren-leggen/tapis/tapis-8.png',
+  imgSrc: '/vloeren-leggen/tapis/tapis-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -102,7 +102,7 @@ export default function VloerenLeggenTapisPage() {
         listItems={['Elegantie die direct opvalt', 'Tijdloos design', 'Vakmanschap voor een perfect eindresultaat']}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/tapis/tapis-1.png"
+        imgSrc="/vloeren-leggen/tapis/tapis-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -120,9 +120,9 @@ export default function VloerenLeggenTapisPage() {
         description="Bekijk de resultaten van onze vloerenlegservice en ontdek hoe we verouderde of beschadigde vloeren omtoveren tot prachtige, moderne ruimtes. Vele tevreden klanten gingen u voor, dus uw vloer kan de volgende zijn!"
         btnText="Bereken uw vloer"
         firstImg={'/vloeren-leggen/tapis/tapis-3.png'}
-        secondImg="/vloeren-leggen/tapis/tapis-4.png"
-        thirdImg="/vloeren-leggen/tapis/tapis-5.png"
-        fourthImg="/vloeren-leggen/tapis/tapis-6.png"
+        secondImg="/vloeren-leggen/tapis/tapis-4.webp"
+        thirdImg="/vloeren-leggen/tapis/tapis-5.webp"
+        fourthImg="/vloeren-leggen/tapis/tapis-6.webp"
         fifthImg="/vloeren-leggen/tapis/tapis-7.png"
         firstImgTopText="Tapis"
         firstImgBottomText="Ruigoord, Rotterdam "

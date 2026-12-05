@@ -13,7 +13,7 @@ import { OverigWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Tegelen',
-    imgSrc: '/overig/tegelen/tegelen-2.png',
+    imgSrc: '/overig/tegelen/tegelen-2.webp',
     paragraphs: [
       <div key="1">
         Onze tegelservice biedt een perfecte combinatie van stijl en functionaliteit, voor elke ruimte in uw woning. Dit
@@ -90,7 +90,7 @@ const whatWaitingForConfig: InfoCardProps = {
       stalen mee zodat u zeker bent van de juiste keuze.
     </BodyText>,
   ],
-  imgSrc: '/overig/tegelen/tegelen-8.png',
+  imgSrc: '/overig/tegelen/tegelen-8.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -111,7 +111,7 @@ export default function OverigTegelenPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/overig/tegelen/tegelen-1.png"
+        imgSrc="/overig/tegelen/tegelen-1.webp"
         orangeText="Geen zorgen, wij hebben de oplossing!"
       />
       <CardsSection
@@ -133,9 +133,9 @@ export default function OverigTegelenPage() {
           {
             firstImg: '/overig/tegelen/tegelen-3.png',
             secondImg: '/overig/tegelen/tegelen-4.png',
-            thirdImg: '/overig/tegelen/tegelen-5.png',
-            fourthImg: '/overig/tegelen/tegelen-6.png',
-            fifthImg: '/overig/tegelen/tegelen-7.png',
+            thirdImg: '/overig/tegelen/tegelen-5.webp',
+            fourthImg: '/overig/tegelen/tegelen-6.webp',
+            fifthImg: '/overig/tegelen/tegelen-7.webp',
             firstImgTopText: 'Tegelen',
             firstImgBottomText: 'Heliconstraat, Zoetermeer',
             secondImgTopText: 'Tegelen',
@@ -149,9 +149,9 @@ export default function OverigTegelenPage() {
           },
           {
             firstImg: '/overig/tegelen/tegelen-9.png',
-            secondImg: '/overig/tegelen/tegelen-10.png',
-            thirdImg: '/overig/tegelen/tegelen-11.png',
-            fourthImg: '/overig/tegelen/tegelen-12.png',
+            secondImg: '/overig/tegelen/tegelen-10.webp',
+            thirdImg: '/overig/tegelen/tegelen-11.webp',
+            fourthImg: '/overig/tegelen/tegelen-12.webp',
             fifthImg: '/overig/tegelen/tegelen-13.png',
             firstImgTopText: 'Tegelen',
             firstImgBottomText: 'Jarusalemlaan, Eindhoven',

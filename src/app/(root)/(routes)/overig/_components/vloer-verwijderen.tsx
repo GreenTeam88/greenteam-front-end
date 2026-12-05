@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/overig/vloer-verwijderen',
-  imgSrc: '/overig/overig-5.png',
+  imgSrc: '/overig/overig-5.webp',
   paragraphs: [
     <BodyText key="1">
       Met onze vloerverwijderingsservice zorgen wij voor een snelle en stressvrije start naar uw nieuwe vloer. We

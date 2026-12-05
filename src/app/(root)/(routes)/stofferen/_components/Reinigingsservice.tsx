@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/stofferen/reinigingsservice',
 
-  imgSrc: '/stofferen/stofferen-8.png',
+  imgSrc: '/stofferen/stofferen-8.webp',
   paragraphs: [
     <BodyText key="1">
       Met onze professionele reinigingsservice krijgt uw tapijt de zorg en aandacht die het verdient. Dankzij

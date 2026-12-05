@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Hongaarse punt',
-    imgSrc: '/vloeren-leggen/hongaarse-punt/hongaarse-punt-2.png',
+    imgSrc: '/vloeren-leggen/hongaarse-punt/hongaarse-punt-2.webp',
     paragraphs: [
       <div key="1">
         Het subtiele verschil tussen een visgraatvloer en een Hongaarse punt maakt een wereld van verschil in
@@ -107,7 +107,7 @@ export default function VloerenLeggenHongaarsePuntPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/vloeren-leggen/hongaarse-punt/hongaarse-punt-1.png"
+        imgSrc="/vloeren-leggen/hongaarse-punt/hongaarse-punt-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection
@@ -125,10 +125,10 @@ export default function VloerenLeggenHongaarsePuntPage() {
         btnText="Bereken uw vloer"
         btnLink="/offerte"
         firstImg={'/vloeren-leggen/hongaarse-punt/hongaarse-punt-3.png'}
-        secondImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-4.png"
-        thirdImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-5.png"
-        fourthImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-6.png"
-        fifthImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-7.png"
+        secondImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-4.webp"
+        thirdImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-5.webp"
+        fourthImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-6.webp"
+        fifthImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-7.webp"
         firstImgTopText="Hongaarse punt"
         firstImgBottomText="Hertog Eduardstraat, Nijmegen"
         secondImgTopText="Hongaarse punt"

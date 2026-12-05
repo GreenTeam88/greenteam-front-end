@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/overig/gietvloeren',
-  imgSrc: '/overig/overig-3.png',
+  imgSrc: '/overig/overig-3.webp',
   paragraphs: [
     <BodyText key="1">
       Een gietvloer is een naadloze en stijlvolle oplossing die elke ruimte een moderne en minimalistische uitstraling

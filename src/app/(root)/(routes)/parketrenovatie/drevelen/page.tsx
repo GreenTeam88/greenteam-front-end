@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Drevelen',
-    imgSrc: '/Parketrenovatie/drevelen-2.png',
+    imgSrc: '/Parketrenovatie/drevelen-2.webp',
     paragraphs: [
       <>
         Met drevelen slaan we spijkers met precisie dieper de vloer in, zodat ze stevig in de ondervloer blijven en een
@@ -29,7 +29,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Naadloze voegen',
-    imgSrc: '/Parketrenovatie/drevelen-3.png',
+    imgSrc: '/Parketrenovatie/drevelen-3.webp',
     paragraphs: [
       <>
         <BodyText>
@@ -93,7 +93,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/Parketrenovatie/drevelen-9.png',
+  imgSrc: '/Parketrenovatie/drevelen-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -101,8 +101,8 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function ParketrenovatieDrevelenPage() {
   return (
     <div className="flex flex-col  relative z-0 items-center w-full">
-      <Hero imgSrc="/Parketrenovatie/drevelen-hero.png" />{' '}
-      <SecondSection sectionName="Parket Renovatie" image="/Parketrenovatie/drevelen-1.png" pageName="Drevelen" />
+      <Hero imgSrc="/Parketrenovatie/drevelen-hero.webp" />{' '}
+      <SecondSection sectionName="Parket Renovatie" image="/Parketrenovatie/drevelen-1.webp" pageName="Drevelen" />
       <CardsSection
         description="Stapsgewijs naar een perfect resultaat"
         btnText="Bereken uw vloer"
@@ -115,8 +115,8 @@ export default function ParketrenovatieDrevelenPage() {
       <ParketrenovatieStoreSection
         firstImg={'/Parketrenovatie/drevelen-4.png'}
         secondImg="/Parketrenovatie/drevelen-5.png"
-        thirdImg="/Parketrenovatie/drevelen-6.png"
-        fourthImg="/Parketrenovatie/drevelen-7.png"
+        thirdImg="/Parketrenovatie/drevelen-6.webp"
+        fourthImg="/Parketrenovatie/drevelen-7.webp"
         fifthImg="/Parketrenovatie/drevelen-8.png"
         firstImgTopText="Drevelen"
         secondImgTopText="Drevelen"

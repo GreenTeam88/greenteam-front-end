@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/overig/natuursteen-behandelen',
-  imgSrc: '/overig/overig-6.png',
+  imgSrc: '/overig/overig-6.webp',
   paragraphs: [
     <BodyText key="1">
       Met onze natuursteenbehandeling krijgt uw vloer weer een luxe en frisse uitstraling. We starten met een grondige

@@ -13,7 +13,7 @@ import { TraprenovatieWhyGreenTeam } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Bekleden met PVC - stijlvol, duurzaam en praktisch',
-    imgSrc: '/traprenovatie/bekleden-pvc/bekleden-pvc-2.png',
+    imgSrc: '/traprenovatie/bekleden-pvc/bekleden-pvc-2.webp',
     paragraphs: [
       <div key="1">
         PVC trapbekleding is de ideale oplossing voor een trap die zowel mooi als functioneel moet zijn. Wat kunt u
@@ -39,7 +39,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Verlichting',
-    imgSrc: '/traprenovatie/bekleden-pvc/bekleden-pvc-3.png',
+    imgSrc: '/traprenovatie/bekleden-pvc/bekleden-pvc-3.webp',
     paragraphs: [
       <div key="1">
         Onze trapverlichting combineert functionaliteit en stijl, waardoor uw trap niet alleen veiliger wordt, maar ook
@@ -66,7 +66,7 @@ const thirdSectionCards: InfoCardProps[] = [
   },
   {
     title: 'Hout look ',
-    imgSrc: '/traprenovatie/bekleden-pvc/bekleden-pvc-4.png',
+    imgSrc: '/traprenovatie/bekleden-pvc/bekleden-pvc-4.webp',
     paragraphs: [
       <div key="1">
         Onze houten look trapbekleding combineert de natuurlijke schoonheid van hout met het gemak van moderne
@@ -199,7 +199,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function TraprenovatieBekledenMetPVC() {
   return (
     <div className="relative z-0 flex flex-col items-center w-full">
-      <Hero imgSrc="/traprenovatie/bekleden-pvc/hero.png" />
+      <Hero imgSrc="/traprenovatie/bekleden-pvc/hero.webp" />
       <ListCard
         sectionName="Traprenovaties"
         pageName="Bekleden met PVC"
@@ -212,7 +212,7 @@ export default function TraprenovatieBekledenMetPVC() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/traprenovatie/bekleden-pvc/bekleden-pvc-1.png"
+        imgSrc="/traprenovatie/bekleden-pvc/bekleden-pvc-1.webp"
         orangeText="Herkenbaar? Geen zorgen, wij lossen het op!"
       />
       <CardsSection

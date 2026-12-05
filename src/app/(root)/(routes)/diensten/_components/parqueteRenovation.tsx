@@ -2,7 +2,7 @@ import { InfoCardProps, OrangeInfoCard } from './cards';
 
 const config: InfoCardProps = {
   title: 'Parketrenovatie',
-  imgSrc: '/diensten/parqueteRenovation.png',
+  imgSrc: '/diensten/parqueteRenovation.webp',
   buttonText: 'Meer informatie',
   buttonLink: '/parketrenovatie',
   secondBtnText: 'Offerte aanvragen',

@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/hexagon-&-3d',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-12.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-12.webp',
   paragraphs: [
     <BodyText key="1">
       Geef uw interieur een unieke uitstraling met opvallende vloeropties zoals hexagonale tegels en 3D-vloeren.

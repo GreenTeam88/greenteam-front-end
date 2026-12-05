@@ -13,7 +13,7 @@ import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Reinigingsservice - voor een brandschoon resultaat',
-    imgSrc: '/stofferen/reinigingsservice/reinigingsservice-2.png',
+    imgSrc: '/stofferen/reinigingsservice/reinigingsservice-2.webp',
     paragraphs: [
       <div key="1">
         Met onze professionele reinigingsservice krijgt uw tapijt de zorg en aandacht die het verdient. Waarom kiezen
@@ -86,7 +86,7 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function StofferenReinigingsservicePage() {
   return (
     <div className="flex flex-col   relative z-0 items-center w-full">
-      <Hero imgSrc="/stofferen/hero.png" />
+      <Hero imgSrc="/stofferen/hero.webp" />
       <ListCard
         sectionName="Stofferen"
         pageName="Reinigingsservice"
@@ -99,7 +99,7 @@ export default function StofferenReinigingsservicePage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/stofferen/reinigingsservice/reinigingsservice-1.png"
+        imgSrc="/stofferen/reinigingsservice/reinigingsservice-1.webp"
         orangeText="Geen zorgen, wij maken uw tapijt weer als nieuw!"
       />
       <CardsSection
@@ -116,11 +116,11 @@ export default function StofferenReinigingsservicePage() {
         description="Bekijk de resultaten van onze reinigingsservice voor tapijten en banken en ontdek hoe we verouderde en vervuilde meubels weer tot leven brengen. Veel tevreden klanten zijn enthousiast over de kwaliteit en effectiviteit van onze diensten, en uw tapijten en/of banken kunnen de volgende zijn!"
         btnText="Bereken uw vloer"
         btnLink="/offerte"
-        firstImg={'/stofferen/reinigingsservice/reinigingsservice-3.png'}
-        secondImg="/stofferen/reinigingsservice/reinigingsservice-4.png"
-        thirdImg="/stofferen/reinigingsservice/reinigingsservice-5.png"
-        fourthImg="/stofferen/reinigingsservice/reinigingsservice-6.png"
-        fifthImg="/stofferen/reinigingsservice/reinigingsservice-7.png"
+        firstImg={'/stofferen/reinigingsservice/reinigingsservice-3.webp'}
+        secondImg="/stofferen/reinigingsservice/reinigingsservice-4.webp"
+        thirdImg="/stofferen/reinigingsservice/reinigingsservice-5.webp"
+        fourthImg="/stofferen/reinigingsservice/reinigingsservice-6.webp"
+        fifthImg="/stofferen/reinigingsservice/reinigingsservice-7.webp"
         firstImgTopText="Reinigingsservice"
         firstImgBottomText="Bovensteweg, Oosterhout"
         secondImgTopText="Reinigingsservice"

@@ -8,7 +8,7 @@ export const PartnerShipSection = () => {
       title="Green Team als dé groene zakenpartner voor uw bedrijf"
       buttonText="Offerte aanvragen"
       buttonLink="/offerte"
-      imgSrc="/zakelijk/partnership.png"
+      imgSrc="/zakelijk/partnership.webp"
       paragraphs={[
         <>
           Vertrouwd: Altijd één aanspreekpunt, wel zo vertrouwd. Duurzaam: Samen met onze klanten bewust bezig zijn met

@@ -13,7 +13,7 @@ import { InfoCardProps } from '../../diensten/_components/cards';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: 'Repareren',
-    imgSrc: '/Parketrenovatie/reparatie-2.png',
+    imgSrc: '/Parketrenovatie/reparatie-2.webp',
     paragraphs: [
       <>
         Niet de hele vloer vervangen! Wij kunnen het parket leveren dat al in uw huis ligt om zo de reparatie uit te
@@ -76,7 +76,7 @@ const whatWaitingForConfig: InfoCardProps = {
       heel veel gevallen is deze afspraak niet nodig, en is advies via mailcontact met foto’s voldoende.
     </BodyText>,
   ],
-  imgSrc: '/Parketrenovatie/reparatie-9.png',
+  imgSrc: '/Parketrenovatie/reparatie-9.webp',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -84,8 +84,8 @@ const whatWaitingForConfig: InfoCardProps = {
 export default function ParketrenovatieReparatiePage() {
   return (
     <div className="flex flex-col  relative z-0 items-center w-full">
-      <Hero imgSrc="/Parketrenovatie/reparatie-hero.png" />{' '}
-      <SecondSection sectionName="Parket Renovatie" image="/Parketrenovatie/reparatie-1.png" pageName="Reparatie" />
+      <Hero imgSrc="/Parketrenovatie/reparatie-hero.webp" />{' '}
+      <SecondSection sectionName="Parket Renovatie" image="/Parketrenovatie/reparatie-1.webp" pageName="Reparatie" />
       <CardsSection
         description="Stapsgewijs naar een perfect resultaat"
         btnText="Bereken uw vloer"
@@ -99,13 +99,13 @@ export default function ParketrenovatieReparatiePage() {
         firstImg={'/Parketrenovatie/reparatie-4.png'}
         firstImgTopText="Reparatie"
         firstImgBottomText="Archipel, Lelystad"
-        secondImg="/Parketrenovatie/reparatie-5.png"
+        secondImg="/Parketrenovatie/reparatie-5.webp"
         secondImgTopText="Reparatie"
         secondImgBottomText="Pelikaanstraat, Assen"
-        thirdImg="/Parketrenovatie/reparatie-6.png"
+        thirdImg="/Parketrenovatie/reparatie-6.webp"
         thirdImgBottomText="Koepoortstraat, Middelburg"
         thirdImgTopText="Reparatie"
-        fourthImg="/Parketrenovatie/reparatie-7.png"
+        fourthImg="/Parketrenovatie/reparatie-7.webp"
         fourthImgTopText="Reparatie"
         fourthImgBottomText="Graafseweg, Den Bosch"
         fifthImg="/Parketrenovatie/reparatie-8.png"

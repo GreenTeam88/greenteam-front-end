@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/overig/tegelen',
-  imgSrc: '/overig/overig-4.png',
+  imgSrc: '/overig/overig-4.webp',
   paragraphs: [
     <BodyText key="1">
       Onze tegelservice combineert stijl en functionaliteit voor elke ruimte in uw woning. We starten met het reinigen

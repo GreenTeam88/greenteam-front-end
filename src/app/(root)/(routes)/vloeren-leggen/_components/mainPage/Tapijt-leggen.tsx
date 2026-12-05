@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/tapijt',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-4.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-4.webp',
   paragraphs: [
     <BodyText key="1">
       Tapijt is niet zomaar een vloer; het biedt comfort, stijl en praktische voordelen. Het zorgt voor warmte en

@@ -4,7 +4,7 @@ import { BodyText, BodyTextBold } from '@/components/theme/typography';
 const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/stofferen/rode-loper',
-  imgSrc: '/stofferen/stofferen-7.png',
+  imgSrc: '/stofferen/stofferen-7.webp',
   paragraphs: [
     <BodyText key="1">
       Wilt u indruk maken met een stijlvolle entree? Onze rode lopers voegen direct een vleugje glamour en elegantie toe

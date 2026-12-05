@@ -5,7 +5,7 @@ const infoCardConfig: InfoCardProps = {
   buttonText: 'Meer informatie',
   buttonLink: '/vloeren-leggen/pvc-tegels',
 
-  imgSrc: '/vloeren-leggen/vloeren-leggen-10.png',
+  imgSrc: '/vloeren-leggen/vloeren-leggen-10.webp',
   paragraphs: [
     <BodyText key="1">
       PVC Tegels geven uw woonkamer een stijlvolle en frisse uitstraling, met een perfecte balans tussen luxe en
