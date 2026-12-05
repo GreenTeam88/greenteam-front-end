@@ -44,9 +44,9 @@ const StepThree: React.FC<StepProps> = ({ onPrevious, onNext, onUploadClick, for
 
   // Dynamic schema to make 'additionalSurfaces' required only if 'damageRepairRequired' is 'Ja'
   const schema = z.object({
-    damageRepairRequired: z.string().nonempty({ message: 'Please select an option' }),
+    damageRepairRequired: z.string().nonempty({ message: 'Maak een keuze' }),
     additionalSurfaces: isDamageRepairNeeded
-      ? z.array(z.string()).nonempty({ message: 'Please select one or more surfaces' })
+      ? z.array(z.string()).nonempty({ message: 'Selecteer één of meer oppervlakken' })
       : z.array(z.string()).optional(),
   });
 

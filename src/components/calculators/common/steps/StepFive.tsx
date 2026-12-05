@@ -23,8 +23,8 @@ interface StepFiveProps {
 }
 
 const schema = z.object({
-  desiredTimeframe: z.string().nonempty({ message: 'Please select at least one timeframe' }),
-  nextStep: z.string().nonempty({ message: 'Please select at least one action' }),
+  desiredTimeframe: z.string().nonempty({ message: 'Kies wanneer u de werkzaamheden wilt laten uitvoeren' }),
+  nextStep: z.string().nonempty({ message: 'Kies wat de volgende stap is' }),
 });
 
 const StepFive: React.FC<StepFiveProps> = ({

@@ -26,8 +26,8 @@ interface StepProps {
 }
 
 const schema = z.object({
-  subService: z.string().nonempty({ message: 'Please select a sub-service' }),
-  SquareMeteer: z.string().regex(/^\d+$/, { message: 'Enter a valid number' }).optional(),
+  subService: z.string().nonempty({ message: 'Kies een type dienst' }),
+  SquareMeteer: z.string().regex(/^\d+$/, { message: 'Vul een geldig getal in' }).optional(),
 });
 
 const StepThree: React.FC<StepProps> = ({ onPrevious, onNext, onUploadClick, formData, updateFormData }) => {

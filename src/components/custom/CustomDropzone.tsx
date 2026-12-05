@@ -58,7 +58,7 @@ const CustomDropzone = ({ onFilesChange }: CustomDropzoneProps) => {
 
     // Enforce maxFiles limit
     if (updatedFiles.length > dropZoneConfig.maxFiles) {
-      toast.error(`You can only upload up to ${dropZoneConfig.maxFiles} files.`);
+      toast.error(`U kunt maximaal ${dropZoneConfig.maxFiles} bestanden uploaden.`);
       setFiles(updatedFiles.slice(0, dropZoneConfig.maxFiles));
     } else {
       setFiles(updatedFiles);

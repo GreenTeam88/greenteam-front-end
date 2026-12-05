@@ -19,8 +19,8 @@ interface StepOneProps {
 
 // Zod schema for StepOne
 const schema = z.object({
-  selectedCategory: z.string().nonempty('Please select a category'),
-  selectedService: z.string().nonempty('Select at least one service'),
+  selectedCategory: z.string().nonempty('Kies een categorie'),
+  selectedService: z.string().nonempty('Kies minimaal één dienst'),
 });
 
 const skipServices = ['Ben ik nog niet over uit', 'Ik wil graag advies'];

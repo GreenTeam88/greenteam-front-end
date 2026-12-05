@@ -38,7 +38,7 @@ const StepThreePart1: React.FC<StepProps> = ({ onPrevious, onNext, onUploadClick
   }));
 
   const schema = z.object({
-    damageRepairsNeeded: z.string().nonempty({ message: 'Please select an option' }),
+    damageRepairsNeeded: z.string().nonempty({ message: 'Maak een keuze' }),
     numberOfRepairs: z.string().optional(),
   });
 

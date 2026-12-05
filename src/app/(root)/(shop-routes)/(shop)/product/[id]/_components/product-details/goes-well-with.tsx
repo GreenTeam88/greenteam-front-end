@@ -15,7 +15,7 @@ const ProductCard = ({ productId }: { productId: string }) => {
     queryKey: ['product', productId],
     queryFn: async () => {
       const data = await getProductById({ productId });
-      if (!data) throw new Error('can not get the product data in : (goes well with) tab');
+      if (!data) throw new Error('Kan de productgegevens voor het tabblad "Past goed bij" niet ophalen');
       return data;
     },
     onError(err) {

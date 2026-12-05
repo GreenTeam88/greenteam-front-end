@@ -23,20 +23,20 @@ interface StepProps {
 }
 
 const schema = z.object({
-  additionalSurfaces: z.array(z.string()).min(1, { message: 'Please select at least one surface' }).optional(),
+  additionalSurfaces: z.array(z.string()).min(1, { message: 'Selecteer minimaal één oppervlak' }).optional(),
   numberOfSteps: z.string().optional(),
   numberOfBumps: z.string().optional(),
   tableArea: z
     .string()
-    .regex(/^\d+(\.\d+)?$/, { message: 'Please enter a valid number for table area' })
+    .regex(/^\d+(\.\d+)?$/, { message: 'Vul een geldig getal in voor het tafeloppervlak' })
     .optional(),
   windowsSillsMeters: z
     .string()
-    .regex(/^\d+(\.\d+)?$/, { message: 'Please enter a valid number for vensterbanken meters' })
+    .regex(/^\d+(\.\d+)?$/, { message: 'Vul een geldig aantal meters vensterbank in' })
     .optional(),
   planksMeters: z
     .string()
-    .regex(/^\d+(\.\d+)?$/, { message: 'Please enter a valid number for planken meters' })
+    .regex(/^\d+(\.\d+)?$/, { message: 'Vul een geldig aantal meters plank in' })
     .optional(),
 });
 

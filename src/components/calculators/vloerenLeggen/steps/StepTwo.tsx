@@ -23,8 +23,8 @@ interface StepProps {
 }
 
 const schema = z.object({
-  selectedFloors: z.array(z.string()).min(1, 'Please select at least one floor'),
-  existingFloorType: z.string().nonempty({ message: 'Please select the existing floor type' }),
+  selectedFloors: z.array(z.string()).min(1, 'Selecteer minimaal één verdieping'),
+  existingFloorType: z.string().nonempty({ message: 'Kies uw huidige vloertype' }),
 });
 
 const StepTwo: React.FC<StepProps> = ({ onPrevious, onNext, formData, updateFormData }) => {

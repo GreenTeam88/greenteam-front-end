@@ -21,7 +21,7 @@ interface StepProps {
 
 const schema = z
   .object({
-    selectedCloseStairs: z.string().nonempty('Please select at least one option for close stairs'),
+    selectedCloseStairs: z.string().nonempty('Kies een optie voor uw dichte trap'),
     selectedCloseStairSteps: z.string().optional(),
   })
   .refine(
@@ -34,7 +34,7 @@ const schema = z
       return data.selectedCloseStairSteps !== undefined && data.selectedCloseStairSteps.trim() !== '';
     },
     {
-      message: 'Select how many steps you have in your close stairs',
+      message: 'Kies hoeveel treden uw dichte trap heeft',
       path: ['selectedCloseStairSteps'],
     }
   );

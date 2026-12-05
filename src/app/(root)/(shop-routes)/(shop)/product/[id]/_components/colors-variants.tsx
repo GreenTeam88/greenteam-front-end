@@ -89,7 +89,7 @@ export const ColorsVariants = ({ product }: { product: Product }) => {
                           sizeOption.name === variantsOptionsNames.color && sizeOption.value === colorOption
                       )
                   );
-                  if (!colorVariant) throw new Error('can not get the color variant');
+                  if (!colorVariant) throw new Error('Kan de kleurvariant niet ophalen');
                   return (
                     <ColorVariant
                       key={colorVariant.node.id}

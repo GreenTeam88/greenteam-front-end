@@ -24,8 +24,8 @@ interface StepProps {
 }
 
 const schema = z.object({
-  ParketrenovatieselectedFloors: z.array(z.string()).min(1, 'Please select at least one floor'),
-  squareMeters: z.string().nonempty({ message: 'Please enter the area in m²' }).regex(/^\d+$/, 'Enter a valid number'),
+  ParketrenovatieselectedFloors: z.array(z.string()).min(1, 'Selecteer minimaal één verdieping'),
+  squareMeters: z.string().nonempty({ message: 'Vul het aantal m² in' }).regex(/^\d+$/, 'Vul een geldig getal in'),
 });
 
 const StepTwo: React.FC<StepProps> = ({ onPrevious, onNext, formData, updateFormData }) => {

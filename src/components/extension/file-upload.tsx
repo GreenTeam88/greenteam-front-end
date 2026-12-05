@@ -129,7 +129,7 @@ export const FileUploader = forwardRef<HTMLDivElement, FileUploaderProps & React
         const files = acceptedFiles;
 
         if (!files) {
-          toast.error('file error , probably too big');
+          toast.error('Uploaden mislukt, het bestand is waarschijnlijk te groot');
           return;
         }
 

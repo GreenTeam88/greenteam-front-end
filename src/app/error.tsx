@@ -3,8 +3,8 @@
 export default function GlobalError({ error }: { error: { message: string } }) {
   return (
     <div>
-      <h2>Something wen wrong</h2>
-      <code> Error: An error occurred: {error.message} </code>
+      <h2>Er is iets misgegaan</h2>
+      <code>Foutmelding: {error.message}</code>
     </div>
   );
 }

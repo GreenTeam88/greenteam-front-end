@@ -898,11 +898,11 @@ export default function DynamicMultiStepForm({ calculatorSlug }: DynamicMultiSte
           window.location.href = `/bedankt?page=${pathname}`;
         } else {
           console.error('Failed to submit form:', response.statusText);
-          alert('Error submitting form. Please try again.');
+          alert('Er ging iets mis bij het versturen. Probeer het opnieuw.');
         }
       } catch (err) {
         console.error('Submission error:', err);
-        alert('A network error occurred. Please check your connection and try again.');
+        alert('Er is een verbindingsfout opgetreden. Controleer uw internetverbinding en probeer het opnieuw.');
       }
     },
     [

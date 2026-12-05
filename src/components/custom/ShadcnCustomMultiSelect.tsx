@@ -17,7 +17,7 @@ interface CustomMultiSelectProps {
 
 export default function CustomMultiSelect({
   options,
-  placeholder = 'Select options',
+  placeholder = 'Maak een of meer keuzes',
   selectedValues,
   onChange,
   buttonClassName,

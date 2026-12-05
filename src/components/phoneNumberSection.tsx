@@ -53,7 +53,7 @@ export const PhoneNumberSection = () => {
               required: true,
               pattern: {
                 value: /^(\+?\d{1,3}[- ]?)?(\(?\d{1,4}\)?[- ]?)?\d{1,4}([- ]?\d{1,4}){1,3}$/,
-                message: 'Please enter a valid phone number',
+                message: 'Vul een geldig telefoonnummer in',
               },
             })}
             className="bg-white border-black20 border-opacity-20 px-[20px] py-[12px] rounded-[8px]"

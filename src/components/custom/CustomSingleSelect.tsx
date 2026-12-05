@@ -18,7 +18,7 @@ interface CustomSingleSelectProps {
 
 export default function CustomSingleSelect({
   options,
-  placeholder = 'Select an option',
+  placeholder = 'Maak een keuze',
   selectedValue,
   onChange,
   buttonClassName,

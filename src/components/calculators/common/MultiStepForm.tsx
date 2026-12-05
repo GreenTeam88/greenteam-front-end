@@ -583,11 +583,11 @@ const MultiStepForm: React.FC<MultiStepFormProps> = ({ category }) => {
         window.location.href = `/bedankt?page=${pathname}`;
       } else {
         console.error('Failed to submit form:', response.statusText);
-        alert('Error submitting form. Please try again.');
+        alert('Er ging iets mis bij het versturen. Probeer het opnieuw.');
       }
     } catch (error) {
       console.error('Network error:', error);
-      alert('A network error occurred. Please check your connection and try again.');
+      alert('Er is een verbindingsfout opgetreden. Controleer uw internetverbinding en probeer het opnieuw.');
     }
   };
   const stepName = optionalStep || steps[currentStepIndex];

@@ -62,7 +62,7 @@ export const SizeVariants = ({ product }: { product: Product }) => {
     set({ color: defaultColor?.value, size: defaultSize?.value, selectedVariantId: defaultVariant.node.id });
   }, []);
 
-  // if (!variant) throw new Error('can not get the current variant');
+  // if (!variant) throw new Error('Kan de huidige variant niet ophalen');
   return (
     <>
       {Boolean(sizeOptions.size) && (
@@ -97,7 +97,7 @@ export const SizeVariants = ({ product }: { product: Product }) => {
                         (sizeOption) => sizeOption.name === variantsOptionsNames.size && sizeOption.value === option
                       )
                   ) || product.variants.edges[0];
-                if (!sizeVariant) throw new Error('can not get the size variant');
+                if (!sizeVariant) throw new Error('Kan de maatvariant niet ophalen');
                 return <SizeVariantBox variant={sizeVariant?.node} key={option} option={option} />;
               })}
             </div>

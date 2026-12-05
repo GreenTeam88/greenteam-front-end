@@ -24,8 +24,8 @@ interface StepFourProps {
 }
 
 const schema = z.object({
-  newBaseboardsNeeded: z.string().nonempty({ message: 'Please select at least one option' }),
-  numberOfMeters: z.string().regex(/^\d*$/, 'Enter a valid number').optional(),
+  newBaseboardsNeeded: z.string().nonempty({ message: 'Maak minimaal één keuze' }),
+  numberOfMeters: z.string().regex(/^\d*$/, 'Vul een geldig getal in').optional(),
 });
 
 // Pricing configuration
