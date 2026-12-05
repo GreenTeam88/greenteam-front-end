@@ -96,7 +96,7 @@ export const BottomSection = () => {
           <Link href="/algemene-voorwaarden" className="hover:text-primaryDefault">
             Algemene Voorwaardenㆍ
           </Link>
-          <Link href="/privacynpm-rupolicy">Privacy Policy</Link>
+          <Link href="/privacy-policy">Privacy Policy</Link>
         </BodyTextSemibold>
       </div>
     </div>
