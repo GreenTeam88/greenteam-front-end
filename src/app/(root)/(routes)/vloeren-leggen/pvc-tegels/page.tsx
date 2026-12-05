@@ -125,7 +125,7 @@ export default function VloerenLeggenPVCTegelsPage() {
         title="Wat hebben wij in petto? Uw vloer weer laten stralen!"
         description="Bekijk de resultaten van onze vloerenlegservice en ontdek hoe we verouderde of beschadigde vloeren omtoveren tot prachtige, moderne ruimtes. Vele tevreden klanten gingen u voor, dus uw vloer kan de volgende zijn!"
         btnText="Bereken uw vloer"
-        firstImg={'/vloeren-leggen/pvc-tegels/tegel-3.jpg'}
+        firstImg={'/vloeren-leggen/pvc-tegels/tegel-3.png'}
         secondImg="/vloeren-leggen/pvc-tegels/tegel-4.png"
         thirdImg="/vloeren-leggen/pvc-tegels/tegel-5.png"
         fourthImg="/vloeren-leggen/pvc-tegels/tegel-6.png"

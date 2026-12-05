@@ -13,7 +13,7 @@ import { WhyGreenTeamBasicPages } from '../_components/whyGreenTeam';
 const thirdSectionCards: InfoCardProps[] = [
   {
     title: ' Vloerstoffering - stijlvol, comfortabel en duurzaam ',
-    imgSrc: '/stofferen/vloer/vloer-2.png',
+    imgSrc: '/stofferen/vloer/Vloer-2.png',
     paragraphs: [
       <div key="1">
         Met onze vloerstoffering service transformeren wij uw woning met precisie en oog voor detail. Dit is hoe wij te
@@ -95,7 +95,7 @@ const whatWaitingForConfig: InfoCardProps = {
       contact met ons op voor een afspraak.{' '}
     </BodyText>,
   ],
-  imgSrc: '/stofferen/vloer/vloer-8.png',
+  imgSrc: '/stofferen/vloer/Vloer-8.png',
   buttonText: 'Offerte aanvragen',
   buttonLink: '/offerte',
 };
@@ -116,7 +116,7 @@ export default function StofferenVloerPage() {
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
-        imgSrc="/stofferen/vloer/vloer-1.png"
+        imgSrc="/stofferen/vloer/Vloer-1.png"
         orangeText=" Geen zorgen, wij hebben de oplossing!"
       />
       <CardsSection
@@ -133,11 +133,11 @@ export default function StofferenVloerPage() {
         description="Bekijk de resultaten van onze vloerstoffeerservice en ontdek hoe we verouderde en versleten vloeren omtoveren tot sfeervolle en comfortabele ruimtes. Onze tevreden klanten zijn enthousiast over onze kwaliteit, en uw vloer kan de volgende zijn!"
         btnText="Bereken uw vloer"
         btnLink="/offerte"
-        firstImg={'/stofferen/vloer/vloer-3.png'}
+        firstImg={'/stofferen/vloer/Vloer-3.png'}
         secondImg="/stofferen/vloer/vloer-4.png"
         thirdImg="/stofferen/vloer/vloer-5.png"
-        fourthImg="/stofferen/vloer/vloer-6.png"
-        fifthImg="/stofferen/vloer/vloer-7.png"
+        fourthImg="/stofferen/vloer/Vloer-6.png"
+        fifthImg="/stofferen/vloer/Vloer-7.png"
         firstImgTopText="Vloer stofferen"
         firstImgBottomText="Boomgaardpad, Zoetermeer"
         secondImgTopText="Vloer stofferen"
