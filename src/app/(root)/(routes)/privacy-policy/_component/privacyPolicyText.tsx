@@ -8,7 +8,7 @@ export const PrivacyPolicyText = () => {
       <div className="flex max-w-full lg:w-[901px] flex-col gap-[32px]">
         <div className="flex flex-col gap-[12px]">
           <H1 className="text-primaryDefault">Privacy policy</H1>
-          <p className="text-[#13113599] text-opacity-60">Laatst bijgewerkt: januari 2024</p>
+          <p className="text-[#13113599] text-opacity-60">Laatst bijgewerkt: december 2026</p>
         </div>
         <div className="boxClassname">
           <h3 className="boxTitle">Dagelijkse werking</h3>
@@ -40,8 +40,19 @@ export const PrivacyPolicyText = () => {
               <li>Uw adresgegevens</li>
               <li>Uw telefoonnummer</li>
               <li>Uw e-mailadres</li>
+              <li>
+                Gegevens over uw woning en de gewenste werkzaamheden, zoals het type vloer of trap, de oppervlakte en uw
+                gewenste planning
+              </li>
+              <li>Foto&apos;s die u uploadt, bijvoorbeeld van uw vloer of trap</li>
+              <li>Opmerkingen en vragen die u in een formulier invult</li>
               <li>Uw IP-adres</li>
+              <li>Gegevens over uw bezoek aan de website, zoals bekeken pagina&apos;s, uw apparaat en uw browser</li>
             </ul>
+            <p className="listItem">
+              Deze gegevens ontvangen wij onder meer wanneer u het contactformulier invult, een terugbelverzoek doet,
+              via een van onze prijscalculators een offerte aanvraagt of onze webshop gebruikt.
+            </p>
           </div>
         </div>
         <div className="boxClassname">
@@ -52,6 +63,12 @@ export const PrivacyPolicyText = () => {
               om u schriftelijk (per e-mail en/of per post) te kunnen benaderen. Daarnaast kan GreenTeam uw
               persoonsgegevens gebruiken in het kader van het uitvoeren van een met u gesloten overeenkomst.
             </p>
+            <p className="listItem">
+              Wanneer u een prijs berekent of een offerte aanvraagt, gebruiken wij uw gegevens en eventuele foto&apos;s
+              om uw aanvraag te beoordelen, een passende prijs of offerte op te stellen en, indien nodig, een afspraak
+              met u in te plannen. Daarnaast gebruiken wij gegevens over het gebruik van de website om de website te
+              analyseren en te verbeteren.
+            </p>
           </div>
         </div>
         <div className="boxClassname">
@@ -60,6 +77,36 @@ export const PrivacyPolicyText = () => {
             <p className="listItem">
               GreenTeam verstrekt uw persoonsgegevens alleen aan derden indien dit noodzakelijk is voor de uitvoering
               van een overeenkomst met u, of om te voldoen aan een wettelijke verplichting.
+            </p>
+            <p className="listItem">
+              Voor het laten werken van de website en onze diensten maken wij gebruik van externe dienstverleners. Dit
+              zijn onder meer:
+            </p>
+            <ul className="list-disc list-inside">
+              <li>Partijen voor de hosting van de website en het verwerken en versturen van formulieren en e-mail</li>
+              <li>Shopify, voor de producten in onze webshop</li>
+              <li>Google, voor Google Tag Manager en het meten van het websitegebruik</li>
+              <li>Roomvo, voor het visualiseren van vloeren in uw eigen ruimte</li>
+            </ul>
+            <p className="listItem">
+              Deze partijen ontvangen alleen de gegevens die nodig zijn voor hun dienst. Sommige van deze partijen
+              kunnen gegevens buiten de Europese Economische Ruimte verwerken.
+            </p>
+          </div>
+        </div>
+        <div className="boxClassname">
+          <h3 className="boxTitle">Cookies en vergelijkbare technieken</h3>
+          <div className="listContainer">
+            <p className="listItem">
+              Onze website maakt gebruik van cookies en vergelijkbare technieken. Functionele cookies zijn nodig om de
+              website goed te laten werken, bijvoorbeeld om de stappen van een prijscalculator te onthouden. Via Google
+              Tag Manager plaatsen wij daarnaast analytische cookies, waarmee wij meten hoe bezoekers de website
+              gebruiken, zodat wij de website kunnen verbeteren. De vloervisualisatie van Roomvo kan eveneens cookies
+              plaatsen.
+            </p>
+            <p className="listItem">
+              U kunt cookies op elk moment verwijderen of blokkeren via de instellingen van uw browser. Sommige
+              onderdelen van de website werken dan mogelijk niet meer zoals bedoeld.
             </p>
           </div>
         </div>
