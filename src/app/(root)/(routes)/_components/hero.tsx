@@ -16,7 +16,7 @@ const ParagraphSection = () => {
         </div>
         <div className="flex gap-[22px] items-center">
           <PrimaryBtnLink href="/offerte">Offerte aanvragen</PrimaryBtnLink>
-          <SecondaryOutlinedBtnLink href="tel:+085 401 93 45">Direct bellen</SecondaryOutlinedBtnLink>
+          <SecondaryOutlinedBtnLink href="tel:+31854019345">Direct bellen</SecondaryOutlinedBtnLink>
         </div>
       </div>
     </div>

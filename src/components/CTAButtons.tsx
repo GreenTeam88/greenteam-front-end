@@ -10,7 +10,7 @@ export default function CTAButtons({ className }: { className?: string }) {
       )}
     >
       <SecondaryBtnLink href="/offerte">Offerte aanvragen</SecondaryBtnLink>
-      <PrimaryBtnLink href="tel:085 401 93 45">Bel 85 401 93 45</PrimaryBtnLink>
+      <PrimaryBtnLink href="tel:+31854019345">Bel 085 401 93 45</PrimaryBtnLink>
       <PrimaryBtnLink href="/contact">Gratis thuisadvies</PrimaryBtnLink>
     </div>
   );

@@ -41,7 +41,7 @@ export const ContactInfo = () => {
             <BodyTextSemibold>{appConfig.phoneNumber}</BodyTextSemibold>
             <div className="bg-black20 bg-opacity-20 h-[22.56px] w-[1px] "></div>
             <LinkTypography
-              href={`tel:${appConfig.phoneNumber}`}
+              href={`tel:${appConfig.phoneNumber.replace(/\s/g, '')}`}
               className="text-secondaryDefault cursor-pointer hover:text-primaryDefault"
             >
               Bellen
