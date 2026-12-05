@@ -31,7 +31,7 @@ const thirdSectionCards: InfoCardProps[] = [
         </li>
         <li>Comfortabel: Zacht veerkrachtig en prettig om op te lopen, terwijl het toch slijtvast is.  </li>
         <li>
-          Esthetisch veelzijdig: Beschikbaar in verschillende kleuren en designs om perefect in uw interieur te passen. {' '}
+          Esthetisch veelzijdig: Beschikbaar in verschillende kleuren en designs om perfect in uw interieur te passen. {' '}
         </li>
       </ul>,
       <p key="4" className="mb-9">

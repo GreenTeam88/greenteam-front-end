@@ -208,7 +208,7 @@ export default function TraprenovatieBekledenMetPVC() {
           'Verouderde uitstraling',
           'Slijtage door jarenlang gebruik',
           'Vieze vlekken die u niet meer schoon krijgt',
-          'Oud-bollige uitstraling',
+          'Oubollige uitstraling',
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"

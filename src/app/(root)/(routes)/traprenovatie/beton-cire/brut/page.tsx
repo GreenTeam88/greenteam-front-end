@@ -149,7 +149,7 @@ export default function TraprenovatieBetonCireBrut() {
         firstImgTopText="Venetiaans"
         firstImgBottomText="Lange Poten, Den Haag"
         secondImgTopText="Metal stuk"
-        secondImgBottomText="Krovelplein, Tilburg"
+        secondImgBottomText="Korvelplein, Tilburg"
         thirdImgTopText="Croco"
         thirdImgBottomText="Geleenstraat, Heerlen"
         fourthImgTopText="Venetiaans"

@@ -11,7 +11,7 @@ const infoCardConfig: InfoCardProps = {
       PVC Tegels geven uw woonkamer een stijlvolle en frisse uitstraling, met een perfecte balans tussen luxe en
       duurzaamheid. Of u nu kiest voor gepolijste natuursteen voor een elegante look of keramische grestegels voor een
       praktische en duurzame optie, tegels passen moeiteloos in elke interieurstijl. Ze zijn slijtvast,
-      onderhoudsvriendelijk en brengen tijdloze schoonheid in uw woning. Maak van uw vloer een statement met pcv tegels
+      onderhoudsvriendelijk en brengen tijdloze schoonheid in uw woning. Maak van uw vloer een statement met pvc-tegels
       die design en functionaliteit combineren!
     </BodyText>,
     <BodyTextBold key="2" className="text-secondaryDefault">

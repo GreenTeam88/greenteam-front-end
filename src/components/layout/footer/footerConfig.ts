@@ -98,7 +98,7 @@ export const footerColumnsInfo: FooterColumnInfo[] = [
       { name: 'Tegels', path: '/overig/vloer-verwijderen' },
       { name: 'Marmer', path: '/overig/vloer-verwijderen' },
       { name: 'Graniet', path: '/overig/vloer-verwijderen' },
-      { name: 'Lijmesten', path: '/overig/vloer-verwijderen' },
+      { name: 'Lijmresten', path: '/overig/vloer-verwijderen' },
       { name: 'Vinyl', path: '/overig/vloer-verwijderen' },
       { name: 'Zandcement dekvloer', path: '/overig/vloer-verwijderen' },
     ],

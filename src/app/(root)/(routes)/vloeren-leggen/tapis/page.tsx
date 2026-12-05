@@ -20,7 +20,7 @@ const thirdSectionCards: InfoCardProps[] = [
       </div>,
       <div key="2">Wat maakt een tapisvloer uniek? </div>,
       <ul key="3" className="flex flex-col py-3 list-disc gap-4 list-inside">
-        <li>Tijdloze elegantied: Deze massief houten vloer voegt direct klasse en stijl toe aan elke ruimte. </li>
+        <li>Tijdloze elegantie: Deze massief houten vloer voegt direct klasse en stijl toe aan elke ruimte. </li>
         <li>Vakmanschap: Elke plank wordt met zorg gelegd, geschuurd en afgewerkt voor een naadloze uitstraling. </li>
         <li>Duurzaamheid: Een tapisvloer gaat generaties mee en behoudt zijn charme, zelfs bij intensief gebruik. </li>
         <li>
@@ -133,7 +133,7 @@ export default function VloerenLeggenTapisPage() {
         fourthImgTopText="Tapis"
         fourthImgBottomText="Abeelstraat, Dordrecht "
         fifthImgTopText="Tapis"
-        fifthImgBottomText="Billderdijkstraat, Amsterdam "
+        fifthImgBottomText="Bilderdijkstraat, Amsterdam "
       />
       <WhatWaitingForCard
         orangeText="Ik wil dat de parketteur langskomt!"

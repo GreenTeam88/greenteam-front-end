@@ -133,7 +133,7 @@ export default function VloerenLeggenWalvisgraatPage() {
         fourthImgTopText="Walvisgraat"
         fourthImgBottomText="Gorslaan, Purmerend"
         fifthImgTopText="Walvisgraat"
-        fifthImgBottomText="Billderdijkstraat, Amsterdam"
+        fifthImgBottomText="Bilderdijkstraat, Amsterdam"
       />
       <WhatWaitingForCard
         orangeText="Ik wil dat de parketteur langskomt!"

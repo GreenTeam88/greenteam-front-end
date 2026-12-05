@@ -132,7 +132,7 @@ export default function OverigGietvloerenPage() {
         secondImgTopText="Gietvloer"
         secondImgBottomText="Meeuwenhof, Rotterdam"
         thirdImgTopText="Gietvloer"
-        thirdImgBottomText="Shellerweg, Zwolle"
+        thirdImgBottomText="Schellerweg, Zwolle"
         fourthImgTopText="Gietvloer"
         fourthImgBottomText="Biesbos, Alkmaar"
         fifthImgTopText="Gietvloer"

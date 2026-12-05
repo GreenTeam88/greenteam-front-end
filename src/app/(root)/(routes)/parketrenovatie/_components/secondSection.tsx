@@ -4,7 +4,7 @@ const listItems: string[] = [
   'Slijtage van overmatig gebruik',
   'Extreem veel krasjes ',
   'Vieze vlekken in de vloer',
-  'Oud-bollige uitstraling',
+  'Oubollige uitstraling',
 ];
 
 type SecondSectionProps = {

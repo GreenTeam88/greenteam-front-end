@@ -18,7 +18,7 @@ const thirdSectionCards: InfoCardProps[] = [
       <div key="1">Met een droogloopmat geeft u uw entree een nieuwe look én verbetert u de functionaliteit: </div>,
       <ul key="3" className="flex flex-col py-3 list-disc gap-4 list-inside">
         <li>Effectieve bescherming: Houd vuil en vocht buiten, zodat uw interieur schoon blijft. </li>
-        <li>Stijvolle uitstraling: Kies uit een breed scala aan kleuren en designs die passen bij uw interieur. </li>
+        <li>Stijlvolle uitstraling: Kies uit een breed scala aan kleuren en designs die passen bij uw interieur. </li>
         <li>
           Praktisch en duurzaam: Gemaakt van hoogwaardige materialen die lang meegaan, zelfs bij intensief gebruik.{' '}
         </li>
@@ -126,7 +126,7 @@ export default function StofferenDroogloopmatPage() {
         fourthImgTopText="Droogloopmat"
         fourthImgBottomText="Abeelstraat, Dordrecht"
         fifthImgTopText="Droogloopmat"
-        fifthImgBottomText="Billderdijkstraat, Amsterdam"
+        fifthImgBottomText="Bilderdijkstraat, Amsterdam"
       />
       <WhatWaitingForCard
         orangeText=" Ik wil dat de parketteur langskomt!"

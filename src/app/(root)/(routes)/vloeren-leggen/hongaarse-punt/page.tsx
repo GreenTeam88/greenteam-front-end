@@ -103,7 +103,7 @@ export default function VloerenLeggenHongaarsePuntPage() {
           'Slijtage van overmatig gebruik',
           'Extreem veel krasjes',
           'Vieze vlekken in de vloer',
-          'Oud-bollige uitstraling',
+          'Oubollige uitstraling',
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"
@@ -129,15 +129,15 @@ export default function VloerenLeggenHongaarsePuntPage() {
         thirdImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-5.png"
         fourthImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-6.png"
         fifthImg="/vloeren-leggen/hongaarse-punt/hongaarse-punt-7.png"
-        firstImgTopText="Hongarse punt"
+        firstImgTopText="Hongaarse punt"
         firstImgBottomText="Hertog Eduardstraat, Nijmegen"
-        secondImgTopText="Hongarse punt"
+        secondImgTopText="Hongaarse punt"
         secondImgBottomText="Zilverstraat, Eindhoven"
-        thirdImgTopText="Hongarse punt"
+        thirdImgTopText="Hongaarse punt"
         thirdImgBottomText="Lagelandsterweg, Groningen"
-        fourthImgTopText="Hongarse punt"
+        fourthImgTopText="Hongaarse punt"
         fourthImgBottomText="Romboutstraat, Breda"
-        fifthImgTopText="Hongarse punt"
+        fifthImgTopText="Hongaarse punt"
         fifthImgBottomText="Zomertaling, Amersfoort"
       />
       <WhatWaitingForCard

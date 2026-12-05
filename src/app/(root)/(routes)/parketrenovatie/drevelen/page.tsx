@@ -34,7 +34,7 @@ const thirdSectionCards: InfoCardProps[] = [
       <>
         <BodyText>
           Na het drevelen vullen we de overgebleven gaatjes op met een mix van hars en houtstof, speciaal afgestemd op
-          uw vloer. Zo verdwijnen de spijkergaten volledig uit het zicht. Kleine scheuren en krassen nemen we ook emteen
+          uw vloer. Zo verdwijnen de spijkergaten volledig uit het zicht. Kleine scheuren en krassen nemen we ook meteen
           mee voor een prachtig glad eindresultaat.{' '}
         </BodyText>{' '}
       </>,

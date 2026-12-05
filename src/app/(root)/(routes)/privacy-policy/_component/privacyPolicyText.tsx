@@ -8,7 +8,7 @@ export const PrivacyPolicyText = () => {
       <div className="flex max-w-full lg:w-[901px] flex-col gap-[32px]">
         <div className="flex flex-col gap-[12px]">
           <H1 className="text-primaryDefault">Privacy policy</H1>
-          <p className="text-[#13113599] text-opacity-60">Laatst bijgewerkt: Januari 2024</p>
+          <p className="text-[#13113599] text-opacity-60">Laatst bijgewerkt: januari 2024</p>
         </div>
         <div className="boxClassname">
           <h3 className="boxTitle">Dagelijkse werking</h3>
@@ -98,11 +98,11 @@ export const PrivacyPolicyText = () => {
               het gebruiken van persoonsgegevens kan op elk moment worden ingetrokken, indien de verwerking is gebaseerd
               op de gegeven toestemming. U kunt bij ons een verzoek indienen om persoonsgegevens die wij van u
               beschikken in een computerbestand naar u of een ander, door u genoemde organisatie, te sturen. U kunt een
-              verzoek tot inzage correctie, verwijdering, gegevensoverdraging van uw persoonsgegevens of verzoek tot
+              verzoek tot inzage, correctie, verwijdering, gegevensoverdracht van uw persoonsgegevens of verzoek tot
               intrekking van uw toestemming of bezwaar op de verwerking van de persoonsgegevens sturen naar
               info@greenteam.nl. Om er zeker van te zijn dat het verzoek tot inzage door u is gedaan, vragen wij om een
               kopie van uw identiteitsbewijs met het verzoek mee te sturen. Maak in deze kopie uw pasfoto, MRZ (machine
-              readable zone â€“ de strook met nummers onderaan het paspoort), paspoortnummer en Burgerservicenummer
+              readable zone – de strook met nummers onderaan het paspoort), paspoortnummer en Burgerservicenummer
               (BSN) zwart. Dit ter bescherming van uw privacy. We reageren zo snel mogelijk, maar binnen vier weken, op
               uw verzoek. Green Team wil u er tevens op wijzen dat u de mogelijkheid heeft om een klacht in te dienen
               bij de nationale toezichthouder, de Autoriteit Persoonsgegevens. Meer informatie vindt u op de volgende

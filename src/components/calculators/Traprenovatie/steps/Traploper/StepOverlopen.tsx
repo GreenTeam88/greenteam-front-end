@@ -79,7 +79,7 @@ const StepOverlopen: React.FC<StepProps> = ({ onPrevious, onNext, formData, upda
 
   // Entree Options
   const EntreeSquareMetre = [
-    'Nee, geen entreé bekleden',
+    'Nee, geen entree bekleden',
     'Ja, 1m² in totaal',
     'Ja, 2m² in totaal',
     'Ja, 3m² in totaal',

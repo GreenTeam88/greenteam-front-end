@@ -101,7 +101,7 @@ export default function StofferenRodeloperPage() {
           'Een entree die sfeer en stijl mist',
           'Geen duidelijke route voor gasten',
           'Een onverzorgde eerste indruk',
-          'Gebrek aan een luxe uistraling',
+          'Gebrek aan een luxe uitstraling',
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"

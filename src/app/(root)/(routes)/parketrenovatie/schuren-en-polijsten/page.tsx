@@ -69,7 +69,7 @@ const FAQs: FAQType[] = [
   {
     answer:
       'De parketteurs van GreenTeam maken gebruik van professionele machines en hoogwaardig schuurpapier. Hierdoor zijn de krasjes die door het schuren ontstaan, met het blote oog vrijwel niet zichtbaar.',
-    question: 'Veoorzaakt het schuren ook kleine krasjes?',
+    question: 'Veroorzaakt het schuren ook kleine krasjes?',
   },
   {
     question: 'Hoeveel stof komt er vrij tijdens de werkzaamheden?',

@@ -102,7 +102,7 @@ export default function VloerenLeggenBourgognePage() {
           'Slijtage van overmatig gebruik',
           'Extreem veel krasjes ',
           'Vieze vlekken in de vloer',
-          'Oud-bollige uitstraling',
+          'Oubollige uitstraling',
         ]}
         btnLink="/offerte"
         btnText="Offerte aanvragen"

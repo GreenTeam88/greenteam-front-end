@@ -9,7 +9,7 @@ export const servicesConfig: Record<string, Record<string, number | null>> = {
     'Schuren + polijsten + lakken in kleur': 46.5,
     'Schuren + polijsten + lakken met Skylt': 42.5,
     'Schuren + polijsten + olie + lak': 47.5,
-    'Schuren + polijsten + lak zwartmat': 65.0,
+    'Schuren + polijsten + lak zwart mat': 65.0,
     'Schuren + polijsten + lak wit mat': 65.0,
     'Ben ik nog niet over uit': 0.0,
     'Ik wil graag advies': 0.0,
@@ -61,7 +61,7 @@ export const vloerenLeggenSubServices: Record<string, Record<string, number>> = 
   Parket: {
     'Rechte plank zwevend': 25.0,
     'Rechte plank verlijmd': 30.0,
-    'Tapis verlijmd + verspijkert': 45.0,
+    'Tapis verlijmd + verspijkerd': 45.0,
     'Visgraat zwevend': 40.0,
     'Visgraat verlijmd': 45.0,
     'Hongaarse punt verlijmd': 45.0,

@@ -36,7 +36,7 @@ const thirdSectionCards: InfoCardProps[] = [
       </p>,
       <div key="5">
         <BodyText className="font-bold text-secondaryDefault">
-          Wilt u ook warme warme voeten in huis? Wij maken het mogelijk.
+          Wilt u ook warme voeten in huis? Wij maken het mogelijk.
         </BodyText>
       </div>,
     ],

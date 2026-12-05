@@ -16,7 +16,7 @@ const thirdSectionCards: InfoCardProps[] = [
     imgSrc: '/stofferen/reinigingsservice/reinigingsservice-2.png',
     paragraphs: [
       <div key="1">
-        Met onze professionele reinigings service krijgt uw tapijt de zorg en aandacht die het verdient. Waarom kiezen
+        Met onze professionele reinigingsservice krijgt uw tapijt de zorg en aandacht die het verdient. Waarom kiezen
         voor onze service?{' '}
       </div>,
       <ul key="3" className="flex flex-col py-3 list-disc gap-4 list-inside">

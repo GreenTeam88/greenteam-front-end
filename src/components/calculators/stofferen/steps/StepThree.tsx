@@ -30,13 +30,13 @@ const schema = z.object({
 });
 
 const StepThree: React.FC<StepProps> = ({ onPrevious, onNext, onUploadClick, formData, updateFormData }) => {
-  const additionalSurfaces = ['Traptredes', 'Entrée', 'Opstapjes', 'Overloop', 'Nee, geen andere oppervlakte(s)'];
+  const additionalSurfaces = ['Traptredes', 'Entree', 'Opstapjes', 'Overloop', 'Nee, geen andere oppervlakte(s)'];
   const currentSurfaces = [
     'Beton',
-    'Geegaliseerd',
+    'Geëgaliseerd',
     'Grind',
     'Hout',
-    'Limresten',
+    'Lijmresten',
     'Laminaat',
     'Parket',
     'Pvc',

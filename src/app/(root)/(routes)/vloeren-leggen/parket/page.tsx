@@ -135,7 +135,7 @@ export default function VloerenLeggenParketPage() {
         thirdImgTopText="Parket"
         thirdImgBottomText="Bomenpad, Wageningen"
         fourthImgTopText="Parket"
-        fourthImgBottomText="Zeezichtweg, Ijmuiden"
+        fourthImgBottomText="Zeezichtweg, IJmuiden"
         fifthImgTopText="Parket"
         fifthImgBottomText="Veldweg, Schoorl"
       />

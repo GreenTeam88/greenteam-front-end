@@ -35,8 +35,8 @@ const StepLighting: React.FC<StepProps> = ({ onPrevious, onNext, formData, updat
       imageUrl: '/images/TraprenovatieTraploper/rechte_trap.webp',
     },
     {
-      value: 'Bovenkwart linkson',
-      label: 'Bovenkwart linkson',
+      value: 'Bovenkwart linksom',
+      label: 'Bovenkwart linksom',
       imageUrl: '/images/TraprenovatieTraploper/bovenkwart_linksom.webp',
     },
     {
@@ -130,7 +130,7 @@ const StepLighting: React.FC<StepProps> = ({ onPrevious, onNext, formData, updat
               <ChevronLeft />
             </div>
             <span className="flex-1 text-gray-400 font-sans text-sm whitespace-nowrap">
-              Een aantal vragen over de trapen
+              Een aantal vragen over de trappen
             </span>
             <div className="flex w-[25%] h-[6px] bg-gray-300 rounded-full ml-4">
               <div className="w-[35%] h-full bg-green-700 rounded-full"></div>

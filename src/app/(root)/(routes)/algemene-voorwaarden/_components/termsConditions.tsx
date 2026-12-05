@@ -15,7 +15,7 @@ export const TermsConditions = () => {
           <div className="listContainer">
             <p className="listItem">
               1.1. GreenTeam: de gebruiker van deze algemene voorwaarden, gevestigd te Rivium Boulevard 2, 2909 LK,
-              Capelle aan den Ijssel onder KvK-nummer 99271761, hierna te noemen.
+              Capelle aan den IJssel onder KvK-nummer 99271761, hierna te noemen.
             </p>
             <p className="listItem">1.2. Opdrachtnemer: GreenTeam </p>
             <p className="listItem">
@@ -563,7 +563,7 @@ export const TermsConditions = () => {
             <p className="listItem">
               14.2. De opdrachtnemer is niet aansprakelijk voor indirecte schade, waaronder begrepen maar niet beperkt
               tot gevolgschade, gederfde winst, gemiste besparingen, verminderde goodwill, schade door bedrijfsstilstand
-              en schade voortvloeiend uit aanspraken van afnemers van de opdrachtgever. Onder inrdirecte schade vallen
+              en schade voortvloeiend uit aanspraken van afnemers van de opdrachtgever. Onder indirecte schade vallen
               tevens, maar niet uitsluitend, kosten voor verhuizing, verblijf en herinrichting van de opdrachtgever.
             </p>
             <p className="listItem">
