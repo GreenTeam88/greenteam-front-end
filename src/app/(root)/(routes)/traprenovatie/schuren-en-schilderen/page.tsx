@@ -122,7 +122,7 @@ export default function TraprenovatieSchurenEnSchilderen() {
         firstImgTopText="Schilderen"
         firstImgBottomText="Zaagmolenstraat, Rotterdam"
         secondImg="/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-4.png"
-        secondImgBottomText="Grote Beer, Veendaal"
+        secondImgBottomText="Grote Beer, Veenendaal"
         secondImgTopText="Schilderen"
         thirdImg="/traprenovatie/schuren-en-schilderen/schuren-en-schilderen-5.webp"
         thirdImgTopText="Schilderen"
