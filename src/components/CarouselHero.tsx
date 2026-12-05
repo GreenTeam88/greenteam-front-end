@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import * as React from 'react';
 
 import { DynamicMultiStepForm } from './calculators/dynamic';
-import { HeroProps, ParagraphSection } from './hero';
+import { HeroProps, MobileHeroBanner, ParagraphSection } from './hero';
 
 const SLIDES = [
   { id: 1, src: '/home-page.webp', alt: 'Vloer en trap gerenoveerd door GreenTeam' },
@@ -31,8 +31,8 @@ export default function CarouselHero({ calculatorSlug }: HeroProps) {
 
   return (
     <div className="relative flex flex-col items-center justify-center w-full px-2 py-6 overflow-hidden lg:flex-row h-fit">
-      {/* mobile: images as a banner above the content */}
-      <div className="relative w-full h-[220px] overflow-hidden rounded-[10px] lg:hidden">
+      {/* mobile: images as a banner with the title over it */}
+      <MobileHeroBanner>
         <AnimatePresence mode="popLayout">
           <motion.img
             key={SLIDES[index].id}
@@ -45,7 +45,7 @@ export default function CarouselHero({ calculatorSlug }: HeroProps) {
             className="absolute inset-0 object-cover w-full h-full"
           />
         </AnimatePresence>
-      </div>
+      </MobileHeroBanner>
 
       <div className="absolute inset-0 z-0 hidden lg:block">
         <AnimatePresence mode="popLayout">

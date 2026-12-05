@@ -1318,26 +1318,29 @@ const FAQCategories: React.FC<{ selectedCategory: string; setSelectedCategory: D
   setSelectedCategory,
 }) => {
   return (
-    <div className="flex flex-col gap-[11px] w-fit lg:w-full  max-w-[198px]">
+    <div className="flex flex-col gap-[11px] w-full min-w-0 lg:max-w-[198px]">
       <BodyTextSemibold className="text-black20 text-opacity-40">Filteren op</BodyTextSemibold>
-      {faqs.map((item) => {
-        return (
-          <div
-            key={item.category}
-            onClick={() => setSelectedCategory(item.category)}
-            className={clsx(
-              'py-[11px] cursor-pointer px-1 lg:px-[22px] border border-blackDark   rounded-[27px] border-opacity-20 ',
-              {
-                'border-primaryDefault border-opacity-95 ': selectedCategory === item.category,
-              }
-            )}
-          >
-            <BodyTextSemibold className="text-xs text-center lg:text-start lg:text-base">
-              {item.category}
-            </BodyTextSemibold>
-          </div>
-        );
-      })}
+      {/* mobile: one horizontally scrollable row above the questions; desktop: a column on the left */}
+      <div className="flex flex-row gap-2 pb-2 overflow-x-auto lg:flex-col lg:gap-[11px] lg:pb-0 lg:overflow-visible">
+        {faqs.map((item) => {
+          return (
+            <div
+              key={item.category}
+              onClick={() => setSelectedCategory(item.category)}
+              className={clsx(
+                'shrink-0 py-[11px] cursor-pointer px-4 lg:px-[22px] border border-blackDark   rounded-[27px] border-opacity-20 ',
+                {
+                  'border-primaryDefault border-opacity-95 ': selectedCategory === item.category,
+                }
+              )}
+            >
+              <BodyTextSemibold className="text-sm text-center whitespace-nowrap lg:whitespace-normal lg:text-start lg:text-base">
+                {item.category}
+              </BodyTextSemibold>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 };
@@ -1365,9 +1368,9 @@ export const AllFAQsUI = () => {
           placeholder="Zoeken"
         ></input>
       </div>
-      <div className="flex gap-1 lg:gap-[107px] w-fit">
+      <div className="flex flex-col w-full gap-8 lg:flex-row lg:gap-[107px] lg:w-fit">
         <FAQCategories selectedCategory={selectedCategory} setSelectedCategory={setSelectedCategory} />
-        <div className="flex flex-col gap-[77px]">
+        <div className="flex flex-col gap-[77px] min-w-0">
           {selectedCategoryData &&
             displayedFAQs?.length &&
             displayedFAQs?.map((item) => (

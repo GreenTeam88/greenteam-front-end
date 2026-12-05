@@ -449,12 +449,17 @@ const HeaderColumns: React.FC<{ hoveredLink: string; setHoveredLink: Dispatch<Se
 };
 
 // the top section of the header that includes logo and social links
-export const HeaderTopSection = () => {
+export const HeaderLogo: React.FC<{ className?: string }> = ({ className }) => (
+  <Link href="/" className={cn('shrink-0 w-[180px] h-[60px] relative', className)}>
+    <Image src={appConfig.logoSrcImg} alt="GreenTeam Logo" className="object-contain" fill />
+  </Link>
+);
+
+export const HeaderTopSection: React.FC<{ hideLogo?: boolean }> = ({ hideLogo }) => {
   return (
     <div className="flex items-center justify-between w-full px-8 bg-white">
-      <Link href="/" className="shrink-0 w-[180px] h-[60px] relative">
-        <Image src={appConfig.logoSrcImg} alt="GreenTeam Logo" className="object-contain" fill />
-      </Link>
+      {/* when the logo is rendered outside (centered over both rows), keep its space */}
+      {hideLogo ? <div className="shrink-0 w-[180px] h-[60px]" /> : <HeaderLogo />}
       <div className="flex items-center justify-center shrink-0">
         {/* the section that includes the bold links */}
         <HeaderLinksSection />
@@ -832,12 +837,16 @@ const DesktopHeader = () => {
           </motion.div>
         )}
       </AnimatePresence>
-      <div className="z-50 items-center hidden w-full py-6 bg-white lg:flex">
-        {/* the top section that includes the logo and the social links */}
-        <HeaderTopSection />
+      <div className="relative w-full bg-white">
+        {/* logo vertically centered over both white rows */}
+        <HeaderLogo className="absolute z-[60] left-8 top-1/2 -translate-y-1/2" />
+        <div className="z-50 items-center hidden w-full py-6 bg-white lg:flex">
+          {/* the top section that includes the links and the social links */}
+          <HeaderTopSection hideLogo />
+        </div>
+        {/* a section for the dropdowns (last row) */}
+        <HeaderDropDowns />
       </div>
-      {/* a section for the dropdowns (last row) */}
-      <HeaderDropDowns />
     </div>
   );
 };
