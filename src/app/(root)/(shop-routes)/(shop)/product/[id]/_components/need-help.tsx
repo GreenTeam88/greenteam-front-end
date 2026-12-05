@@ -9,7 +9,9 @@ export const NeedHelp = () => {
           <div className="text-[#212529] font-bold text-[19px]">Bel nu:</div>
           <div className="flex gap-1">
             <PhoneIcon />
-            <p className="text-[#195B35] underline">085 401 93 45</p>
+            <a href="tel:+31854019345" className="text-[#195B35] underline">
+              085 401 93 45
+            </a>
           </div>
         </div>
         <p className="text-[#212529] px-2 lg:px-0 text-center lg:text-start">

@@ -18,7 +18,9 @@ export const ProductContactInfo = () => {
             <div className="gap-2 flex items-center">
               <PhoneIcon />
               <p className="text-xl font-medium text-paragraph">
-                Bel nu: <span className="text-[#195B35] underline ">085 401 93 45</span>
+                Bel nu: <a href="tel:+31854019345" className="text-[#195B35] underline">
+                  085 401 93 45
+                </a>
               </p>
             </div>
             <p className="text-paragraph">Direct iemand aan de lijn maandag t/m vrijdag van 09:00 - 17:00</p>
