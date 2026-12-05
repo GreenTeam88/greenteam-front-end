@@ -82,7 +82,11 @@ export const PrivacyPolicyText = () => {
               GreenTeam maakt gebruik van een betrouwbaar SSL Certificaat om te borgen dat uw persoonsgegevens niet in
               verkeerde handen vallen. Als u de indruk heeft dat uw gegevens niet goed beveiligd zijn of er aanwijzingen
               zijn van misbruik, of indien u meer informatie wenst over de beveiliging van de door Green Team verzamelde
-              persoonsgegevens, neem dan contact op met ons via info@greenteam.nl.
+              persoonsgegevens, neem dan contact op met ons via{' '}
+              <a href="mailto:info@greenteam.nl" className="underline">
+                info@greenteam.nl
+              </a>
+              .
             </p>
           </div>
         </div>
@@ -99,8 +103,11 @@ export const PrivacyPolicyText = () => {
               op de gegeven toestemming. U kunt bij ons een verzoek indienen om persoonsgegevens die wij van u
               beschikken in een computerbestand naar u of een ander, door u genoemde organisatie, te sturen. U kunt een
               verzoek tot inzage, correctie, verwijdering, gegevensoverdracht van uw persoonsgegevens of verzoek tot
-              intrekking van uw toestemming of bezwaar op de verwerking van de persoonsgegevens sturen naar
-              info@greenteam.nl. Om er zeker van te zijn dat het verzoek tot inzage door u is gedaan, vragen wij om een
+              intrekking van uw toestemming of bezwaar op de verwerking van de persoonsgegevens sturen naar{' '}
+              <a href="mailto:info@greenteam.nl" className="underline">
+                info@greenteam.nl
+              </a>
+              . Om er zeker van te zijn dat het verzoek tot inzage door u is gedaan, vragen wij om een
               kopie van uw identiteitsbewijs met het verzoek mee te sturen. Maak in deze kopie uw pasfoto, MRZ (machine
               readable zone – de strook met nummers onderaan het paspoort), paspoortnummer en Burgerservicenummer
               (BSN) zwart. Dit ter bescherming van uw privacy. We reageren zo snel mogelijk, maar binnen vier weken, op

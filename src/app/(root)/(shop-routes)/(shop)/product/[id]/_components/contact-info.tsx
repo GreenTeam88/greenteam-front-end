@@ -31,7 +31,7 @@ export const ProductContactInfo = () => {
             <EmailIcon />
             <p className="text-xl font-medium text-paragraph">
               Maak nu een afspraak:
-              <a href="info@greenteam.nl" className="text-[#195B35] underline ">
+              <a href="mailto:info@greenteam.nl" className="text-[#195B35] underline ">
                 {' '}
                 info@greenteam.nl
               </a>

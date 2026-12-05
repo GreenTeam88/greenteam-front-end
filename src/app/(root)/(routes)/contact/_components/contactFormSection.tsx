@@ -25,7 +25,9 @@ export const ContactInfo = () => {
         <div className="flex gap-[22px]  items-center">
           <img src="/icons/envelope.svg" />
           <div className="flex gap-[11px]">
-            <BodyTextSemibold>{appConfig.email}</BodyTextSemibold>
+            <a href={`mailto:${appConfig.email}`}>
+              <BodyTextSemibold>{appConfig.email}</BodyTextSemibold>
+            </a>
             <div className="bg-black20 bg-opacity-20 h-[22.56px] w-[1px] "></div>
             <LinkTypography
               href={`mailto:${appConfig.email}`}

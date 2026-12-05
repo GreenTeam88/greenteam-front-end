@@ -18,7 +18,7 @@ export const NeedHelp = () => {
           Direct iemand spreken <span className="font-bold">maandag t/m vrijdag van 9.00 - 17.00</span>
         </p>
         <p className="text-[#212529]">
-          Buiten openingstijden: <span className="text-[#195B35]">info@greenteam.nl</span>
+          Buiten openingstijden: <a href="mailto:info@greenteam.nl" className="text-[#195B35] underline">info@greenteam.nl</a>
         </p>
       </div>
     </div>
